@@ -1,0 +1,10 @@
+country,cause,sdr_2000,sdr_2005,sdr_2010,sdr_2015,sdr_2019,sdr_2022,pct_change_2000_2022,ratio_to_kyrgyzstan_2022
+KGZ,All causes,1282.81,1292.04,1195.34,1044.34,909.48,826.52,-35.57,1.0
+KGZ,Ischaemic heart disease,341.3,392.44,444.59,421.85,361.46,329.58,-3.43,1.0
+KGZ,Stroke (cerebrovascular),259.12,272.89,209.6,161.11,128.67,103.19,-60.18,1.0
+KAZ,All causes,1444.39,1472.93,1264.57,1041.83,966.25,855.9,-40.74,1.04
+KAZ,Ischaemic heart disease,401.91,380.25,180.96,105.1,78.73,66.5,-83.45,0.2
+KAZ,Stroke (cerebrovascular),239.35,221.08,185.76,107.39,80.74,65.68,-72.56,0.64
+WHO_EURO,All causes,960.41,920.41,773.71,709.82,656.18,604.2,-37.09,0.73
+WHO_EURO,Ischaemic heart disease,219.9,,166.1,136.24,115.51,71.37,-67.54,0.22
+WHO_EURO,Stroke (cerebrovascular),139.12,127.55,94.65,71.82,60.35,40.99,-70.54,0.4

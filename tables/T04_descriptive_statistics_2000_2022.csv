@@ -1,0 +1,13 @@
+cause,metric,n_years,mean,sd,min,year_min,max,year_max,cv_pct
+All causes,sdr,23,1137.21,147.34,826.52,2022,1321.84,2003,12.96
+All causes,deaths,23,35525.91,2186.6,31396.0,2022,39977.0,2020,6.15
+Ischaemic heart disease,sdr,23,399.48,39.55,329.58,2022,463.43,2012,9.9
+Ischaemic heart disease,deaths,23,10454.91,1481.79,7630.0,2001,13788.0,2020,14.17
+Stroke (cerebrovascular),sdr,23,198.98,57.19,103.19,2022,272.89,2005,28.74
+Stroke (cerebrovascular),deaths,23,5265.3,949.31,3573.0,2022,6660.0,2005,18.03
+Chronic liver disease & cirrhosis,sdr,23,54.0,11.91,26.91,2022,71.85,2006,22.06
+Chronic liver disease & cirrhosis,deaths,23,1793.96,264.15,1226.0,2022,2168.0,2008,14.72
+Chronic lower respiratory diseases,sdr,23,69.06,30.88,25.67,2022,129.69,2003,44.71
+Chronic lower respiratory diseases,deaths,23,1762.57,656.58,781.0,2022,3057.0,2003,37.25
+Pneumonia,sdr,23,17.7,7.22,8.76,2015,34.39,2020,40.81
+Pneumonia,deaths,23,848.04,247.94,508.0,2015,1408.0,2020,29.24

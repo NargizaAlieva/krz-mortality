@@ -1,0 +1,587 @@
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<response>
+<data type="list">
+<object type="hash">
+<pk type="integer">125358</pk>
+<priority type="integer">1</priority>
+<title_en>Death from all causes</title_en>
+<title_kg>Бардык себептерден улам өлгөндөрдүн бардыгы</title_kg>
+<title_ru>Вcего умерших от всех причин</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">38875.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">39977.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">33295.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">32989.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">33166.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125359</pk>
+<priority type="integer">2</priority>
+<title_en>Certain infectious and parasitic diseases</title_en>
+<title_kg>айрым жугуштуу жана мите оорулары</title_kg>
+<title_ru>некоторых инфекционных и паразитарных болезней</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">526.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">594.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">644.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">738.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">801.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125360</pk>
+<priority type="integer">3</priority>
+<title_en>Neoplasms</title_en>
+<title_kg>шишик оорулары</title_kg>
+<title_ru>новообразований</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">3985.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">4196.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">4138.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">4147.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">3856.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125361</pk>
+<priority type="integer">4</priority>
+<title_en>Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism</title_en>
+<title_kg>кан, канды пайда кылуучу органдарынын оорулары жана иммун механизмине тартылган айрым бузулуулар</title_kg>
+<title_ru>болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">61.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">31.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">39.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">33.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">27.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125362</pk>
+<priority type="integer">5</priority>
+<title_en>Endocrine, nutritional and metabolic diseases</title_en>
+<title_kg>эндокриндик системасынын оорулары, тамак сиңирүүнүн жана зат алмашуунун бузулушу</title_kg>
+<title_ru>болезней эндокринной системы, расстройства питания и нарушения обмена веществ</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">500.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">677.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">478.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">485.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">440.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125363</pk>
+<priority type="integer">6</priority>
+<title_en>Mental and behavioural disorders</title_en>
+<title_kg>психиканын жана жүрүм-турумдун бузулушу</title_kg>
+<title_ru>психических расстройств и расстройств поведения</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">27.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">21.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">18.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">48.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">46.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125364</pk>
+<priority type="integer">7</priority>
+<title_en>Diseases of the nervous system</title_en>
+<title_kg>нерв системасынын оорулары</title_kg>
+<title_ru>болезней нервной системы</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">401.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">421.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">456.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">463.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">480.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125365</pk>
+<priority type="integer">8</priority>
+<title_en>Diseases of the ear and mastoid process</title_en>
+<title_kg>кулак жана чыкый сөөгүнүн оорулары</title_kg>
+<title_ru>болезней уха и сосцевидного отростка</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="null"/>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="null"/>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="null"/>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="null"/>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">1.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125366</pk>
+<priority type="integer">9</priority>
+<title_en>Diseases of the circulatory system</title_en>
+<title_kg>кан айлануу системасынын оорулары</title_kg>
+<title_ru>болезней системы кровообращения</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">19879.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">20909.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">17188.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">16803.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">17105.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125367</pk>
+<priority type="integer">10</priority>
+<title_en>Diseases of the respiratory system</title_en>
+<title_kg>дем алуу органдарынын оорулары</title_kg>
+<title_ru>болезней органов дыхания</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">1704.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">2718.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">1861.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">1764.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">1905.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125368</pk>
+<priority type="integer">11</priority>
+<title_en>Diseases of the digestive system</title_en>
+<title_kg>тамак сиңирүү органдарынын оорулары</title_kg>
+<title_ru>болезней органов пищеварения</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">2060.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">2075.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">2062.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">2095.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">2094.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125369</pk>
+<priority type="integer">12</priority>
+<title_en>Diseases of the skin and subcutaneous tissue</title_en>
+<title_kg>теринин жана тери астындагы клетчатканын оорулары</title_kg>
+<title_ru>болезней кожи и подкожной клетчатки</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">16.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">15.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">18.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">17.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">14.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125370</pk>
+<priority type="integer">13</priority>
+<title_en>Diseases of the musculoskeletal system and connective tissue</title_en>
+<title_kg>сөөк-булчуң системасынын жана бириктирүүчү ткандардын оорулары</title_kg>
+<title_ru>болезней костно-мышечной системы и соединительной ткани</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">55.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">58.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">68.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">62.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">75.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125371</pk>
+<priority type="integer">14</priority>
+<title_en>Diseases of the genitourinary system</title_en>
+<title_kg>заара-жыныс системаларынын оорулары</title_kg>
+<title_ru>болезней мочеполовой системы</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">378.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">374.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">350.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">409.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">429.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125372</pk>
+<priority type="integer">15</priority>
+<title_en>Pregnancy, childbirth and the puerperium</title_en>
+<title_kg>боюнда бар кездеги, төрөт учурундагы, төрөгөндөн кийинки мезгилдеги оорулар</title_kg>
+<title_ru>беременности, родов и послеродового периода</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">50.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">61.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">43.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">49.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">49.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125373</pk>
+<priority type="integer">16</priority>
+<title_en>Certain conditions originating in the perinatal period</title_en>
+<title_kg>перинаталдык мезгилде пайда болгон айрым абалдар</title_kg>
+<title_ru>отдельных состояний, возникающих в перинатальном периоде</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">1558.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">1618.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">1806.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">1745.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">1499.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125374</pk>
+<priority type="integer">17</priority>
+<title_en>Congenital malformations, deformations and chromosomal abnormalities</title_en>
+<title_kg>тубаса аномалия (өнүгүнүн кемтиги), деформациялар жана хромосомалык бузулуулар</title_kg>
+<title_ru>врожденных аномалий (пороков развития), деформаций и хромосомных нарушений</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">519.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">458.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">488.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">514.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">548.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125375</pk>
+<priority type="integer">18</priority>
+<title_en>Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified</title_en>
+<title_kg>башка рубрикаларда классификацияланбаган клиникалык жана лабораториялык изилдөөлөрдүн жыйынтыгында аныкталган симптомдор, белгилер жана нормадан четтеп кетүүлөр</title_kg>
+<title_ru>симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">1353.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">1051.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">1103.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">1042.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">948.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125376</pk>
+<priority type="integer">19</priority>
+<title_en>Injury, poisoning and certain other consequences of external causes</title_en>
+<title_kg>жаракаттар, уулануулар жана тышкы себептердин таасир этүүсүнүн башка натыйжалары</title_kg>
+<title_ru>травм, отравлений и некоторых других последствий воздействия внешних причин</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">2843.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">2252.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="float">2535.0</value>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="float">2575.0</value>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="float">2849.0</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">125377</pk>
+<priority type="integer">20</priority>
+<title_en>COVID-19</title_en>
+<title_kg>COVID-19</title_kg>
+<title_ru>COVID-19</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2021</key>
+<value type="float">2960.0</value>
+</object>
+<object type="hash">
+<key type="integer">2020</key>
+<value type="float">2448.0</value>
+</object>
+<object type="hash">
+<key type="integer">2019</key>
+<value type="null"/>
+</object>
+<object type="hash">
+<key type="integer">2018</key>
+<value type="null"/>
+</object>
+<object type="hash">
+<key type="integer">2017</key>
+<value type="null"/>
+</object>
+</values>
+</object>
+</data>
+<title>Kyrgyz Republic</title>
+<units>people</units>
+</response>

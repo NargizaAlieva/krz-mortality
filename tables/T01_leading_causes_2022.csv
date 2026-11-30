@@ -1,0 +1,11 @@
+rank,cause,cause_short,deaths,pct_of_all_deaths,sdr_per_100k,rank_by_sdr
+1,Ischaemic heart disease,Ischaemic heart disease,10078.0,32.09963052618168,329.58,1
+2,Cerebrovascular diseases,Stroke (cerebrovascular),3573.0,11.380430628105492,103.19,2
+3,Chronic liver disease and cirrhosis,Chronic liver disease & cirrhosis,1226.0,3.9049560453560965,26.91,3
+4,Chronic lower respiratory diseases,Chronic lower respiratory diseases,781.0,2.4875780354185246,25.67,4
+5,Pneumonia,Pneumonia,710.0,2.2614345776532043,12.9,7
+6,Malignant neoplasm of stomach,Stomach cancer,611.0,1.9461077844311376,15.47,5
+7,COVID-19,COVID-19,506.0,1.61167027646834,14.82,6
+8,"Malignant neoplasm of trachea, bronchus and lung",Lung cancer,472.0,1.5033762262708625,11.97,8
+9,Diabetes mellitus,Diabetes mellitus,431.0,1.3727863422091986,10.95,9
+10,Motor vehicle traffic accidents,Road traffic (motor vehicle),377.0,1.2007899095426169,7.01,10

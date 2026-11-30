@@ -1,0 +1,10 @@
+feature,mean_abs_shap,share_pct,group
+Neighbours' birth rate,21.742,24.78,spatial (neighbours)
+Neighbours' SDR,21.106,24.055,spatial (neighbours)
+Distance to Bishkek,12.673,14.444,own rayon
+log population density,8.561,9.757,own rayon
+Neighbours' distance to Bishkek,7.432,8.47,spatial (neighbours)
+Infant mortality,6.074,6.923,own rayon
+Neighbours' infant mortality,4.725,5.385,spatial (neighbours)
+Birth rate,3.152,3.593,own rayon
+Neighbours' log density,2.276,2.594,spatial (neighbours)

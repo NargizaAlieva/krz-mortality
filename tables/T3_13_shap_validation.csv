@@ -1,0 +1,4 @@
+check,value
+efficiency |sum(phi)+base-f(x)| max,4.547473508864641e-13
+sampling (64 antithetic perms) vs exact: correlation,0.9999974464015969
+sampling vs exact: mean abs difference (SDR units),0.0217785503390633

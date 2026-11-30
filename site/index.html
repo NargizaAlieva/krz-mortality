@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kyrgyzstan Mortality Atlas</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Golos+Text:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE occasion-website about a serious subject: calm, atmospheric, exact numbers, no alarm
+   IDEA a mountain atlas of Kyrgyzstan: the Tian Shan ridge is the mortality curve, heart disease a red range in front
+   PICTURE hero landscape: sky, the flag's sun, far ranges, the data ridge 1981-2022, the red IHD hills; chapters below as atlas plates
+   COLOUR sky blue to white, mountain slate #34536b, snow white, Kyrgyz red #e3120b, sun yellow #ffc400; night #0d1820
+   TYPE Unbounded 500/700 for headings + Golos Text for text (both with Cyrillic)
+   LAYOUT laptop: full-bleed scene with title in the sky corner, stat chips under it, chapters as rounded plates; phone: scene shorter, everything stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0d1820);--ink:light-dark(#14202a,#e6eef3);--ink2:light-dark(#57687a,#9db0bf);--rule:light-dark(#dbe4ea,#22364a);--card:light-dark(#f2f7fa,#132532);--sky1:light-dark(#cfe4f5,#0b1a2a);--sky2:light-dark(#f4f9fd,#16304a);--far:light-dark(#b9d0e2,#1e3a52);--mid:light-dark(#8eb0c9,#28506d);--ridge:light-dark(#34536b,#5b85a6);--snow:light-dark(#ffffff,#dfe9f0);--red:light-dark(#e3120b,#f2382c);--sun:#ffc400;--c2:light-dark(#2a78d6,#3987e5);--c3:light-dark(#1baf7a,#199e70);--c4:light-dark(#eda100,#b98000);--c5:light-dark(#6250d6,#7d6ff0);--mass:light-dark(#c4d6e3,#2c4a60)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Golos Text",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Golos Text",sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(30px,4.6vw,54px);font-weight:700;max-width:16ch}
+h2{font-size:clamp(24px,3vw,36px);font-weight:700;max-width:22ch}
+h3{font-size:16px;font-weight:500;margin-bottom:10px;line-height:1.3}
+p{margin:0 0 12px;max-width:66ch}
+.wrap{max-width:1200px;margin:0 auto;padding:0 max(4vw,16px)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule)}
+.top .wrap{display:flex;align-items:center;gap:14px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font:700 15px Unbounded,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none;justify-content:center}
+nav a{color:var(--ink2);text-decoration:none;font-size:15px;padding:10px 10px;white-space:nowrap;flex:none;border-radius:20px}
+nav a:hover{color:var(--ink);background:var(--card)}
+.lang{display:flex;background:var(--card);border-radius:22px;padding:3px;margin-left:auto}
+.lang button{font:600 14px "Golos Text",sans-serif;background:none;color:var(--ink2);border:0;border-radius:20px;padding:8px 14px;min-height:40px;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.hero{position:relative;background:linear-gradient(180deg,var(--sky1),var(--sky2) 70%);overflow:hidden}
+.hero .wrap{position:relative;z-index:2;padding-top:clamp(36px,6vw,80px)}
+.hero p.sub{font-size:clamp(17px,1.6vw,20px);color:var(--ink2);margin-top:16px;max-width:46ch}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:26px;font-weight:600;text-decoration:none;font-size:16px}
+.btn.a{background:var(--red);color:#fff}.btn.b{background:var(--bg);color:var(--ink);border:1px solid var(--rule)}
+.scene{position:relative;height:clamp(320px,40vw,500px);margin-top:-30px}
+.scene svg{position:absolute;inset:0;width:100%;height:100%}
+.stats{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:22px;padding-bottom:22px}
+.stat{background:var(--bg);border-radius:18px;padding:18px 20px;box-shadow:0 1px 0 var(--rule),0 8px 24px color-mix(in srgb,var(--ridge) 14%,transparent)}
+.stat b{display:block;font:700 clamp(28px,3vw,38px)/1 Unbounded,sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.stat b.r{color:var(--red)}
+.stat span{display:block;font-size:14px;color:var(--ink2);margin-top:8px;line-height:1.4}
+.qs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.q{display:block;background:var(--card);border-radius:18px;padding:20px;text-decoration:none;color:var(--ink);transition:transform .2s}
+.q:hover{transform:translateY(-3px)}
+.q svg{width:44px;height:44px;margin-bottom:12px}
+.q b{display:block;font:500 17px/1.3 Unbounded,sans-serif;margin-bottom:6px}
+.q span{font-size:15px;color:var(--ink2)}
+.ch{padding:clamp(48px,7vw,96px) 0 0}
+.kicker{display:inline-block;font-size:14px;font-weight:600;color:var(--red);margin-bottom:10px}
+.intro{font-size:18px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:28px}
+.grid2.w{grid-template-columns:minmax(0,1.45fr) minmax(0,1fr)}
+.plate{background:var(--card);border-radius:22px;padding:clamp(18px,2.4vw,28px)}
+.fig{position:relative;min-height:330px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.fig.short{min-height:250px}.fig.mapfig{min-height:0;aspect-ratio:2/1}
+svg text{font:13px "Golos Text",sans-serif;fill:var(--ink2);paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}
+svg .lab{fill:var(--ink);font-weight:600}
+.ctrl{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.ctrl button{font:500 14px "Golos Text",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:22px;padding:8px 15px;min-height:42px;cursor:pointer}
+.ctrl button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--c2);outline-offset:2px}
+.note{font-size:14px;color:var(--ink2);margin:10px 0 0}
+.rows{display:grid;gap:8px}
+.row{display:grid;grid-template-columns:minmax(0,10.5em) minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px}
+.bar{height:12px;border-radius:6px;background:var(--mass)}
+.bar.r{background:var(--red)}.bar.b{background:var(--c2)}
+.val{white-space:nowrap;font-variant-numeric:tabular-nums;text-align:right;font-weight:600;min-width:4em}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-weight:600;color:var(--ink2);border-bottom:1px solid var(--rule);padding:8px 6px}
+td{border-bottom:1px solid var(--rule);padding:8px 6px}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.scroll{overflow-x:auto}
+.facts{display:grid;gap:12px}
+.fact{background:var(--bg);border-radius:16px;padding:14px 16px;font-size:15px;line-height:1.45}
+.fact b{display:block;font:700 22px Unbounded,sans-serif;margin-bottom:4px}
+.countries{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-top:24px}
+.cty{border-radius:16px;padding:14px;background:var(--card);border-top:5px solid var(--c)}
+.cty b{display:block;font:700 26px Unbounded,sans-serif;letter-spacing:-.03em}
+.cty span{font-size:13px;color:var(--ink2)}
+.cty.kg{background:color-mix(in srgb,var(--red) 10%,var(--card))}
+.night{background:light-dark(#14283a,#081118);color:#e6eef3;border-radius:28px;padding:clamp(20px,3vw,36px);margin-top:28px}
+.night h3{color:#fff}
+.night .ctrl button{background:transparent;color:#e6eef3;border-color:#3a5470}
+.night .ctrl button[aria-pressed=true]{background:#e6eef3;color:#14283a}
+.night svg text{stroke:#14283a;fill:#c9d6e0}.night svg .lab{fill:#fff}
+.night .note,.night .legend{color:#a9bccb}
+.map path{stroke:#14283a;stroke-width:.8;cursor:pointer}
+.map path:hover{stroke:#fff;stroke-width:1.6}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:var(--ink2);margin-top:10px}
+.legend i{display:inline-block;width:14px;height:10px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.obl .row{font-size:14px;color:#e6eef3}.obl .bar{background:#4b84d2}
+.orn{height:24px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24' viewBox='0 0 48 24'%3E%3Cg fill='none' stroke='%23e3120b' stroke-width='2.2' stroke-linecap='round'%3E%3Cpath d='M24 22V12C24 5 15 2 12 7C9.5 11 15 13.5 16.5 9'/%3E%3Cpath d='M24 12C24 5 33 2 36 7C38.5 11 33 13.5 31.5 9'/%3E%3Cpath d='M0 22H48' stroke-width='1.2' opacity='.5'/%3E%3C/g%3E%3C/svg%3E") repeat-x left center/48px 24px;opacity:.75;margin-bottom:clamp(28px,4vw,48px)}
+.tl{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(210px,1fr);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:26px;padding:6px 2px 10px}
+.tlc{scroll-snap-align:start;position:relative;padding:22px 16px 16px;background:var(--card);border-radius:18px}
+.tlc::before{content:"";position:absolute;left:16px;top:-6px;width:12px;height:12px;border-radius:50%;background:var(--red);box-shadow:0 0 0 4px var(--bg)}
+.tlc .yr{font:700 30px/1 Unbounded,sans-serif;letter-spacing:-.03em}
+.tlc .v{font-weight:700;color:var(--red);margin:6px 0 4px;white-space:nowrap}
+.tlc p{font-size:15px;color:var(--ink2);margin:0;line-height:1.45}
+.tlline{height:2px;background:linear-gradient(90deg,var(--red),var(--rule));margin-top:24px;margin-bottom:-24px}
+.pict{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:28px;align-items:center;margin-top:28px}
+.pgrid{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:4px}
+.pgrid svg{width:100%;height:auto;display:block}
+.pleg{display:grid;gap:8px;margin-top:14px}
+.pleg div{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:center;font-size:15px}
+.pleg i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.pleg b{font:700 18px Unbounded,sans-serif}
+.big2{font:700 clamp(40px,6vw,72px)/1 Unbounded,sans-serif;letter-spacing:-.04em;color:var(--red)}
+.vessels{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:16px}
+.vessel{text-align:center;font-size:13px;color:var(--ink2)}
+.vessel svg{width:100%;max-width:70px;height:auto;display:block;margin:0 auto 6px}
+.vessel b{display:block;color:var(--ink);font:700 17px Unbounded,sans-serif}
+.tip{position:fixed;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:8px 11px;border-radius:10px;max-width:260px;z-index:9;display:none;line-height:1.45}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.chip{background:var(--bg);border-radius:14px;padding:10px 14px;font-size:14px;color:var(--ink2)}
+.chip b{font:700 20px Unbounded,sans-serif;display:block;color:var(--ink)}
+details{margin-top:20px;border-radius:16px;padding:14px 18px}
+summary{cursor:pointer;font-weight:600}
+ul{margin:10px 0 0;padding-left:20px}li{margin-bottom:6px;max-width:68ch}
+.about{background:var(--ridge);color:#fff;margin-top:clamp(56px,8vw,110px);padding:clamp(40px,6vw,80px) 0}
+.about h2,.about h3{color:#fff}.about p,.about li{color:#e3edf5}
+.about .grid2{align-items:start}
+.about .card2{background:rgba(255,255,255,.1);border-radius:18px;padding:20px}
+footer{padding:26px 0;font-size:14px;color:var(--ink2)}
+.sim h3{margin:14px 0 8px}
+.lbl{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:15px;font-weight:600}
+.lbl b{color:var(--red);font:700 20px Unbounded,sans-serif}
+input[type=range]{width:100%;accent-color:var(--red);height:32px;margin:2px 0 4px}
+input[type=number]{font:600 17px "Golos Text",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:10px 12px;width:100%;max-width:220px;min-height:46px;margin:6px 0 10px}
+.saved{font:700 clamp(40px,5vw,60px)/1 Unbounded,sans-serif;letter-spacing:-.04em;color:var(--red);margin-top:18px}
+.lives{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:3px;max-width:300px;margin:12px 0 4px}
+.lives svg{width:100%;height:auto;display:block}
+.verdict{border-radius:14px;padding:12px 14px;font-size:15px;line-height:1.45;background:var(--bg);border-left:5px solid var(--vc,var(--ink2));margin-top:14px}
+.fig.tiny{min-height:96px}
+select{font:600 16px "Golos Text",sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:10px 12px;min-height:46px;width:100%;max-width:360px;margin-bottom:10px}
+.rhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:6px}
+.rhead b{font:700 26px Unbounded,sans-serif;letter-spacing:-.03em}
+.map path.sel{stroke:#fff;stroke-width:3}
+.wf .row{grid-template-columns:minmax(0,12em) minmax(0,1fr) auto}
+@media(max-width:600px){.wf .row{grid-template-columns:minmax(0,8em) minmax(0,1fr) auto}}
+.simL{display:flex;flex-direction:column}.simL .fig{flex:1;min-height:360px}
+@media(max-width:960px){.stats,.qs{grid-template-columns:repeat(2,minmax(0,1fr))}.countries{grid-template-columns:repeat(3,minmax(0,1fr))}nav{display:none}}
+@media(max-width:760px){.grid2,.grid2.w{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.pict{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.pgrid{grid-template-columns:repeat(10,minmax(0,1fr))}.vessels{gap:6px}.vessel b{font-size:14px}.logo span{display:none}.countries{grid-template-columns:repeat(2,minmax(0,1fr))}.row{grid-template-columns:minmax(0,7.5em) minmax(0,1fr) auto;font-size:14px}table{font-size:13px}th,td{padding:6px 4px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.q{transition:none}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="#top"><svg width="30" height="30" viewBox="-15 -15 30 30" aria-hidden="true"><g id="sunrays"></g><circle r="8.2" fill="#e3120b"/><circle r="6.4" fill="#ffc400"/><path d="M-5 -3.6h10M-5 0h10M-5 3.6h10M-2.6 -5.8v11.6M2.6 -5.8v11.6" stroke="#e3120b" stroke-width="1.1"/></svg><span data-t="logo">Mortality Atlas</span></a>
+  <nav aria-label="Sections"><a href="#causes" data-t="n1"></a><a href="#people" data-t="n2"></a><a href="#neighbours" data-t="n4"></a><a href="#map-ch" data-t="n6"></a><a href="#future" data-t="n5"></a><a href="#sim" data-t="n10"></a><a href="#about" data-t="n9"></a></nav>
+  <div class="lang" role="group" aria-label="Language"><button id="l-en" aria-pressed="true">EN</button><button id="l-ru" aria-pressed="false">RU</button></div>
+</div></header>
+
+<main id="top">
+<section class="hero">
+  <div class="wrap">
+    <h1 data-t="h1"></h1>
+    <p class="sub" data-t="sub"></p>
+    <div class="btns"><a class="btn a" href="#causes" data-t="go1"></a><a class="btn b" href="#map-ch" data-t="go2"></a></div>
+  </div>
+  <div class="scene"><svg id="scene" role="img" aria-label="Mountain ridge drawn from all-cause mortality 1981-2022"></svg></div>
+</section>
+<div class="wrap">
+  <div class="stats" id="stats"></div>
+  <div class="qs" id="qs"></div>
+</div>
+
+<section class="ch" id="story"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k0"></span><h2 data-t="storyH"></h2>
+  <div class="tlline" aria-hidden="true"></div>
+  <div class="tl" id="timeline"></div>
+</div></section>
+
+<section class="ch" id="causes"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k1"></span><h2 data-t="causesH"></h2><p class="intro" data-t="causesI"></p>
+  <div class="plate pict"><div><h3 data-t="pictH"></h3><div class="big2" id="pictBig"></div><p class="note" data-t="pictSub"></p><div class="pleg" id="pictLeg"></div></div><div class="pgrid" id="pict" role="img"></div></div>
+  <div class="grid2">
+    <div class="plate"><h3 data-t="leadingH"></h3><div class="rows" id="leading"></div></div>
+    <div class="plate"><h3 data-t="trendH"></h3><div class="ctrl" id="causeBtns"></div><div class="ctrl" id="sexBtns"></div><div class="fig"><svg id="trendChart" role="img"></svg></div><p class="note" id="trendCap"></p></div>
+  </div>
+</div></section>
+
+<section class="ch" id="people"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k2"></span><h2 data-t="sexH"></h2><p class="intro" data-t="sexI"></p>
+  <div class="plate" style="margin-top:28px"><h3 data-t="lifeH"></h3><div class="fig short"><svg id="lifeLine" role="img"></svg></div><p class="note" data-t="lifeNote"></p></div>
+  <div class="grid2">
+    <div class="plate"><h3 data-t="longH"></h3><div class="fig"><svg id="longChart" role="img"></svg></div><p class="note" data-t="longNote"></p></div>
+    <div class="plate"><h3 data-t="ageH"></h3><div class="rows" id="ageRows"></div><p class="note" data-t="ageNote"></p></div>
+  </div>
+</div></section>
+
+<section class="ch" id="quality"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k3"></span><h2 data-t="qualH"></h2><p class="intro" data-t="qualI"></p>
+  <div class="grid2 w">
+    <div class="plate"><h3 data-t="evrH"></h3><div class="rows" id="evr"></div><p class="note" data-t="evrNote"></p></div>
+    <div class="plate"><div class="facts" id="facts"></div></div>
+  </div>
+</div></section>
+
+<section class="ch" id="neighbours"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k4"></span><h2 data-t="caH"></h2><p class="intro" data-t="caLead"></p>
+  <div class="countries" id="countries"></div>
+  <div class="grid2 w">
+    <div class="plate"><div class="ctrl" id="caBtns"></div><div class="fig"><svg id="caChart" role="img"></svg></div><p class="note" data-t="caNote"></p></div>
+    <div class="plate"><h3 data-t="heatH"></h3><div class="scroll"><table id="heat"></table></div><p class="note" data-t="heatNote"></p></div>
+  </div>
+  <div class="grid2">
+    <div class="plate"><h3 data-t="compH"></h3><div class="fig short"><svg id="compChart" role="img"></svg></div></div>
+    <div class="plate"><h3 data-t="vesH"></h3><div class="vessels" id="vessels"></div><p data-t="compText"></p></div>
+  </div>
+</div></section>
+
+<section class="ch" id="map-ch"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k5"></span><h2 data-t="distH"></h2><p class="intro" data-t="distLead"></p>
+  <div class="night">
+    <div class="ctrl" id="mapBtns"></div>
+    <div class="grid2 w" style="margin-top:8px">
+      <div><div class="fig mapfig"><svg id="map" class="map" role="img"></svg></div><div class="legend" id="mapLegend"></div></div>
+      <div><h3 data-t="oblH"></h3><div class="rows obl" id="oblasts"></div><p class="note" data-t="oblNote"></p></div>
+    </div>
+  </div>
+  <div class="grid2 w" id="rayon">
+    <div class="plate"><h3 data-t="rcH"></h3><label for="raySel" class="note" style="display:block;margin:0 0 6px" data-t="rcPick"></label><select id="raySel"></select>
+      <div class="rhead" id="rayHead"></div><div class="fig short"><svg id="rayChart" role="img"></svg></div><div class="legend" id="rayLeg"></div><p class="note" id="rayNote"></p></div>
+    <div class="plate wf"><h3 data-t="whyH"></h3><p class="note" style="margin-top:0" id="whyLead"></p><div class="rows" id="whyRows"></div><p class="note" data-t="whyNote"></p></div>
+  </div>
+  <div class="grid2">
+    <div class="plate"><h3 data-t="moranH"></h3><div class="fig short"><svg id="moranChart" role="img"></svg></div></div>
+    <div class="plate"><h3 data-t="gapH"></h3><div class="fig short"><svg id="spreadChart" role="img"></svg></div><p class="note" data-t="gapNote"></p></div>
+  </div>
+  <div class="plate" style="margin-top:20px"><h3 data-t="spH"></h3><p data-t="spText"></p><div class="ctrl" id="regBtns"></div><div class="fig short"><svg id="coefChart" role="img"></svg></div><div class="legend" id="coefLeg"></div><div class="chips" id="regFit"></div><p class="note" data-t="coefNote"></p></div>
+</div></section>
+
+<section class="ch" id="future"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k6"></span><h2 data-t="fcH"></h2><p class="intro" data-t="fcLead"></p>
+  <div class="grid2 w">
+    <div class="plate"><div class="ctrl" id="tgtBtns"></div><div class="ctrl" id="hBtns"></div><div class="fig"><svg id="fcChart" role="img"></svg></div></div>
+    <div class="plate"><h3 data-t="mtH"></h3><div class="rows" id="board"></div><p class="note" data-t="mtNote"></p><h3 style="margin-top:18px" data-t="nextH"></h3><div class="chips" id="nextFc"></div></div>
+  </div>
+  <div class="plate" style="margin-top:20px"><h3 data-t="abH"></h3><p class="note" style="margin-top:0" data-t="abLead"></p><div class="rows wf" id="abRows"></div><div class="legend" id="abLeg"></div><p class="note" id="abNote"></p></div>
+</div></section>
+
+<section class="ch" id="why"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k7"></span><h2 data-t="xaiH"></h2><p class="intro" data-t="xaiLead"></p>
+  <div class="plate" style="margin-top:28px"><h3 data-t="tugH"></h3><div class="fig short"><svg id="tug" role="img"></svg></div><p class="note" data-t="tugNote"></p></div>
+  <div class="grid2">
+    <div class="plate"><h3 data-t="shapRH"></h3><div class="rows" id="shapR"></div><p class="note" data-t="shapRNote"></p></div>
+    <div class="plate"><h3 data-t="shapTH"></h3><div class="rows" id="shapT"></div><p class="note" data-t="shapTNote"></p></div>
+  </div>
+</div></section>
+
+<section class="ch" id="sure"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k8"></span><h2 data-t="unH"></h2><p class="intro" data-t="unLead"></p>
+  <div class="plate" style="margin-top:28px"><h3 data-t="coneH"></h3><div class="fig"><svg id="cone" role="img"></svg></div><div class="legend" id="coneLeg"></div></div>
+  <div class="grid2">
+    <div class="plate"><h3 data-t="ivH"></h3><div class="fig short"><svg id="ivChart" role="img"></svg></div><div class="legend" id="ivLegend"></div></div>
+    <div class="plate"><h3 data-t="covH"></h3><div class="rows" id="cov"></div><p class="note" data-t="covNote"></p></div>
+  </div>
+</div></section>
+
+<section class="ch" id="sim"><div class="wrap">
+  <div class="orn" aria-hidden="true"></div>
+  <span class="kicker" data-t="k9"></span><h2 data-t="simH"></h2><p class="intro" data-t="simLead"></p>
+  <div class="grid2 w">
+    <div class="plate simL"><div class="ctrl" id="sTgt"></div><div class="ctrl" id="sMod"></div><div class="fig"><svg id="simChart" role="img"></svg></div><div class="legend" id="simLeg"></div><p class="note" data-t="simNote"></p></div>
+    <div class="plate sim">
+      <div class="lbl"><label for="eff" data-t="simEff"></label><b id="effV"></b></div>
+      <input type="range" id="eff" min="0" max="30" step="1" value="10">
+      <h3 data-t="simStart"></h3><div class="ctrl" id="sStart"></div>
+      <h3 data-t="simHor"></h3><div class="ctrl" id="sHor"></div>
+      <div class="ctrl" id="sRamp"></div>
+      <div class="saved" id="savedN"></div><div class="note" id="savedT"></div>
+      <div class="lives" id="lives" role="img"></div><div class="note" id="livesU"></div>
+      <div class="verdict" id="detect"></div>
+    </div>
+  </div>
+  <div class="grid2" style="margin-top:28px">
+    <div class="plate sim"><h3 data-t="chkH"></h3><p class="note" style="margin-top:0" data-t="chkLead"></p>
+      <h3 data-t="chkYear"></h3><div class="ctrl" id="cYear"></div>
+      <label class="lbl" for="cVal"><span data-t="chkVal"></span></label><input id="cVal" type="number" inputmode="decimal" step="0.1" min="0">
+      <div class="fig tiny"><svg id="strip" role="img"></svg></div><div class="verdict" id="cVerdict"></div></div>
+    <div class="plate"><h3 data-t="histH"></h3><div class="fig short"><svg id="simHist" role="img"></svg></div><div class="legend" id="histLeg"></div><p class="note" data-t="histNote"></p></div>
+  </div>
+</div></section>
+
+<section class="about" id="about"><div class="wrap">
+  <h2 data-t="aboutH"></h2>
+  <div class="grid2">
+    <div><p data-t="about1"></p><p data-t="about2"></p></div>
+    <div class="card2"><h3 data-t="srcH"></h3><ul id="srcList"></ul></div>
+  </div>
+  <details style="background:rgba(255,255,255,.1)"><summary data-t="limH"></summary><ul id="limList"></ul></details>
+</div></section>
+</main>
+<footer><div class="wrap"><p data-t="foot1"></p></div></footer>
+<div class="tip" id="tip" role="status"></div>
+<script src="data.js"></script>
+<script>
+{
+const D = window.KGZ;
+const CA = ["KGZ", "KAZ", "UZB", "TJK", "TKM"];
+const COL = {KGZ: "--red", KAZ: "--c2", UZB: "--c3", TJK: "--c4", TKM: "--c5"};
+const T = {
+en: {logo: "Mortality Atlas", n1: "Causes", n2: "People", n4: "Neighbours", n6: "Map", n5: "Forecasts", n10: "Simulator", n9: "About",
+ h1: "How Kyrgyzstan lives longer, and what still holds it back",
+ sub: "Death rates have fallen by a third since 2000. Heart disease has barely moved. An interactive look at twenty years of mortality data, the country's rayons and its neighbours.",
+ go1: "Explore the findings", go2: "Open the map", ridge: "All causes", ridgeIhd: "Heart disease", peak: "peak",
+ s1: "all-cause mortality since 2000", s2: (n) => `of deaths are from heart disease (${n} in 2022)`, s3: "years of life expectancy, the highest in Central Asia", s4: "rayons mapped from official statistics",
+ q: [["What do people die of?", "Causes and twenty-year trends", "causes"], ["Who is most at risk?", "Men, women and age groups", "people"], ["Where is it highest?", "A map of 41 rayons", "map-ch"], ["What comes next?", "Forecasts and their uncertainty", "future"]],
+ k0: "Forty years in six moments", storyH: "From the 1990s peak to the longest lives in the region",
+ tl: [["1994", "peak", "The highest all-cause death rate on record."], ["2000", "start", "Deaths start to be coded in ICD-10; our analysis begins here."], ["2012", "ihd", "Heart disease reaches its peak, then slowly declines."], ["2020", "covid", "COVID-19: the all-cause rate jumps in a single year."], ["2022", "low", "The lowest all-cause rate on record."], ["2023", "le", "Life expectancy reaches its highest level, the best in Central Asia."]],
+ tlv: {peak: (v) => `${v} per 100,000`, start: (v) => `${v} per 100,000`, ihd: (v) => `heart disease ${v}`, covid: (v) => `+${v}% in one year`, low: (v) => `${v} per 100,000`, le: (v) => `${v} years`},
+ pictH: "Of every 100 deaths in Kyrgyzstan in 2022", pictSub: "were caused by five diseases. Each figure is one death in a hundred.", other: "Other causes",
+ lifeH: "How long a newborn can expect to live: 2000 and 2023", lifeNote: "WHO life expectancy at birth. Hollow figures: 2000; filled figures: 2023. Women still live about six years longer than men.",
+ lifeM: "Men", lifeF: "Women", gap: (v) => `gap ${v} years`, gain: (v) => `+${v} years`,
+ vesH: "Share of deaths that are registered, latest year", vesNote: "registered",
+ tugH: "Tug of war inside the forecast: Kyrgyzstan, heart disease, 2022 to 2025", tugNote: "Start: the model's average forecast across all countries. Red features pull towards a slower decline, blue towards a faster one; together they end exactly at Kyrgyzstan's forecast. Percentage change over three years.",
+ avgC: "Average forecast", kgzF: "Kyrgyzstan", restF: "Other features",
+ coneH: "The cone of uncertainty: heart disease in Kyrgyzstan to 2025", coneReg: "Registered", coneF: "Forecast",
+ k1: "Chapter 1 · Causes", k2: "Chapter 2 · People", k3: "Chapter 3 · The numbers", k4: "Chapter 4 · Neighbours", k5: "Chapter 5 · Places", k6: "Chapter 6 · Forecasts", k7: "Chapter 7 · Explanations", k8: "Chapter 8 · Uncertainty",
+ allc: "All causes", ihd: "Heart disease", stroke: "Stroke", liver: "Liver and cirrhosis", clrd: "Chronic lung disease", pneumonia: "Pneumonia",
+ both: "Both sexes", male: "Men", female: "Women",
+ causesH: "Half of all deaths come from five causes", causesI: "Ischaemic heart disease alone takes one death in three. Stroke and chronic lung disease fell steeply; heart disease rose until 2012 and is only back where it started.",
+ leadingH: "Leading causes, share of registered deaths in 2022", trendH: "Age-standardised death rate per 100,000",
+ trendCap: (c, a, lo, hi, p) => `${c}: ${p > 0 ? "+" : ""}${p}% since 2000; average yearly change before COVID ${a}% (95% CI ${lo} to ${hi}).`,
+ sexH: "Men die 1.65 times as often as women", sexI: "The gap has not narrowed in twenty years, and at working ages it reaches 2.3 times.",
+ longH: "All causes by sex, 1981–2022", longNote: "Dashed line: new disease classification (ICD-10) from 2000. No data for 1983–1984.",
+ ageH: "How many times men's mortality exceeds women's, by age, 2022", ageNote: "Ratio of male to female age-standardised death rates.",
+ qualH: "How far can we trust the numbers?", qualI: "Registration in Kyrgyzstan is close to complete. WHO estimates agree on the total but redistribute some causes.",
+ evrH: "WHO estimates per registered death, 2023", evrNote: "1 = estimate equals registration. Red: estimate differs by more than 30%. Part of the road-injury gap is definitional.",
+ facts: [["0", "difference between national and WHO death totals, 2017–2021"], ["2000", "first year of the analysis: the coding change makes earlier years incomparable"], ["2.8%", "deaths with ill-defined causes in 2022, down from 9% in the mid-1990s"], ["4.7×", "WHO estimate of homicide versus registration; some may be recorded as undetermined intent"]],
+ caH: "Kyrgyzstan among its neighbours", caLead: "Registered data are complete only for Kyrgyzstan and Kazakhstan, so all five countries are compared on WHO Global Health Estimates: one method for every country and year.",
+ le: "years, 2023", caAll: "All causes", caIhd: "Heart disease", caStroke: "Stroke", caLe: "Life expectancy",
+ caNote: "WHO Global Health Estimates 2000–2023, age-standardised to the European standard population; life expectancy from the WHO Global Health Observatory.",
+ heatH: "Death rates by cause, 2023 (per 100,000)", heatNote: "Red: above the five-country average, blue: below. Kyrgyzstan has the region's highest road-injury rate and its lowest stroke and diabetes rates.",
+ compH: "WHO-estimated deaths per registered death", compText: "Kyrgyzstan's death registration is, with Kazakhstan's, the most complete in the region: in 2021–2023 WHO adds almost nothing (0.99–1.01). Uzbekistan, Tajikistan and Turkmenistan still miss roughly 10–20% of deaths and report with gaps.",
+ distH: "High in the centre and north-east, low in the south", distLead: "Official age-standardised death rates of the National Statistical Committee for 40 rayons and Tokmok. Nothing is estimated or filled in. Hover or tap a rayon.",
+ mP1: "2016–2019", mP2: "2022–2023", mCh: "Change", mLisa: "Clusters", hh: "High–high cluster", ll: "Low–low cluster", lh: "Low among high", hl: "High among low", ns: "Not significant",
+ oblH: "Oblasts and cities, 2016–2019", oblNote: "Per 100,000, age-standardised. Bishkek has the lowest rate; Naryn the highest.",
+ moranH: "Do neighbouring rayons look alike? (Moran's I by year)", spH: "What explains the differences between rayons?", spText: "Rayons farther from Bishkek and more densely populated have lower mortality. Spatial models, which also account for the neighbours, fit slightly better than ordinary regression and remove the leftover clustering. After COVID (2022–2023) none of the factors is significant any more.",
+ rcH: "Rayon card", rcPick: "Choose a rayon or click it on the map", rcNow: (y) => `per 100,000 in ${y}`,
+ rReg: "Registered", rPers: "Forecast: same as last year", rRf: "Forecast: Random Forest with neighbours",
+ rNote: (p, m) => `One-year-ahead test forecasts (2019 and 2022–2025). Across all rayons the simple "same as last year" forecast was more accurate (average error ${p}) than the models (${m}): yearly changes in a rayon are mostly random.`,
+ rChanged: "Boundaries changed in 2024: later values are not comparable and were not forecast.",
+ whyH: "Why is this rayon higher or lower?", whyLead: (b, pr, ob) => `Average for all rayons ${b}. The model puts this rayon at ${pr} (registered: ${ob}). Each bar shows how much a factor moves it up (red) or down (blue). Death rate per 100,000, average for 2016–2019.`,
+ whyNote: "SHAP for the rayon Random Forest. These are associations inside the model, not causes.", whyTotal: "Model estimate",
+ gapH: "How far apart are the rayons?", gapNote: "Each bar spans the lowest to the highest rayon; the dot is the median; the number above shows how many times higher the top rayon is than the bottom one. In 2024 nine rayons changed their boundaries.",
+ coefNote: "Change in deaths per 100,000 when a factor is one standard deviation higher. Lines show 95% confidence intervals: a line that crosses zero means the effect is not significant. 41 rayons.",
+ regP1: "2016–2019", regP2: "2022–2023 (after COVID)", mOLS: "Ordinary regression", mSAR: "Spatial lag", mSEM: "Spatial error", fitT: (a, r) => `AIC ${a} · R² ${r}`,
+ tcbr: "Birth rate", timr: "Infant mortality", tdens: "Population density", tdist: "Distance to Bishkek",
+ abH: "Do social and economic factors help the forecast?", abLead: "The same models were trained twice: with all factors (GDP, alcohol, physicians, obesity and others) and with only the disease's own past. Bars show how the error changes when the factors are added. Test years 2018–2019, 51 countries.",
+ abHelp: "Factors help (error falls)", abHurt: "Factors hurt (error rises)",
+ abNote1: "One year ahead the factors barely help: small gains for heart disease in the tree models (and for stroke with Random Forest), clear losses for all causes. Most of the signal is in mortality's own trend.",
+ abNote: "Three years ahead: most of the signal is still in mortality's own trend. Factors help tree models for heart disease and all causes, but not for stroke, and they never help linear regression. One reason: physicians, beds and health spending series stop in 2014.",
+
+ fcH: "Can we see the next few years?", fcLead: "Five models were trained on 51 countries of the WHO European Region, 2000–2022, using only data available at the time of each forecast. Three years ahead, Random Forest and XGBoost cut the error by more than a third.",
+ tIhd: "Heart disease", tCvd: "Stroke", tAllc: "All causes", h1b: "1 year ahead", h3b: "3 years ahead", actual: "Registered",
+ persistence: "Naive (no change)", drift: "Trend", linear: "Linear regression", random_forest: "Random Forest", xgboost: "XGBoost",
+ mtH: "Average error, 51 countries, 2018–2019", mtNote: "Per 100,000. Shorter is better. In 2020–2022 no model beat the naive forecast: nothing in past data foreshadowed COVID.",
+ nextH: "Kyrgyzstan from 2022: Random Forest forecast",
+ xaiH: "Why do the models predict what they predict?", xaiLead: "SHAP splits every prediction into the contribution of each feature. Our implementation matches the standard shap package.",
+ shapRH: "Rayon differences: what matters most", shapRNote: "Red: features of neighbouring rayons, 65% of the total.",
+ shapTH: "Heart-disease forecast for Kyrgyzstan: what pushes it", shapTNote: "Percentage points of the predicted 3-year change. Red pushes towards a slower decline, blue towards a faster one. Associations inside the model, not causes.",
+ k9: "Chapter 9 · Try it yourself", simH: "What could a health programme achieve?",
+ simLead: "Pick a disease and the effect you expect from a programme: from a clinical trial, a pilot elsewhere or a policy target. The model supplies the baseline, what is likely without the programme. The simulator turns the difference into lives and shows whether the change would stand out from normal forecast error.",
+ simEff: "Expected reduction in the death rate", simStart: "Programme starts in", simHor: "Look ahead to", rampNow: "Full effect from the first year", ramp2: "Effect builds up over 2 years",
+ sReg: "Registered", sBase: "Without the programme (model)", sProg: "With the programme", sBand: "Normal forecast error (90%)", sExt: "extrapolation",
+ savedT: (a, b) => `deaths averted, ${a}–${b} (approximate)`, savedNone: "The programme starts after the chosen year: nothing to count yet.",
+ livesU: (u) => u === 1 ? "Each figure is one person." : `Each figure is about ${u} people.`,
+ detYes: (y) => `Visible in the data: in ${y} the programme line drops below the band of normal forecast error.`,
+ detNo: "Would not stand out: the change stays inside normal forecast error, so registered data alone could not show that the programme worked.",
+ need: (e, y) => `To stand out by ${y}, the effect would need to be at least ${e}%.`,
+ simNote: "How it is computed: 2023 and 2025 are the models' 1- and 3-year forecasts from 2022; 2024 is interpolated; 2026–2027 continue the model's trend (the models were not trained that far, so the band is widened). Deaths are scaled from 2022 registered deaths with the population held at its 2022 size. The band is the 90th percentile of the models' errors in the ordinary test years 2018–2019. The effect is your assumption: the model cannot predict what a new programme will do. Models can disagree (try stroke); that is part of the uncertainty.",
+ chkH: "After launch: was the change unusual?", chkLead: "When a new registered value is published, enter it. The site compares it with the model's no-programme forecast for that year.",
+ chkYear: "Year", chkVal: "Registered death rate per 100,000 (age-standardised)", chkEmpty: "Enter a value to see the verdict.",
+ vBelow: "Below the band: the fall is larger than normal forecast error. A possible sign that the programme works; first rule out other explanations (a rebound, a coding change, a smaller epidemic).",
+ vInside: "Inside the band: within normal forecast error. No evidence of an effect yet.",
+ vAbove: "Above the band: worse than expected. Look for the cause, such as an epidemic or a change in how deaths are recorded.",
+ histH: "A rehearsal on real data: one-year forecasts, 2018–2022", hBand: "Forecast and its band", hIn: "Registered: inside", hOut: "Registered: outside",
+ histNote: "2020 lies above the band: COVID-19. After COVID, values fall below the band although no programme started: this is the rebound. A value outside the band is a signal to investigate, not proof of an effect.",
+ unH: "How sure can a forecast be?", unLead: "A single number hides a wide range. 90% prediction intervals show it; the proposed method, N-ACI, adapts their width to recent errors.",
+ ivH: "Heart disease in Kyrgyzstan, 90% intervals (per 100,000)", nact: "N-ACI (proposed)", qrf: "Quantile forest", point: "Forecast",
+ covH: "How often the real value fell inside (target 90%)", covNote: "Test years 2017–2022. COVID pushes every method below 90%; N-ACI keeps the best balance of coverage and width.",
+ aboutH: "About the project", about1: "Explainable spatiotemporal machine learning for mortality pattern analysis and prediction in Kyrgyzstan: descriptive analysis, machine-learning forecasts, spatial analysis with explainable AI, and prediction intervals.",
+ about2: "Nargiza Aliyeva, Ala-Too International University, 2026. Every number on this page comes from the project's tables; reports, notebooks and code are in the project archive.",
+ srcH: "Data sources", limH: "Limitations",
+ src: ["WHO European Mortality Database: registered deaths and rates, 1981–2023", "WHO Global Health Estimates 2000–2023 and Global Health Observatory", "WHO European Health for All database: forecasting predictors", "National Statistical Committee of the Kyrgyz Republic: Demographic Yearbooks 2016–2025", "geoBoundaries rayon boundaries (Runfola et al. 2020)"],
+ lim: ["Registration quality varies; single-cause trends mix epidemiology and coding practice.", "International data end in 2022–2023 because registration reaches WHO about two years late.", "Only two calm test years before COVID; confidence intervals are wide.", "41 rayons give limited statistical power; local clusters are descriptive.", "SHAP shows what a model uses, not causes in the population."],
+ foot1: "Kyrgyzstan Mortality Atlas · Ala-Too International University · 2026"},
+ru: {logo: "Атлас смертности", n1: "Причины", n2: "Люди", n4: "Соседи", n6: "Карта", n5: "Прогнозы", n10: "Симулятор", n9: "О проекте",
+ h1: "Как Кыргызстан стал жить дольше и что ещё мешает",
+ sub: "С 2000 года смертность снизилась на треть. Смертность от болезней сердца почти не изменилась. Интерактивный обзор двадцати лет данных о смертности, районов страны и её соседей.",
+ go1: "Смотреть выводы", go2: "Открыть карту", ridge: "Все причины", ridgeIhd: "Болезни сердца", peak: "пик",
+ s1: "общая смертность с 2000 года", s2: (n) => `смертей приходится на болезни сердца (${n} в 2022 году)`, s3: "лет продолжительность жизни, самая высокая в Центральной Азии", s4: "район на карте по официальной статистике",
+ q: [["От чего умирают?", "Причины и тренды за двадцать лет", "causes"], ["Кто в группе риска?", "Мужчины, женщины и возраст", "people"], ["Где смертность выше?", "Карта 41 района", "map-ch"], ["Что дальше?", "Прогнозы и их неопределённость", "future"]],
+ k0: "Сорок лет в шести моментах", storyH: "От пика 1990-х до самой долгой жизни в регионе",
+ tl: [["1994", "peak", "Самая высокая общая смертность за всю историю наблюдений."], ["2000", "start", "Причины смерти начинают кодировать по МКБ-10; здесь начинается наш анализ."], ["2012", "ihd", "Смертность от болезней сердца достигает пика и затем медленно снижается."], ["2020", "covid", "COVID-19: общая смертность резко выросла за один год."], ["2022", "low", "Самая низкая общая смертность за всю историю наблюдений."], ["2023", "le", "Продолжительность жизни достигает максимума, лучший результат в Центральной Азии."]],
+ tlv: {peak: (v) => `${v} на 100 000`, start: (v) => `${v} на 100 000`, ihd: (v) => `болезни сердца ${v}`, covid: (v) => `+${v}% за год`, low: (v) => `${v} на 100 000`, le: (v) => `${v} года`},
+ pictH: "Из каждых 100 смертей в Кыргызстане в 2022 году", pictSub: "приходятся на пять болезней. Каждая фигурка — одна смерть из ста.", other: "Другие причины",
+ lifeH: "Сколько в среднем проживёт новорождённый: 2000 и 2023", lifeNote: "Ожидаемая продолжительность жизни при рождении, ВОЗ. Контурные фигурки: 2000 год; закрашенные: 2023 год. Женщины по-прежнему живут примерно на шесть лет дольше мужчин.",
+ lifeM: "Мужчины", lifeF: "Женщины", gap: (v) => `разрыв ${v} года`, gain: (v) => `+${v} года`,
+ vesH: "Какая доля смертей регистрируется, последний год", vesNote: "регистрируется",
+ tugH: "Перетягивание каната внутри прогноза: Кыргызстан, болезни сердца, 2022–2025", tugNote: "Старт: средний прогноз модели по всем странам. Красные признаки тянут к более медленному снижению, синие к более быстрому; вместе они приводят ровно к прогнозу для Кыргызстана. Изменение за три года, в процентах.",
+ avgC: "Средний прогноз", kgzF: "Кыргызстан", restF: "Остальные признаки",
+ coneH: "Конус неопределённости: болезни сердца в Кыргызстане до 2025 года", coneReg: "Зарегистрировано", coneF: "Прогноз",
+ k1: "Глава 1 · Причины", k2: "Глава 2 · Люди", k3: "Глава 3 · Данные", k4: "Глава 4 · Соседи", k5: "Глава 5 · Районы", k6: "Глава 6 · Прогнозы", k7: "Глава 7 · Объяснения", k8: "Глава 8 · Неопределённость",
+ allc: "Все причины", ihd: "Болезни сердца", stroke: "Инсульт", liver: "Печень и цирроз", clrd: "Хронические болезни лёгких", pneumonia: "Пневмония",
+ both: "Оба пола", male: "Мужчины", female: "Женщины",
+ causesH: "Половина всех смертей — пять причин", causesI: "Ишемическая болезнь сердца забирает каждую третью жизнь. Смертность от инсульта и хронических болезней лёгких резко снизилась, а от болезней сердца росла до 2012 года и лишь вернулась к уровню 2000-го.",
+ leadingH: "Ведущие причины, доля зарегистрированных смертей в 2022 году", trendH: "Стандартизованная смертность на 100 000",
+ trendCap: (c, a, lo, hi, p) => `${c}: ${p > 0 ? "+" : ""}${p}% с 2000 года; среднегодовое изменение до COVID ${a}% (95% ДИ от ${lo} до ${hi}).`,
+ sexH: "Мужчины умирают в 1,65 раза чаще женщин", sexI: "За двадцать лет разрыв не сократился, а в трудоспособном возрасте он достигает 2,3 раза.",
+ longH: "Все причины по полу, 1981–2022", longNote: "Пунктир: новая классификация болезней (МКБ-10) с 2000 года. Нет данных за 1983–1984.",
+ ageH: "Во сколько раз смертность мужчин выше, чем женщин, по возрасту, 2022", ageNote: "Отношение стандартизованной смертности мужчин к женщинам.",
+ qualH: "Насколько можно доверять цифрам?", qualI: "Регистрация смертей в Кыргызстане почти полная. Оценки ВОЗ совпадают по сумме, но перераспределяют некоторые причины.",
+ evrH: "Оценка ВОЗ на одну зарегистрированную смерть, 2023", evrNote: "1 = оценка равна регистрации. Красным: расхождение больше 30%. Часть разрыва по ДТП объясняется определениями.",
+ facts: [["0", "разница между итогами Нацстаткома и ВОЗ по числу смертей, 2017–2021"], ["2000", "первый год анализа: смена кодирования делает ранние годы несопоставимыми"], ["2,8%", "смертей с неточно определённой причиной в 2022 году, против 9% в середине 1990-х"], ["4,7×", "оценка ВОЗ по убийствам против регистрации; часть может быть записана как неустановленные намерения"]],
+ caH: "Кыргызстан среди соседей", caLead: "Полные регистрационные данные есть только у Кыргызстана и Казахстана, поэтому все пять стран сравниваются по Глобальным оценкам здоровья ВОЗ: один метод для каждой страны и года.",
+ le: "лет, 2023", caAll: "Все причины", caIhd: "Болезни сердца", caStroke: "Инсульт", caLe: "Продолжительность жизни",
+ caNote: "Глобальные оценки здоровья ВОЗ 2000–2023, стандартизация по европейскому стандарту; продолжительность жизни из Глобальной обсерватории здравоохранения ВОЗ.",
+ heatH: "Смертность по причинам, 2023 (на 100 000)", heatNote: "Красный: выше среднего пяти стран, синий: ниже. В Кыргызстане самая высокая в регионе смертность от ДТП и самая низкая от инсульта и диабета.",
+ compH: "Оценка ВОЗ на одну зарегистрированную смерть", compText: "Регистрация смертей в Кыргызстане вместе с Казахстаном самая полная в регионе: в 2021–2023 годах ВОЗ почти ничего не добавляет (0,99–1,01). Узбекистан, Таджикистан и Туркменистан не регистрируют примерно 10–20% смертей и отчитываются с пропусками.",
+ distH: "Выше в центре и на северо-востоке, ниже на юге", distLead: "Официальная стандартизованная смертность по данным Нацстаткома для 40 районов и Токмока. Ничего не оценивается и не дорисовывается. Наведите курсор или нажмите на район.",
+ mP1: "2016–2019", mP2: "2022–2023", mCh: "Изменение", mLisa: "Кластеры", hh: "Кластер высоких", ll: "Кластер низких", lh: "Низкий среди высоких", hl: "Высокий среди низких", ns: "Незначимо",
+ oblH: "Области и города, 2016–2019", oblNote: "На 100 000, стандартизованно. Самая низкая смертность в Бишкеке, самая высокая в Нарынской области.",
+ moranH: "Похожи ли соседние районы? (индекс Морана по годам)", spH: "Чем объясняются различия между районами?", spText: "В районах дальше от Бишкека и с более плотным населением смертность ниже. Пространственные модели, которые учитывают и соседей, подходят немного лучше обычной регрессии и убирают остаточную кластеризацию. После COVID (2022–2023) ни один фактор уже не значим.",
+ rcH: "Карточка района", rcPick: "Выберите район или нажмите на него на карте", rcNow: (y) => `на 100 000 в ${y} году`,
+ rReg: "Зарегистрировано", rPers: "Прогноз: как в прошлом году", rRf: "Прогноз: Random Forest с соседями",
+ rNote: (p, m) => `Проверочные прогнозы на 1 год (2019 и 2022–2025). По всем районам простой прогноз «как в прошлом году» оказался точнее (средняя ошибка ${p}), чем модели (${m}): годовые изменения в районе в основном случайны.`,
+ rChanged: "В 2024 году границы района изменились: последующие значения несравнимы и не прогнозировались.",
+ whyH: "Почему в этом районе смертность выше или ниже?", whyLead: (b, pr, ob) => `В среднем по районам ${b}. Модель оценивает этот район в ${pr} (зарегистрировано: ${ob}). Каждая полоса показывает, насколько фактор поднимает (красная) или опускает (синяя) оценку. Смертность на 100 000, в среднем за 2016–2019 годы.`,
+ whyNote: "SHAP для модели Random Forest по районам. Это связи внутри модели, а не причины.", whyTotal: "Оценка модели",
+ gapH: "Насколько различаются районы?", gapNote: "Полоса — от самого низкого до самого высокого района, точка — медиана, число над полосой — во сколько раз худший район хуже лучшего. В 2024 году у девяти районов изменились границы.",
+ coefNote: "Изменение смертности на 100 000, если фактор выше на одно стандартное отклонение. Линии — 95% доверительные интервалы: если линия пересекает ноль, эффект незначим. 41 район.",
+ regP1: "2016–2019", regP2: "2022–2023 (после COVID)", mOLS: "Обычная регрессия", mSAR: "Пространственный лаг", mSEM: "Пространственная ошибка", fitT: (a, r) => `AIC ${a} · R² ${r}`,
+ tcbr: "Рождаемость", timr: "Младенческая смертность", tdens: "Плотность населения", tdist: "Расстояние до Бишкека",
+ abH: "Помогают ли прогнозу социально-экономические факторы?", abLead: "Одни и те же модели обучены дважды: со всеми факторами (ВВП, алкоголь, врачи, ожирение и другие) и только на прошлом самой болезни. Полосы показывают, как меняется ошибка при добавлении факторов. Проверочные годы 2018–2019, 51 страна.",
+ abHelp: "Факторы помогают (ошибка меньше)", abHurt: "Факторы мешают (ошибка больше)",
+ abNote1: "На 1 год вперёд факторы почти не помогают: небольшой выигрыш для болезней сердца у моделей-деревьев (и для инсульта у Random Forest), заметный проигрыш для всех причин. Основной сигнал — в собственном тренде смертности.",
+ abNote: "На 3 года вперёд основной сигнал тоже в собственном тренде смертности. Факторы помогают моделям-деревьям для болезней сердца и всех причин, но не для инсульта, и никогда не помогают линейной регрессии. Одна из причин: данные о врачах, койках и расходах на здравоохранение заканчиваются в 2014 году.",
+ spOld: "В районах дальше от Бишкека и с более плотным населением смертность ниже. Модель пространственного лага подходит немного лучше обычной регрессии и убирает остаточную кластеризацию. Знание соседей объясняет различия между районами, но не помогает прогнозировать следующий год.",
+ fcH: "Можно ли заглянуть на несколько лет вперёд?", fcLead: "Пять моделей обучены на 51 стране Европейского региона ВОЗ за 2000–2022 годы, и каждая использует только данные, доступные на момент прогноза. На три года вперёд Random Forest и XGBoost снижают ошибку более чем на треть.",
+ tIhd: "Болезни сердца", tCvd: "Инсульт", tAllc: "Все причины", h1b: "На 1 год", h3b: "На 3 года", actual: "Зарегистрировано",
+ persistence: "Наивный (без изменений)", drift: "Тренд", linear: "Линейная регрессия", random_forest: "Random Forest", xgboost: "XGBoost",
+ mtH: "Средняя ошибка, 51 страна, 2018–2019", mtNote: "На 100 000. Чем короче, тем лучше. В 2020–2022 годах ни одна модель не превзошла наивный прогноз: в прошлых данных ничто не предвещало COVID.",
+ nextH: "Кыргызстан от 2022 года: прогноз Random Forest",
+ xaiH: "Почему модели прогнозируют именно так?", xaiLead: "SHAP раскладывает каждый прогноз на вклады признаков. Наша реализация совпадает со стандартным пакетом shap.",
+ shapRH: "Различия районов: что важнее всего", shapRNote: "Красным: признаки соседних районов, 65% общего вклада.",
+ shapTH: "Прогноз болезней сердца для Кыргызстана: что на него влияет", shapTNote: "Процентные пункты прогнозируемого изменения за 3 года. Красный тормозит снижение, синий ускоряет. Это связи внутри модели, а не причины.",
+ k9: "Глава 9 · Попробуйте сами", simH: "Что может дать программа здравоохранения?",
+ simLead: "Выберите болезнь и эффект, который вы ждёте от программы: по данным клинических исследований, пилота в другой стране или по цели программы. Модель даёт базовый прогноз — что вероятно без программы. Симулятор переводит разницу в жизни и показывает, будет ли изменение заметно на фоне обычной ошибки прогноза.",
+ simEff: "Ожидаемое снижение смертности", simStart: "Программа начинается в", simHor: "Смотреть до", rampNow: "Полный эффект с первого года", ramp2: "Эффект нарастает 2 года",
+ sReg: "Зарегистрировано", sBase: "Без программы (модель)", sProg: "С программой", sBand: "Обычная ошибка прогноза (90%)", sExt: "экстраполяция",
+ savedT: (a, b) => `смертей предотвращено, ${a}–${b} (примерно)`, savedNone: "Программа начинается позже выбранного года: считать пока нечего.",
+ livesU: (u) => u === 1 ? "Каждая фигурка — один человек." : `Каждая фигурка — примерно ${u} человек.`,
+ detYes: (y) => `Будет заметно в данных: в ${y} году линия с программой опускается ниже коридора обычной ошибки прогноза.`,
+ detNo: "Не будет заметно: изменение остаётся внутри обычной ошибки прогноза, и по одним данным регистрации нельзя будет показать, что программа сработала.",
+ need: (e, y) => `Чтобы эффект был заметен к ${y} году, снижение должно быть не меньше ${e}%.`,
+ simNote: "Как считается: 2023 и 2025 годы — прогнозы моделей на 1 и 3 года от 2022 года; 2024 — интерполяция; 2026–2027 продолжают тренд модели (так далеко модели не обучались, поэтому коридор расширен). Число смертей пересчитано от зарегистрированных в 2022 году при численности населения 2022 года. Коридор — 90-й процентиль ошибок моделей в обычные годы проверки 2018–2019. Эффект программы — ваше допущение: модель не может предсказать, что даст новая программа. Модели могут расходиться (посмотрите инсульт) — это тоже часть неопределённости.",
+ chkH: "После запуска: было ли изменение необычным?", chkLead: "Когда опубликуют новое зарегистрированное значение, введите его. Сайт сравнит его с прогнозом модели «без программы» на этот год.",
+ chkYear: "Год", chkVal: "Зарегистрированная смертность на 100 000 (стандартизованная)", chkEmpty: "Введите значение, чтобы увидеть вывод.",
+ vBelow: "Ниже коридора: снижение больше обычной ошибки прогноза. Возможный признак того, что программа работает; сначала исключите другие объяснения (откат после роста, изменение кодирования, более слабая эпидемия).",
+ vInside: "Внутри коридора: в пределах обычной ошибки прогноза. Доказательств эффекта пока нет.",
+ vAbove: "Выше коридора: хуже ожидаемого. Ищите причину — эпидемию или изменение учёта смертей.",
+ histH: "Репетиция на реальных данных: прогнозы на 1 год, 2018–2022", hBand: "Прогноз и его коридор", hIn: "Зарегистрировано: внутри", hOut: "Зарегистрировано: вне коридора",
+ histNote: "2020 год — выше коридора: COVID-19. После COVID значения опускаются ниже коридора, хотя никакой программы не было: это откат. Значение вне коридора — повод разобраться, а не доказательство эффекта.",
+ unH: "Насколько точным может быть прогноз?", unLead: "Одно число скрывает широкий диапазон. Его показывают 90% интервалы прогноза; предложенный метод N-ACI подстраивает ширину под недавние ошибки.",
+ ivH: "Болезни сердца в Кыргызстане, 90% интервалы (на 100 000)", nact: "N-ACI (предложенный)", qrf: "Квантильный лес", point: "Прогноз",
+ covH: "Как часто реальное значение попадало в интервал (цель 90%)", covNote: "Тестовые годы 2017–2022. Из-за COVID все методы ниже 90%; N-ACI лучше всех сочетает покрытие и ширину.",
+ aboutH: "О проекте", about1: "Объяснимое пространственно-временное машинное обучение для анализа и прогнозирования смертности в Кыргызстане: описательный анализ, прогнозы машинного обучения, пространственный анализ с объяснимым ИИ и интервалы прогноза.",
+ about2: "Наргиза Алиева, Международный университет Ала-Тоо, 2026. Все числа на странице взяты из таблиц проекта; отчёты, ноутбуки и код находятся в архиве проекта.",
+ srcH: "Источники данных", limH: "Ограничения",
+ src: ["Европейская база данных о смертности ВОЗ: зарегистрированные смерти и коэффициенты, 1981–2023", "Глобальные оценки здоровья ВОЗ 2000–2023 и Глобальная обсерватория здравоохранения", "База «Здоровье для всех» ВОЗ: признаки для прогнозов", "Национальный статистический комитет КР: демографические ежегодники 2016–2025", "Границы районов geoBoundaries (Runfola et al. 2020)"],
+ lim: ["Качество регистрации различается; тренды отдельных причин смешивают эпидемиологию и практику кодирования.", "Международные данные заканчиваются на 2022–2023 годах: регистрация доходит до ВОЗ примерно через два года.", "До COVID только два спокойных тестовых года; доверительные интервалы широкие.", "41 район даёт ограниченную статистическую мощность; локальные кластеры описательные.", "SHAP показывает, на что опирается модель, а не причины в населении."],
+ foot1: "Атлас смертности Кыргызстана · Международный университет Ала-Тоо · 2026"}};
+const CN = {KGZ: ["Kyrgyzstan", "Кыргызстан"], KAZ: ["Kazakhstan", "Казахстан"], UZB: ["Uzbekistan", "Узбекистан"], TJK: ["Tajikistan", "Таджикистан"], TKM: ["Turkmenistan", "Туркменистан"]};
+const RU_CAUSE = {"Ischaemic heart disease": "Ишемическая болезнь сердца", "Stroke (cerebrovascular)": "Инсульт", "Chronic liver disease & cirrhosis": "Болезни печени и цирроз", "Chronic lower respiratory diseases": "Хронические болезни лёгких", "Pneumonia": "Пневмония", "Stomach cancer": "Рак желудка", "COVID-19": "COVID-19", "Lung cancer": "Рак лёгкого", "Diabetes mellitus": "Сахарный диабет", "Road traffic (motor vehicle)": "ДТП (автотранспорт)", "Interpersonal violence": "Убийства", "Cirrhosis of the liver": "Цирроз печени", "Trachea, bronchus, lung cancers": "Рак лёгкого", "Self-harm": "Самоубийства", "Road injury": "Дорожные травмы", "Stroke": "Инсульт", "Chronic obstructive pulmonary disease": "ХОБЛ", "Lower respiratory infections": "Инфекции нижних дыхательных путей", "Tuberculosis": "Туберкулёз", "Breast cancer": "Рак молочной железы", "COPD": "ХОБЛ"};
+const EN_CAUSE = {"Chronic liver disease & cirrhosis": "Liver disease & cirrhosis", "Chronic lower respiratory diseases": "Chronic lung disease", "Road traffic (motor vehicle)": "Road traffic", "Stroke (cerebrovascular)": "Stroke", "Trachea, bronchus, lung cancers": "Lung cancer", "Chronic obstructive pulmonary disease": "COPD"};
+const RU_REG = {"Naryn": "Нарынская", "Issyk-Kul": "Иссык-Кульская", "Osh city": "г. Ош", "Chui": "Чуйская", "Jalal-Abad": "Джалал-Абадская", "Talas": "Таласская", "Osh": "Ошская", "Batken": "Баткенская", "Kyrgyz Republic": "Кыргызстан", "Bishkek city": "г. Бишкек"};
+const RU_FEAT = {"log GDP per capita": "ВВП на душу", "Alcohol (litres)": "Алкоголь", "Obesity (%)": "Ожирение", "Population 65+ (%)": "Население 65+", "Physicians": "Врачи", "IHD change, last 3 years": "Изменение ИБС за 3 года", "Unemployment": "Безработица", "Out-of-pocket share (%)": "Личные расходы на здоровье", "Neighbours' birth rate": "Рождаемость у соседей", "Neighbours' SDR": "Смертность у соседей", "Distance to Bishkek": "Расстояние до Бишкека", "log population density": "Плотность населения", "Neighbours' distance to Bishkek": "Расстояние соседей до Бишкека", "Infant mortality": "Младенческая смертность", "Neighbours' infant mortality": "Младенческая смертность у соседей", "Birth rate": "Рождаемость", "Neighbours' log density": "Плотность у соседей", "Current IHD level (log SDR)": "Текущий уровень ИБС", "Hospital beds": "Больничные койки", "Measles vaccination": "Вакцинация от кори"};
+const EN_FEAT = {"log GDP per capita": "GDP per capita", "log population density": "Population density", "Neighbours' log density": "Neighbours' density", "Alcohol (litres)": "Alcohol", "Obesity (%)": "Obesity", "Population 65+ (%)": "Population 65+", "Out-of-pocket share (%)": "Out-of-pocket health spending", "Current IHD level (log SDR)": "Current IHD level"};
+const RU_METHOD = {"Proposed: N-ACI": "N-ACI (предложенный)", "CQR (conformalised QRF)": "CQR", "Quantile regression forest": "Квантильный лес", "Split conformal": "Сплит-конформный", "Gradient-boosting quantile regression": "Квантильный бустинг", "Gaussian (OOB residual SD)": "Гауссовский"};
+const EN_METHOD = {"Proposed: N-ACI": "N-ACI (proposed)", "CQR (conformalised QRF)": "CQR", "Gradient-boosting quantile regression": "Quantile boosting", "Gaussian (OOB residual SD)": "Gaussian"};
+
+let L = "en";
+try { const s = localStorage.getItem("kgz-lang"); if (s === "ru" || s === "en") L = s; } catch (e) {}
+const t = (k) => T[L][k];
+const nameOf = (ru, en, s) => L === "ru" ? (ru[s] || s) : (en[s] || s);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const nf = (v, d = 0) => v == null ? "–" : Number(v).toLocaleString(L === "ru" ? "ru-RU" : "en-GB", {minimumFractionDigits: d, maximumFractionDigits: d});
+const sgn = (v, d = 1) => (v > 0 ? "+" : v < 0 ? "−" : "") + nf(Math.abs(v), d);
+const tip = document.getElementById("tip");
+const showTip = (e, html) => { tip.innerHTML = html; tip.style.display = "block"; tip.style.left = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8) + "px"; tip.style.top = Math.max(8, e.clientY - tip.offsetHeight - 12) + "px"; };
+const hideTip = () => { tip.style.display = "none"; };
+const charts = [];
+const chart = (id, fn) => { const s = document.getElementById(id); const draw = () => { if (s.clientWidth < 40 || s.clientHeight < 40) return; fn(s, s.clientWidth, s.clientHeight); }; draw.sid = id; charts.push(draw); const ro = new ResizeObserver(draw); ro.observe(s); };
+document.getElementById("sunrays").innerHTML = Array.from({length: 24}, (_, i) => `<path d="M0 -9.5L1 -14L-1 -14Z" fill="#ffc400" transform="rotate(${i * 15})"/>`).join("");
+
+function lines(s, W, H, o) {
+  const narrow = o.endLab && W < 520;
+  const m = {l: 44, r: narrow ? 12 : (o.endLab ? 118 : 16), t: 14, b: 26};
+  let leg = "";
+  if (narrow) { let lx = m.l, ly = 12; o.series.forEach((d) => { const w = String(d.name).length * 7 + 30; if (lx + w > W) { lx = m.l; ly += 18; } leg += `<rect x="${lx}" y="${ly - 9}" width="14" height="${d.w === 0 ? 10 : 4}" rx="${d.w === 0 ? 5 : 2}" fill="${d.color}"/><text x="${lx + 19}" y="${ly}">${esc(d.name)}</text>`; lx += w; }); m.t = ly + 14; }
+  const xs = o.x, x0 = xs[0], x1 = xs[xs.length - 1];
+  const vals = o.series.flatMap((d) => d.v).concat(o.band ? o.band.flatMap((b) => [b.lo, b.hi]) : []).filter((v) => v != null);
+  let lo = o.y0 != null ? o.y0 : Math.min(...vals), hi = Math.max(...vals);
+  const pad = (hi - lo) * 0.06; if (o.y0 == null) lo -= pad; hi += pad;
+  const X = (v) => m.l + (v - x0) / (x1 - x0) * (W - m.l - m.r), Y = (v) => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
+  const step = [0.05, 0.1, 0.2, 0.25, 0.5, 1, 2, 5, 10, 20, 25, 50, 100, 200, 250, 500].find((st) => (hi - lo) / st <= (H < 300 ? 4 : 6)) || 1000;
+  let g = "";
+  (o.shade || []).forEach((sh) => { g += `<rect x="${X(sh[0])}" y="${m.t}" width="${X(sh[1]) - X(sh[0])}" height="${H - m.t - m.b}" fill="var(--mass)" opacity=".35" rx="4"/>`; });
+  for (let v = Math.ceil(lo / step) * step; v <= hi + 1e-9; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v, step < 1 ? 2 : 0)}</text>`;
+  const ty = W < 520 ? 10 : 5;
+  for (let y = Math.ceil(x0 / ty) * ty; y <= x1; y += ty) g += `<text x="${X(y)}" y="${H - 6}" text-anchor="middle">${y}</text>`;
+  (o.vline || []).forEach((vx) => { g += `<line x1="${X(vx)}" x2="${X(vx)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink2)" stroke-dasharray="3 3"/>`; });
+  if (o.band) g += `<path d="${o.band.map((b, i) => (i ? "L" : "M") + X(b.x) + "," + Y(b.hi)).join("")}${o.band.slice().reverse().map((b) => "L" + X(b.x) + "," + Y(b.lo)).join("")}Z" fill="var(--mass)" opacity=".6"/>`;
+  if (o.ref != null) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(o.ref)}" y2="${Y(o.ref)}" stroke="var(--ink)"/>`;
+  const ends = [];
+  o.series.forEach((d) => {
+    let p = "", pen = false;
+    d.v.forEach((v, i) => { if (v == null) { pen = false; return; } p += (pen ? "L" : "M") + X(xs[i]) + "," + Y(v); pen = true; });
+    g += `<path d="${p}" fill="none" stroke="${d.color}" stroke-width="${d.w ?? 2}" ${d.dash ? 'stroke-dasharray="5 4"' : ""} stroke-linejoin="round" stroke-linecap="round"/>`;
+    if (d.dots) d.v.forEach((v, i) => { if (v != null) g += `<circle cx="${X(xs[i])}" cy="${Y(v)}" r="${d.w === 0 ? 5.5 : 3}" fill="${d.color}" stroke="var(--card)" stroke-width="1.5"/>`; });
+    let k = d.v.length - 1; while (k > 0 && d.v[k] == null) k--;
+    if (o.endLab && !narrow && d.v[k] != null) ends.push({y: Y(d.v[k]), d, v: d.v[k]});
+  });
+  ends.sort((a, b) => a.y - b.y); for (let i = 1; i < ends.length; i++) if (ends[i].y - ends[i - 1].y < 15) ends[i].y = ends[i - 1].y + 15;
+  ends.forEach((e) => { g += `<text class="lab" x="${W - m.r + 6}" y="${e.y + 4}" style="fill:${e.d.color}">${esc(e.d.name)} ${nf(e.v, o.dec || 0)}</text>`; });
+  g += `<line class="cx" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink)" opacity="0"/><rect x="${m.l}" y="${m.t}" width="${Math.max(0, W - m.l - m.r)}" height="${Math.max(0, H - m.t - m.b)}" fill="transparent" class="hit"/>`;
+  s.innerHTML = leg + g;
+  const cross = s.querySelector(".cx"), hit = s.querySelector(".hit");
+  hit.onmousemove = (e) => { const r = s.getBoundingClientRect(); const yr = Math.round(x0 + (e.clientX - r.left - m.l) / (W - m.l - m.r) * (x1 - x0)); const i = xs.indexOf(yr); if (i < 0) return; cross.setAttribute("x1", X(yr)); cross.setAttribute("x2", X(yr)); cross.setAttribute("opacity", 0.35); showTip(e, `<b>${yr}</b><br>` + o.series.filter((d) => d.v[i] != null).map((d) => `${esc(d.name)}: ${nf(d.v[i], o.dec || 0)}`).join("<br>")); };
+  hit.onmouseleave = () => { hideTip(); cross.setAttribute("opacity", 0); };
+}
+
+// ---------------------------------------------------------------- hero scene: the data ridge
+const LY = D.allcause_long.years, LV = D.allcause_long.both.slice();
+LV.forEach((v, i) => { if (v == null) { const a = i - 1; let b = i + 1; while (LV[b] == null) b++; LV[i] = LV[a] + (LV[b] - LV[a]) * (i - a) / (b - a); } });
+const IHD = D.trends.ihd.both, all = D.trends.all.both;
+chart("scene", (s, W, H) => {
+  let seed = 7; const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+  const X = (y) => (y - 1981) / 41 * W, base = H;
+  const top = Math.max(...LV), Yv = (v) => base - v / top * H * 0.86;   // true scale from zero
+  const range = (amp, off, n, col) => { let p = `M0,${base}`; for (let i = 0; i <= n; i++) { const y = base - off - amp * (0.5 + 0.5 * Math.sin(i * 1.7 + rnd() * 2)) * (0.6 + rnd() * 0.4); p += `L${i / n * W},${y}`; } return `<path d="${p}L${W},${base}Z" fill="${col}"/>`; };
+  const sx = W * 0.84, sy = H * 0.13, sr = Math.max(22, Math.min(46, W * 0.045));
+  let g = `<g>${Array.from({length: 40}, (_, i) => `<path d="M0 ${-sr * 1.15}L${sr * 0.09} ${-sr * 1.6}L${-sr * 0.09} ${-sr * 1.6}Z" fill="var(--sun)" transform="translate(${sx},${sy}) rotate(${i * 9})"/>`).join("")}<circle cx="${sx}" cy="${sy}" r="${sr}" fill="var(--sun)"/></g>`;
+  g += range(H * 0.2, H * 0.34, 14, "var(--far)") + range(H * 0.16, H * 0.22, 20, "var(--mid)");
+  const pts = LY.map((y, i) => [X(y), Yv(LV[i])]);
+  const ridge = `M0,${base}` + pts.map((p) => `L${p[0]},${p[1]}`).join("") + `L${W},${base}Z`;
+  const snowY = Yv(top * 0.9);
+  g += `<defs><linearGradient id="rg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--mid)"/><stop offset=".55" stop-color="var(--ridge)"/></linearGradient></defs><path d="${ridge}" fill="url(#rg)"/><path d="M${pts.map((q) => q.join(",")).join("L")}" fill="none" stroke="var(--snow)" stroke-width="2.5" opacity=".75" stroke-linejoin="round"/><clipPath id="snowc"><rect x="0" y="0" width="${W}" height="${snowY}"/></clipPath><path d="${ridge}" fill="var(--snow)" clip-path="url(#snowc)"/>`;
+  const ihdPts = D.trend_years.map((y, i) => [X(y), Yv(IHD[i])]);   // same scale: heart disease is part of all deaths
+  g += `<path d="M${X(2000)},${base}L${ihdPts.map((p) => p.join(",")).join("L")}L${X(2022)},${base}Z" fill="var(--red)"/>`;
+  const pk = LV.indexOf(Math.max(...LV));
+  if (W >= 560) {
+    const st = "stroke:var(--sky2)";
+    g += `<circle cx="${pts[pk][0]}" cy="${pts[pk][1]}" r="4" fill="var(--ink)"/><text class="lab" x="${pts[pk][0]}" y="${pts[pk][1] - 12}" text-anchor="middle" style="${st}">${LY[pk]} · ${esc(t("peak"))} ${nf(LV[pk])}</text>`;
+    const e = pts[pts.length - 1];
+    g += `<text class="lab" x="${e[0] - 8}" y="${e[1] - 12}" text-anchor="end" style="${st}">${esc(t("ridge"))} 2022 · ${nf(LV[LV.length - 1])}</text>`;
+    g += `<text class="lab" x="${X(2011)}" y="${Yv(IHD[11]) + 22}" text-anchor="middle" style="fill:#fff;stroke:none">${esc(t("ridgeIhd"))} · ${nf(IHD[IHD.length - 1])}</text>`;
+    g += `<text x="${X(1981) + 8}" y="${base - 10}" style="fill:#fff;stroke:none;opacity:.8">1981</text><text x="${X(2000)}" y="${base - 10}" text-anchor="middle" style="fill:#fff;stroke:none;opacity:.8">2000</text>`;
+  }
+  s.innerHTML = g;
+});
+
+// ---------------------------------------------------------------- charts
+let cause = "all", sex = "both", caKey = "le", tgt = "ihd", hz = 3, mapMode = "p1";
+const CK = [["all", "allc", "All causes"], ["ihd", "ihd", "Ischaemic heart disease"], ["stroke", "stroke", "Stroke (cerebrovascular)"], ["liver", "liver", "Chronic liver disease & cirrhosis"], ["clrd", "clrd", "Chronic lower respiratory diseases"], ["pneumonia", "pneumonia", "Pneumonia"]];
+const CCOL = {all: "var(--ink)", ihd: "var(--red)", stroke: "var(--c2)", liver: "var(--c3)", clrd: "var(--c4)", pneumonia: "var(--c5)"};
+chart("trendChart", (s, W, H) => {
+  const ser = sex === "both" ? [{name: t("both"), color: CCOL[cause], v: D.trends[cause].both, w: 3}] : [{name: t(sex), color: CCOL[cause], v: D.trends[cause][sex], w: 3}, {name: t("both"), color: "var(--ink2)", v: D.trends[cause].both, w: 1.3, dash: 1}];
+  lines(s, W, H, {x: D.trend_years, series: ser, y0: 0, shade: [[2019.5, 2021.5]], endLab: true});
+  const c = CK.find((k) => k[0] === cause), a = D.aapc.find((r) => r.cause === c[2] && r.sex === sex);
+  document.getElementById("trendCap").textContent = a ? t("trendCap")(t(c[1]), nf(a.aapc, 1), nf(a.lo, 1), nf(a.hi, 1), Math.round(a.pct)) : "";
+});
+chart("longChart", (s, W, H) => lines(s, W, H, {x: D.allcause_long.years, series: [{name: t("male"), color: "var(--c2)", v: D.allcause_long.male, w: 3}, {name: t("female"), color: "var(--red)", v: D.allcause_long.female, w: 3}], y0: 0, vline: [1999.5], endLab: true}));
+chart("caChart", (s, W, H) => { const src = caKey === "le" ? D.ca_le.both : D.ca[caKey]; lines(s, W, H, {x: D.ca_years, series: CA.map((c) => ({name: CN[c][L === "ru" ? 1 : 0], color: `var(${COL[c]})`, v: src[c], w: c === "KGZ" ? 3.5 : 1.8})), y0: caKey === "le" ? null : 0, shade: [[2019.5, 2021.5]], endLab: true, dec: caKey === "le" ? 1 : 0}); });
+chart("compChart", (s, W, H) => lines(s, W, H, {x: D.ca_years, series: CA.map((c) => ({name: CN[c][L === "ru" ? 1 : 0], color: `var(${COL[c]})`, v: D.ca_completeness[c], w: c === "KGZ" ? 3.5 : 1.8, dots: true})), ref: 1, dec: 2, endLab: true}));
+const MODELS = ["persistence", "drift", "linear", "random_forest", "xgboost"];
+const MCOL = {persistence: "var(--ink2)", drift: "var(--mass)", linear: "var(--c4)", random_forest: "var(--c3)", xgboost: "var(--c5)"};
+chart("fcChart", (s, W, H) => {
+  const a = D.t2_actual, p = D.t2_pred[`${tgt}_${hz}`];
+  const ser = [{name: t("actual"), color: "var(--ink)", v: a[tgt], w: 3, dots: true}];
+  MODELS.forEach((mo) => ser.push({name: t(mo), color: MCOL[mo], v: a.years.map((y) => { const i = p.years.indexOf(y); return i < 0 ? null : p[mo][i]; }), w: 0, dots: true}));
+  lines(s, W, H, {x: a.years, series: ser, shade: [[2019.5, 2021.5]], vline: [2017.5], endLab: true});
+});
+const SEQ = ["#d6e6f7", "#a9c9ee", "#78a7e2", "#4b84d2", "#2a64b4", "#1b4a8c", "#10325f"];
+const DIV = ["#1b4a8c", "#4b84d2", "#a9c9ee", "#e9ecee", "#f4b3ae", "#e3554c", "#a11b14"];
+const LISA = {"High-High": "#e3554c", "Low-Low": "#4b84d2", "Low-High": "#a9c9ee", "High-Low": "#f4b3ae", "Not significant": "#2b4258"};
+const LKEY = {"High-High": "hh", "Low-Low": "ll", "Low-High": "lh", "High-Low": "hl", "Not significant": "ns"};
+const lvlBreaks = [780, 840, 900, 960, 1020, 1080], chBreaks = [-25, -18, -12, -6, 0, 6];
+const klass = (v, br) => { let i = 0; while (i < br.length && v >= br[i]) i++; return i; };
+chart("map", (s, W, H) => {
+  const [bw, bh] = D.map_box, k = Math.min(W / bw, H / bh), ox = (W - bw * k) / 2, oy = (H - bh * k) / 2;
+  const fill = (d) => mapMode === "lisa" ? LISA[d.lisa1] : mapMode === "ch" ? DIV[klass(d.change, chBreaks)] : SEQ[klass(mapMode === "p1" ? d.p1 : d.p2, lvlBreaks)];
+  let g = `<g transform="translate(${ox},${oy}) scale(${k})">` + D.districts.map((d, i) => `<path data-i="${i}" d="${d.path}" fill="${fill(d)}" class="${i === ray ? "sel" : ""}" vector-effect="non-scaling-stroke"/>`).join("") + D.cities.map((c) => `<circle cx="${c.x}" cy="${c.y}" r="${5 / k}" fill="#fff"/>`).join("") + "</g>";
+  g += D.cities.map((c) => `<text class="lab" x="${ox + c.x * k + 8}" y="${oy + c.y * k + 4}">${esc(c.key === "osh" ? (L === "ru" ? "Ош" : "Osh") : (L === "ru" ? "Бишкек" : "Bishkek"))}</text>`).join("");
+  s.innerHTML = g;
+  s.querySelectorAll("path").forEach((p) => { p.onmousemove = (e) => { const d = D.districts[+p.dataset.i]; showTip(e, `<b>${esc(L === "ru" ? d.ru : d.en)}</b><br>${esc(L === "ru" ? (RU_REG[d.oblast] || d.oblast) : d.oblast)}<br>2016–2019: ${nf(d.p1)}<br>2022–2023: ${nf(d.p2)} (${sgn(d.change)}%)<br>${esc(t(LKEY[d.lisa1]))}`); }; p.onmouseleave = hideTip; p.onclick = () => { hideTip(); selectRayon(+p.dataset.i); }; });
+  const sel = s.querySelector("path.sel"); if (sel) sel.parentNode.appendChild(sel);
+  const lg = document.getElementById("mapLegend");
+  if (mapMode === "lisa") lg.innerHTML = Object.keys(LISA).map((q) => `<span><i style="background:${LISA[q]}"></i>${esc(t(LKEY[q]))}</span>`).join("");
+  else if (mapMode === "ch") lg.innerHTML = DIV.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "< " + nf(chBreaks[0]) : i === 6 ? "≥ " + nf(chBreaks[5]) : nf(chBreaks[i - 1]) + "…" + nf(chBreaks[i])}%</span>`).join("");
+  else lg.innerHTML = SEQ.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "< " + nf(lvlBreaks[0]) : i === 6 ? "≥ " + nf(lvlBreaks[5]) : nf(lvlBreaks[i - 1]) + "–" + nf(lvlBreaks[i])}</span>`).join("");
+});
+chart("moranChart", (s, W, H) => lines(s, W, H, {x: D.moran_years.map((d) => d.year), series: [{name: "Moran's I", color: "var(--red)", v: D.moran_years.map((d) => d.I), w: 3, dots: true}], band: D.moran_years.map((d) => ({x: d.year, lo: d.lo, hi: d.hi})), dec: 2}));
+chart("ivChart", (s, W, H) => {
+  const m = {l: 52, r: 20, t: 10, b: 30}, lo = 200, hi = 480, X = (v) => m.l + (v - lo) / (hi - lo) * (W - m.l - m.r);
+  let g = "";
+  for (let v = 200; v <= 480; v += 40) g += `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--rule)"/><text x="${X(v)}" y="${H - 8}" text-anchor="middle">${v}</text>`;
+  const now = D.t4_kgz[0].now; g += `<line x1="${X(now)}" x2="${X(now)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink)" stroke-dasharray="4 3"/>`;
+  const rowH = (H - m.t - m.b) / 2;
+  D.t4_kgz.forEach((d, i) => {
+    const y = m.t + rowH * i + rowH / 2;
+    g += `<text class="lab" x="${m.l - 8}" y="${y + 4}" text-anchor="end">${d.year}</text><rect x="${X(d.lo)}" y="${y - 15}" width="${X(d.hi) - X(d.lo)}" height="13" rx="6.5" fill="var(--red)"/><rect x="${X(d.qlo)}" y="${y + 3}" width="${X(d.qhi) - X(d.qlo)}" height="13" rx="6.5" fill="var(--c2)"/><circle cx="${X(d.point)}" cy="${y}" r="7" fill="var(--ink)" stroke="var(--card)" stroke-width="2"/>`;
+    if (W >= 420) g += `<text x="${X(d.lo)}" y="${y - 20}">${nf(d.lo)}</text><text x="${X(d.hi)}" y="${y - 20}" text-anchor="end">${nf(d.hi)}</text>`;
+  });
+  s.innerHTML = g;
+});
+
+// ---------------------------------------------------------------- illustrations
+const PERSON = (fill, hollow) => `<svg viewBox="0 0 20 32" aria-hidden="true"><circle cx="10" cy="6" r="5" ${hollow ? `fill="none" stroke="${fill}" stroke-width="1.6"` : `fill="${fill}"`}/><path d="M3 31V18a7 7 0 0 1 14 0v13z" ${hollow ? `fill="none" stroke="${fill}" stroke-width="1.6"` : `fill="${fill}"`}/></svg>`;
+chart("lifeLine", (s, W, H) => {
+  const m = {l: W < 520 ? 70 : 96, r: 24, t: 20, b: 34}, a0 = 55, a1 = 85, X = (v) => m.l + (v - a0) / (a1 - a0) * (W - m.l - m.r);
+  const le = D.ca_le, rows = [["male", "var(--c2)", t("lifeM")], ["female", "var(--red)", t("lifeF")]], rh = (H - m.t - m.b) / 2;
+  let g = "";
+  for (let v = a0; v <= a1; v += 5) g += `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="var(--rule)"/><text x="${X(v)}" y="${H - 10}" text-anchor="middle">${v}</text>`;
+  const fig = (x, y, col, hollow) => `<g transform="translate(${x - 9},${y - 30})">${PERSON(col, hollow).replace("<svg", '<svg width="18" height="29"')}</g>`;
+  const ends = [];
+  rows.forEach((r, i) => {
+    const y = m.t + rh * i + rh * 0.62, v0 = le[r[0]].KGZ[0], v1 = le[r[0]].KGZ[le[r[0]].KGZ.length - 1];
+    g += `<text class="lab" x="${m.l - 12}" y="${y - 8}" text-anchor="end">${esc(r[2])}</text>`;
+    g += `<line x1="${X(v0)}" x2="${X(v1) - 12}" y1="${y - 14}" y2="${y - 14}" stroke="${r[1]}" stroke-width="3" stroke-dasharray="2 5" stroke-linecap="round"/><path d="M${X(v1) - 14},${y - 19}L${X(v1) - 7},${y - 14}L${X(v1) - 14},${y - 9}" fill="none" stroke="${r[1]}" stroke-width="2.5"/>`;
+    g += fig(X(v0), y, r[1], true) + fig(X(v1), y, r[1], false);
+    g += `<text x="${X(v0)}" y="${y + 16}" text-anchor="middle">${nf(v0, 1)}</text><text class="lab" x="${X(v1)}" y="${y + 16}" text-anchor="middle">${nf(v1, 1)}</text>`;
+    if (W >= 480) g += `<text x="${(X(v0) + X(v1)) / 2}" y="${y - 22}" text-anchor="middle" style="fill:${r[1]};font-weight:600">${esc(t("gain")(nf(v1 - v0, 1)))}</text>`;
+    ends.push(v1);
+  });
+  if (W >= 480) { const xm = X(Math.max(...ends)) + 26; g += `<text class="lab" x="${Math.min(xm, W - 4)}" y="${m.t + rh}" text-anchor="${xm > W - 120 ? "end" : "start"}">${esc(t("gap")(nf(ends[1] - ends[0], 1)))}</text>`; }
+  s.innerHTML = g;
+});
+chart("tug", (s, W, H) => {
+  const base = D.shap_t2_base, pred = D.shap_t2_pred, k = D.shap_t2.slice().sort((a, b) => Math.abs(b.kgz) - Math.abs(a.kgz));
+  const top = k.slice(0, 6), rest = k.slice(6).reduce((a, d) => a + d.kgz, 0);
+  const items = top.map((d) => ({n: nameOf(RU_FEAT, EN_FEAT, d.feature), v: d.kgz})).concat([{n: t("restF"), v: rest}]);
+  const pos = items.filter((d) => d.v > 0).sort((a, b) => b.v - a.v), neg = items.filter((d) => d.v < 0).sort((a, b) => a.v - b.v);
+  const sp = pos.reduce((a, d) => a + d.v, 0), lo = Math.min(base, pred) - 1.5, hi = base + sp + 1.5;
+  const m = {l: 20, r: 20, t: 30, b: 34}, X = (v) => m.l + (v - lo) / (hi - lo) * (W - m.l - m.r);
+  const y1 = m.t + (H - m.t - m.b) * 0.3, y2 = m.t + (H - m.t - m.b) * 0.72, bh = 26;
+  let g = "";
+  const stp = W < 520 ? 4 : 2;
+  for (let v = Math.ceil(lo / stp) * stp; v <= hi; v += stp) g += `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t - 8}" y2="${H - m.b}" stroke="var(--rule)"/><text x="${X(v)}" y="${H - 10}" text-anchor="middle">${sgn(v, 0)}%</text>`;
+  let x = base;
+  pos.forEach((d) => { const a = X(x), b = X(x + d.v); g += `<path d="M${a},${y1 - bh / 2}L${b - 8},${y1 - bh / 2}L${b},${y1}L${b - 8},${y1 + bh / 2}L${a},${y1 + bh / 2}L${a + 8},${y1}Z" fill="var(--red)" stroke="var(--card)" stroke-width="1.5"/>`; if (b - a > 70) g += `<text class="lab" x="${(a + b) / 2}" y="${y1 - bh / 2 - 6}" text-anchor="middle">${esc(d.n)} ${sgn(d.v)}</text>`; x += d.v; });
+  neg.forEach((d) => { const a = X(x), b = X(x + d.v); g += `<path d="M${a},${y2 - bh / 2}L${b + 8},${y2 - bh / 2}L${b},${y2}L${b + 8},${y2 + bh / 2}L${a},${y2 + bh / 2}L${a - 8},${y2}Z" fill="var(--c2)" stroke="var(--card)" stroke-width="1.5"/>`; if (a - b > 70) g += `<text class="lab" x="${(a + b) / 2}" y="${y2 + bh / 2 + 16}" text-anchor="middle">${esc(d.n)} ${sgn(d.v)}</text>`; x += d.v; });
+  g += `<line x1="${X(base + sp)}" x2="${X(base + sp)}" y1="${y1}" y2="${y2}" stroke="var(--ink2)" stroke-dasharray="3 3"/>`;
+  g += `<line x1="${X(base)}" x2="${X(base)}" y1="${m.t - 10}" y2="${H - m.b}" stroke="var(--ink)" stroke-width="1.5"/><text class="lab" x="${X(base) + 4}" y="${m.t - 14}">${esc(t("avgC"))} ${sgn(base)}%</text>`;
+  g += `<circle cx="${X(pred)}" cy="${y2}" r="8" fill="var(--ink)" stroke="var(--card)" stroke-width="2"/><text class="lab" x="${X(pred)}" y="${y2 - 16}" text-anchor="middle">${esc(t("kgzF"))} ${sgn(pred)}%</text>`;
+  s.innerHTML = g;
+});
+chart("cone", (s, W, H) => {
+  const a = D.t2_actual, yrs = a.years, v = a.ihd, iv = D.t4_kgz, last = v[v.length - 1];
+  const m = {l: 44, r: W < 520 ? 16 : 120, t: 16, b: 28}, x0 = yrs[0], x1 = 2025, lo = 200, hi = 480;
+  const X = (y) => m.l + (y - x0) / (x1 - x0) * (W - m.l - m.r), Y = (q) => H - m.b - (q - lo) / (hi - lo) * (H - m.t - m.b);
+  let g = `<rect x="${X(2019.5)}" y="${m.t}" width="${X(2021.5) - X(2019.5)}" height="${H - m.t - m.b}" fill="var(--mass)" opacity=".35" rx="4"/>`;
+  for (let q = 200; q <= 480; q += 40) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(q)}" y2="${Y(q)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(q) + 4}" text-anchor="end">${q}</text>`;
+  for (let y = 2010; y <= 2025; y += 5) g += `<text x="${X(y)}" y="${H - 8}" text-anchor="middle">${y}</text>`;
+  const cone = (k1, k2, col, op) => `<path d="M${X(2022)},${Y(last)}L${X(2023)},${Y(iv[0][k2])}L${X(2025)},${Y(iv[1][k2])}L${X(2025)},${Y(iv[1][k1])}L${X(2023)},${Y(iv[0][k1])}Z" fill="${col}" opacity="${op}"/>`;
+  g += cone("lo", "hi", "var(--red)", 0.22) + cone("qlo", "qhi", "var(--c2)", 0.3);
+  g += `<path d="${v.map((q, i) => (i ? "L" : "M") + X(yrs[i]) + "," + Y(q)).join("")}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<path d="M${X(2022)},${Y(last)}L${X(2023)},${Y(iv[0].point)}L${X(2025)},${Y(iv[1].point)}" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="6 5"/>`;
+  iv.forEach((d) => { g += `<circle cx="${X(d.year)}" cy="${Y(d.point)}" r="5" fill="var(--ink)"/>`; });
+  if (W >= 520) { const d = iv[1]; g += `<text class="lab" x="${X(2025) + 8}" y="${Y(d.hi) + 4}">${nf(d.hi)}</text><text class="lab" x="${X(2025) + 8}" y="${Y(d.point) + 4}">${esc(t("coneF"))} ${nf(d.point)}</text><text class="lab" x="${X(2025) + 8}" y="${Y(d.lo) + 4}">${nf(d.lo)}</text>`; }
+  s.innerHTML = g;
+});
+
+// ---------------------------------------------------------------- rayon card, spread, regression, predictor test
+let ray = D.districts.reduce((b, d, i) => d.p1 > D.districts[b].p1 ? i : b, 0), regS = "2016-2019";
+const TERM = {cbr: "tcbr", imr: "timr", log_density: "tdens", dist_bishkek_km: "tdist"};
+const RMOD = [["OLS", "mOLS", "var(--ink2)"], ["Spatial lag (SAR)", "mSAR", "var(--red)"], ["Spatial error (SEM)", "mSEM", "var(--c2)"]];
+const selectRayon = (i) => { ray = i; render(); };
+chart("rayChart", (s, W, H) => {
+  const d = D.districts[ray], yrs = D.rayon_years, fc = d.fc;
+  const ser = [{name: t("rReg"), color: "var(--ink)", v: d.ts, w: 3, dots: true},
+    {name: t("rPers"), color: "var(--ink2)", v: yrs.map((y) => (fc.find((q) => q.year === y) || {}).pers ?? null), w: 0, dots: true},
+    {name: t("rRf"), color: "var(--c3)", v: yrs.map((y) => (fc.find((q) => q.year === y) || {}).rf ?? null), w: 0, dots: true}];
+  lines(s, W, H, {x: yrs, series: ser, shade: [[2019.5, 2021.5]], vline: d.changed24 ? [2023.5] : []});
+});
+chart("spreadChart", (s, W, H) => {
+  const sp = D.spread, m = {l: 46, r: 12, t: 26, b: 28}, x0 = sp[0].year - 0.6, x1 = sp[sp.length - 1].year + 0.6;
+  const lo = 500, hi = 1500, X = (y) => m.l + (y - x0) / (x1 - x0) * (W - m.l - m.r), Y = (v) => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
+  let g = `<rect x="${X(2019.5)}" y="${m.t}" width="${X(2021.5) - X(2019.5)}" height="${H - m.t - m.b}" fill="var(--mass)" opacity=".3" rx="4"/>`;
+  for (let v = 600; v <= 1400; v += 200) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
+  const bw = Math.min(16, (W - m.l - m.r) / sp.length * 0.4);
+  sp.forEach((d) => { g += `<rect x="${X(d.year) - bw / 2}" y="${Y(d.max)}" width="${bw}" height="${Y(d.min) - Y(d.max)}" rx="${bw / 2}" fill="var(--c2)" opacity=".45"/><circle cx="${X(d.year)}" cy="${Y(d.med)}" r="5" fill="var(--ink)" stroke="var(--card)" stroke-width="2"/>`;
+    if (W >= 420 || d.year % 2 === 0) g += `<text x="${X(d.year)}" y="${H - 8}" text-anchor="middle">${W < 520 ? "’" + String(d.year).slice(2) : d.year}</text>`;
+    g += `<text class="lab" x="${X(d.year)}" y="${Y(d.max) - 6}" text-anchor="middle" style="font-size:12px">${nf(d.ratio, 1)}×</text>`; });
+  s.innerHTML = g;
+  s.setAttribute("aria-label", sp.map((d) => `${d.year}: ${nf(d.min)}–${nf(d.max)}`).join("; "));
+});
+chart("coefChart", (s, W, H) => {
+  const rows = Object.keys(TERM), cf = D.reg_coef.filter((d) => d.sample === regS);
+  const all = cf.flatMap((d) => [d.est - 1.96 * d.se, d.est + 1.96 * d.se]), ext = Math.max(...all.map(Math.abs)) * 1.05;
+  const nar = W < 520, m = {l: nar ? 14 : 190, r: 16, t: 8, b: 26}, X = (v) => m.l + (v + ext) / (2 * ext) * (W - m.l - m.r), rh = (H - m.t - m.b) / rows.length;
+  let g = "";
+  const st = [10, 20, 25, 50].find((q) => ext / q <= 3) || 100;
+  for (let v = -Math.floor(ext / st) * st; v <= ext; v += st) g += `<line x1="${X(v)}" x2="${X(v)}" y1="${m.t}" y2="${H - m.b}" stroke="${v === 0 ? "var(--ink)" : "var(--rule)"}"/><text x="${X(v)}" y="${H - 8}" text-anchor="middle">${sgn(v, 0)}</text>`;
+  rows.forEach((tm, i) => { const yc = m.t + rh * (i + 0.5) + (nar ? 8 : 0);
+    g += nar ? `<text class="lab" x="${m.l}" y="${yc - Math.min(14, rh / 4) - 10}">${esc(t(TERM[tm]))}</text>` : `<text class="lab" x="${m.l - 10}" y="${yc + 4}" text-anchor="end">${esc(t(TERM[tm]))}</text>`;
+    RMOD.forEach((md, j) => { const d = cf.find((q) => q.term === tm && q.model === md[0]); if (!d) return; const y = yc + (j - 1) * Math.min(14, rh / 4);
+      g += `<line x1="${X(d.est - 1.96 * d.se)}" x2="${X(d.est + 1.96 * d.se)}" y1="${y}" y2="${y}" stroke="${md[2]}" stroke-width="2.5" stroke-linecap="round"/><circle cx="${X(d.est)}" cy="${y}" r="5.5" fill="${md[2]}" stroke="var(--card)" stroke-width="1.5"><title>${esc(t(md[1]))}: ${sgn(d.est)} (p = ${nf(d.p, 3)})</title></circle>`; }); });
+  s.innerHTML = g;
+});
+
+// ---------------------------------------------------------------- programme simulator
+let sTgt = "ihd", sMod = "random_forest", sEff = 10, sStart = 2024, sH = 2027, sRamp = "now", cYear = 2025, cVal = null;
+const SCOL = {ihd: "var(--red)", cvd: "var(--c2)", allc: "var(--ink)"};
+const simCalc = () => {
+  const b = D.sim[sTgt][sMod].filter((d) => d.year <= sH);
+  const ramp = (y) => y < sStart ? 0 : (sRamp === "2" ? Math.min(1, (y - sStart + 1) / 2) : 1);
+  const rows = b.map((d) => ({...d, p: d.year === 2022 ? d.y : d.y * (1 - sEff / 100 * ramp(d.year)), av: d.year === 2022 ? 0 : d.deaths * sEff / 100 * ramp(d.year), r: ramp(d.year)}));
+  const saved = rows.reduce((a, d) => a + d.av, 0);
+  const vis = rows.find((d) => d.year > 2022 && d.p < d.lo);
+  const last = rows[rows.length - 1];
+  const nd = rows.filter((d) => d.year > 2022 && d.r > 0).map((d) => (1 - d.lo / d.y) / d.r * 100);   // smallest effect that leaves the band in some year up to the horizon
+  const need = nd.length ? Math.ceil(Math.min(...nd)) : null;
+  return {rows, saved, vis, need, last};
+};
+chart("simChart", (s, W, H) => {
+  const a = D.t2_actual, yrs = a.years, reg = a[sTgt], c = simCalc(), R = c.rows;
+  const m = {l: 46, r: W < 520 ? 14 : 132, t: 16, b: 28}, x0 = yrs[0], x1 = 2027;
+  const vals = reg.concat(R.flatMap((d) => [d.lo, d.hi, d.p])).filter((v) => v != null);
+  let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+  const X = (y) => m.l + (y - x0) / (x1 - x0) * (W - m.l - m.r), Y = (v) => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
+  const step = [5, 10, 20, 25, 50, 100, 200].find((st) => (hi - lo) / st <= 6) || 500;
+  let g = `<rect x="${X(2019.5)}" y="${m.t}" width="${X(2021.5) - X(2019.5)}" height="${H - m.t - m.b}" fill="var(--mass)" opacity=".3" rx="4"/>`;
+  if (sH > 2025) g += `<rect x="${X(2025.5)}" y="${m.t}" width="${X(sH) - X(2025.5) + 6}" height="${H - m.t - m.b}" fill="none" stroke="var(--ink2)" stroke-dasharray="2 4" rx="6"/><text x="${X(sH) + 4}" y="${m.t + 14}" text-anchor="end">${esc(t("sExt"))}</text>`;
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
+  for (let y = 2010; y <= 2027; y += W < 520 ? 5 : 3) g += `<text x="${X(y)}" y="${H - 8}" text-anchor="middle">${y}</text>`;
+  g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.hi)).join("")}${R.slice().reverse().map((d) => "L" + X(d.year) + "," + Y(d.lo)).join("")}Z" fill="var(--mass)" opacity=".7"/>`;
+  g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.y)).join("")}${R.slice().reverse().map((d) => "L" + X(d.year) + "," + Y(d.p)).join("")}Z" fill="var(--red)" opacity=".28"/>`;
+  g += `<path d="${reg.map((v, i) => (i ? "L" : "M") + X(yrs[i]) + "," + Y(v)).join("")}" fill="none" stroke="${SCOL[sTgt]}" stroke-width="3" stroke-linejoin="round"/>`;
+  g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.y)).join("")}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-dasharray="6 5"/>`;
+  g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.p)).join("")}" fill="none" stroke="var(--red)" stroke-width="3" stroke-linejoin="round"/>`;
+  R.forEach((d) => { if (d.year > 2022) g += `<circle cx="${X(d.year)}" cy="${Y(d.p)}" r="${d.kind.startsWith("model") ? 4.5 : 3}" fill="var(--red)" stroke="var(--card)" stroke-width="1.5"/>`; });
+  if (W >= 520) { const L2 = c.last; const lab = [[L2.y, t("sBase").split(" (")[0], "var(--ink)"], [L2.p, t("sProg"), "var(--red)"]].sort((p, q) => Y(p[0]) - Y(q[0]));
+    let ly = Y(lab[0][0]); lab.forEach((q, i) => { const yy = i ? Math.max(Y(q[0]), ly + 30) : Y(q[0]); ly = yy; g += `<text class="lab" x="${X(sH) + 8}" y="${yy}" style="fill:${q[2]}">${nf(q[0])}</text><text x="${X(sH) + 8}" y="${yy + 14}">${esc(q[1])}</text>`; }); }
+  g += `<line class="cx" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink)" opacity="0"/><rect class="hit" x="${m.l}" y="${m.t}" width="${Math.max(0, W - m.l - m.r)}" height="${Math.max(0, H - m.t - m.b)}" fill="transparent"/>`;
+  s.innerHTML = g;
+  s.setAttribute("aria-label", `${t("sBase")} ${sH}: ${nf(c.last.y)}; ${t("sProg")}: ${nf(c.last.p)}`);
+  const cross = s.querySelector(".cx");
+  s.querySelector(".hit").onmousemove = (e) => { const r = s.getBoundingClientRect(); const yr = Math.round(x0 + (e.clientX - r.left - m.l) / (W - m.l - m.r) * (x1 - x0)); const i = yrs.indexOf(yr), d = R.find((q) => q.year === yr); if (i < 0 && !d) return hideTip(); cross.setAttribute("x1", X(yr)); cross.setAttribute("x2", X(yr)); cross.setAttribute("opacity", .35);
+    showTip(e, `<b>${yr}</b><br>` + (i >= 0 ? `${esc(t("sReg"))}: ${nf(reg[i], 1)}` : `${esc(t("sBase"))}: ${nf(d.y, 1)}<br>${esc(t("sBand"))}: ${nf(d.lo)}–${nf(d.hi)}<br>${esc(t("sProg"))}: ${nf(d.p, 1)}`)); };
+  s.querySelector(".hit").onmouseleave = () => { hideTip(); cross.setAttribute("opacity", 0); };
+});
+chart("strip", (s, W, H) => {
+  const d = D.sim[sTgt][sMod].find((q) => q.year === cYear), span = (d.hi - d.lo);
+  const lo = d.lo - span * 0.45, hi = d.hi + span * 0.45, v = cVal == null ? null : Math.min(hi, Math.max(lo, cVal));
+  const X = (q) => 12 + (q - lo) / (hi - lo) * (W - 24), y = 44;
+  let g = `<rect x="${X(lo)}" y="${y - 7}" width="${X(d.lo) - X(lo)}" height="14" rx="7" fill="var(--c2)" opacity=".35"/><rect x="${X(d.hi)}" y="${y - 7}" width="${X(hi) - X(d.hi)}" height="14" rx="7" fill="var(--red)" opacity=".3"/>`;
+  g += `<rect x="${X(d.lo)}" y="${y - 11}" width="${X(d.hi) - X(d.lo)}" height="22" rx="6" fill="var(--mass)"/><line x1="${X(d.y)}" x2="${X(d.y)}" y1="${y - 15}" y2="${y + 15}" stroke="var(--ink)" stroke-width="2.5"/>`;
+  g += `<text x="${X(d.lo)}" y="${y + 32}" text-anchor="middle">${nf(d.lo)}</text><text x="${X(d.hi)}" y="${y + 32}" text-anchor="middle">${nf(d.hi)}</text><text class="lab" x="${X(d.y)}" y="${y - 20}" text-anchor="middle">${nf(d.y)}</text>`;
+  if (v != null) g += `<path d="M${X(v)},${y + 4}l-9,-19h18z" fill="var(--ink)" stroke="var(--card)" stroke-width="2"/><circle cx="${X(v)}" cy="${y}" r="7" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/>`;
+  s.innerHTML = g;
+  s.setAttribute("aria-label", `${t("sBase")} ${cYear}: ${nf(d.y)}, ${t("sBand")} ${nf(d.lo)}–${nf(d.hi)}`);
+});
+chart("simHist", (s, W, H) => {
+  const h = D.sim_hist[sTgt][sMod], m = {l: 46, r: 14, t: 14, b: 28};
+  const vals = h.flatMap((d) => [d.lo, d.hi, d.y]); let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+  const X = (y) => m.l + (y - 2017.5) / 5 * (W - m.l - m.r), Y = (v) => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
+  const step = [5, 10, 20, 25, 50, 100, 200].find((st) => (hi - lo) / st <= 4) || 500;
+  let g = `<rect x="${X(2019.5)}" y="${m.t}" width="${X(2021.5) - X(2019.5)}" height="${H - m.t - m.b}" fill="var(--mass)" opacity=".3" rx="4"/>`;
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
+  const bw = Math.min(34, (W - m.l - m.r) / 5 * 0.45);
+  h.forEach((d) => { const out = d.v !== "inside band";
+    g += `<text x="${X(d.year)}" y="${H - 8}" text-anchor="middle">${d.year}</text><rect x="${X(d.year) - bw / 2}" y="${Y(d.hi)}" width="${bw}" height="${Y(d.lo) - Y(d.hi)}" rx="6" fill="var(--mass)"/><line x1="${X(d.year) - bw / 2}" x2="${X(d.year) + bw / 2}" y1="${Y(d.f)}" y2="${Y(d.f)}" stroke="var(--ink)" stroke-width="2"/>`;
+    g += `<circle cx="${X(d.year)}" cy="${Y(d.y)}" r="7" fill="${out ? "var(--red)" : "var(--ink)"}" stroke="var(--card)" stroke-width="2"><title>${d.year}: ${nf(d.y, 1)}</title></circle>`; });
+  s.innerHTML = g;
+});
+const drawSim = () => {
+  const c = simCalc();
+  document.getElementById("effV").textContent = `−${sEff}%`;
+  document.getElementById("eff").setAttribute("aria-valuetext", `${sEff}%`);
+  const savedN = Math.round(c.saved / 10) * 10;
+  document.getElementById("savedN").textContent = c.saved > 0 ? `≈ ${nf(savedN)}` : "0";
+  document.getElementById("savedT").textContent = c.saved > 0 ? t("savedT")(sStart, sH) : (sEff > 0 ? t("savedNone") : t("savedT")(sStart, sH));
+  const u = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000].find((q) => c.saved / q <= 50), n = Math.round(c.saved / u);
+  document.getElementById("lives").innerHTML = Array.from({length: n}, () => PERSON("var(--red)", false)).join("");
+  document.getElementById("lives").setAttribute("aria-label", `${n} × ${u}`);
+  document.getElementById("livesU").textContent = n > 0 ? t("livesU")(u) : "";
+  const det = document.getElementById("detect");
+  det.style.setProperty("--vc", c.vis ? "var(--c3)" : "var(--c4)");
+  det.textContent = (c.vis ? t("detYes")(c.vis.year) : t("detNo")) + (c.need != null && !c.vis ? " " + t("need")(c.need, sH) : "");
+  const d = D.sim[sTgt][sMod].find((q) => q.year === cYear), cv = document.getElementById("cVerdict");
+  const k = cVal == null ? null : cVal < d.lo ? "vBelow" : cVal > d.hi ? "vAbove" : "vInside";
+  cv.style.setProperty("--vc", k === "vBelow" ? "var(--c3)" : k === "vAbove" ? "var(--red)" : "var(--ink2)");
+  cv.textContent = k ? t(k) : t("chkEmpty");
+  ["simChart", "strip", "simHist"].forEach((id) => charts[charts.findIndex((f) => f.sid === id)]?.());
+};
+const effEl = document.getElementById("eff");
+effEl.oninput = () => { sEff = +effEl.value; drawSim(); };
+const cValEl = document.getElementById("cVal");
+cValEl.oninput = () => { const v = parseFloat(String(cValEl.value).replace(",", ".")); cVal = isFinite(v) && v > 0 ? v : null; drawSim(); };
+
+// ---------------------------------------------------------------- text and HTML blocks
+const ICON = [
+  `<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="var(--red)" opacity=".14"/><path d="M22 32s-9-5.6-9-12a5 5 0 0 1 9-3 5 5 0 0 1 9 3c0 6.4-9 12-9 12z" fill="var(--red)"/></svg>`,
+  `<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="var(--c2)" opacity=".14"/><circle cx="17" cy="16" r="4" fill="var(--c2)"/><circle cx="28" cy="17" r="3.4" fill="var(--c2)" opacity=".7"/><path d="M10 32a7 7 0 0 1 14 0z" fill="var(--c2)"/><path d="M23 32a6 6 0 0 1 11 0z" fill="var(--c2)" opacity=".7"/></svg>`,
+  `<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="var(--c3)" opacity=".14"/><path d="M8 30l9-12 6 7 4-4 9 9z" fill="var(--c3)"/><path d="M17 18l2.5 3.3-2.5 1.2-2.4-1.3z" fill="#fff"/></svg>`,
+  `<svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="var(--c5)" opacity=".14"/><path d="M10 30l7-7 5 4 10-11" fill="none" stroke="var(--c5)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M26 15h6v6" fill="none" stroke="var(--c5)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>`];
+const pills = (id, opts, cur, set) => { const el = document.getElementById(id); el.innerHTML = opts.map((o) => `<button aria-pressed="${o[0] === cur}" data-k="${o[0]}">${esc(o[1])}</button>`).join(""); el.querySelectorAll("button").forEach((b) => { b.onclick = () => { set(b.dataset.k); render(); }; }); };
+const barRows = (id, rows, max) => { document.getElementById(id).innerHTML = rows.map((r) => `<div class="row"><span>${esc(r.label)}</span><div class="bar ${r.cls || ""}" style="width:${Math.max(1, r.v / max * 100)}%"></div><span class="val">${esc(r.txt)}</span></div>`).join(""); };
+function render() {
+  document.documentElement.lang = L;
+  document.querySelectorAll("[data-t]").forEach((el) => { const v = t(el.dataset.t); if (typeof v === "string") el.textContent = v; });
+  ["l-en", "l-ru"].forEach((id) => document.getElementById(id).setAttribute("aria-pressed", String(id === "l-" + L)));
+  const le = D.ca_le.both.KGZ[D.ca_le.both.KGZ.length - 1];
+  const st = [[`−${Math.round((1 - all[22] / all[0]) * 100)}%`, t("s1"), ""], [`${nf(D.leading[0].pct, 0)}%`, t("s2")(nf(D.leading[0].deaths)), "r"], [nf(le, 1), t("s3"), ""], [String(D.districts.length), t("s4"), ""]];
+  document.getElementById("stats").innerHTML = st.map((x) => `<div class="stat"><b class="${x[2]}">${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join("");
+  const AL = D.allcause_long, ai = (y) => AL.both[AL.years.indexOf(y)];
+  const pkY = AL.years[AL.both.indexOf(Math.max(...AL.both.filter((q) => q != null)))];
+  const ihdPk = Math.max(...D.trends.ihd.both), leK = D.ca_le.both.KGZ[D.ca_le.both.KGZ.length - 1];
+  const tlVal = {peak: nf(ai(pkY)), start: nf(ai(2000)), ihd: nf(ihdPk), covid: nf((ai(2020) / ai(2019) - 1) * 100, 0), low: nf(ai(2022)), le: nf(leK, 1)};
+  document.getElementById("timeline").innerHTML = t("tl").map((m) => `<div class="tlc"><div class="yr">${esc(m[1] === "peak" ? pkY : m[0])}</div><div class="v">${esc(t("tlv")[m[1]](tlVal[m[1]]))}</div><p>${esc(m[2])}</p></div>`).join("");
+  const PC = [["var(--red)", 0], ["var(--c2)", 1], ["var(--c3)", 2], ["var(--c4)", 3], ["var(--c5)", 4]];
+  const raw = PC.map((c) => D.leading[c[1]].pct).concat([100 - D.leading.slice(0, 5).reduce((a, d) => a + d.pct, 0)]);
+  const cnt = raw.map(Math.floor); let left = 100 - cnt.reduce((a, b) => a + b, 0);
+  raw.map((v, i) => [v - Math.floor(v), i]).sort((a, b) => b[0] - a[0]).slice(0, left).forEach((r) => cnt[r[1]]++);
+  const pcol = PC.map((c) => c[0]).concat(["var(--mass)"]), plab = D.leading.slice(0, 5).map((d) => nameOf(RU_CAUSE, EN_CAUSE, d.cause)).concat([t("other")]);
+  document.getElementById("pict").innerHTML = cnt.flatMap((n, i) => Array.from({length: n}, () => PERSON(pcol[i], false))).join("");
+  document.getElementById("pict").setAttribute("aria-label", plab.map((l, i) => `${l}: ${cnt[i]}`).join(", "));
+  document.getElementById("pictBig").textContent = String(cnt.slice(0, 5).reduce((a, b) => a + b, 0));
+  document.getElementById("pictLeg").innerHTML = plab.map((l, i) => `<div><i style="background:${pcol[i]}"></i><span>${esc(l)}</span><b>${cnt[i]}</b></div>`).join("");
+  document.getElementById("vessels").innerHTML = CA.map((c) => { const arr = D.ca_completeness[c]; let k = arr.length - 1; while (arr[k] == null) k--; const share = Math.min(1, 1 / arr[k]), h = 70 * share; const col = `var(${COL[c]})`;
+    return `<div class="vessel"><svg viewBox="0 0 50 90" aria-hidden="true"><rect x="6" y="6" width="38" height="78" rx="12" fill="none" stroke="var(--rule)" stroke-width="2"/><clipPath id="vc-${c}"><rect x="7" y="7" width="36" height="76" rx="11"/></clipPath><g clip-path="url(#vc-${c})"><path d="M0,${83 - h} q6.5,-4 12.5,0 t12.5,0 t12.5,0 t12.5,0 V90 H0Z" fill="${col}"/></g></svg><b>${nf(share * 100, share < 1 ? 1 : 0)}%</b>${esc(CN[c][L === "ru" ? 1 : 0])}<br>${D.ca_years[k]}</div>`; }).join("");
+  document.getElementById("coneLeg").innerHTML = `<span><i style="background:var(--ink);height:3px"></i>${esc(t("coneReg"))}</span><span><i style="background:var(--ink);height:3px;opacity:.6"></i>${esc(t("coneF"))}</span><span><i style="background:var(--red);opacity:.4"></i>${esc(t("nact"))}</span><span><i style="background:var(--c2);opacity:.5"></i>${esc(t("qrf"))}</span>`;
+  document.getElementById("qs").innerHTML = t("q").map((q, i) => `<a class="q" href="#${q[2]}">${ICON[i]}<b>${esc(q[0])}</b><span>${esc(q[1])}</span></a>`).join("");
+  barRows("leading", D.leading.map((d, i) => ({label: nameOf(RU_CAUSE, EN_CAUSE, d.cause), v: d.deaths, txt: `${nf(d.pct, 1)}%`, cls: i < 5 ? "r" : ""})), D.leading[0].deaths);
+  pills("causeBtns", CK.map((c) => [c[0], t(c[1])]), cause, (k) => { cause = k; });
+  pills("sexBtns", [["both", t("both")], ["male", t("male")], ["female", t("female")]], sex, (k) => { sex = k; });
+  barRows("ageRows", D.age.map((a) => ({label: a.band, v: a.ratio, txt: `${nf(a.ratio, 2)}×`, cls: a.ratio > 2 ? "r" : "b"})), Math.max(...D.age.map((a) => a.ratio)));
+  const lg = (v) => (Math.log(v) - Math.log(0.4)) / (Math.log(6) - Math.log(0.4)) * 100;
+  document.getElementById("evr").innerHTML = D.est_vs_reg.map((d) => `<div class="row"><span>${esc(nameOf(RU_CAUSE, EN_CAUSE, d.cause))}</span><div style="position:relative;height:18px"><div style="position:absolute;left:${lg(1)}%;top:0;bottom:0;width:2px;background:var(--ink)"></div><div style="position:absolute;top:5px;height:8px;border-radius:4px;left:${lg(d.lo / d.reg)}%;width:${lg(d.hi / d.reg) - lg(d.lo / d.reg)}%;background:var(--mass)"></div><div style="position:absolute;top:2px;width:14px;height:14px;border-radius:50%;left:calc(${lg(d.ratio)}% - 7px);background:${d.ratio > 1.3 || d.ratio < 0.77 ? "var(--red)" : "var(--c2)"}"></div></div><span class="val">${nf(d.ratio, 2)}×</span></div>`).join("");
+  document.getElementById("facts").innerHTML = t("facts").map((f) => `<div class="fact"><b>${esc(f[0])}</b>${esc(f[1])}</div>`).join("");
+  document.getElementById("countries").innerHTML = CA.map((c) => `<div class="cty ${c === "KGZ" ? "kg" : ""}" style="--c:var(${COL[c]})"><span>${esc(CN[c][L === "ru" ? 1 : 0])}</span><b>${nf(D.ca_le.both[c][D.ca_le.both[c].length - 1], 1)}</b><span>${esc(t("le"))}</span></div>`).join("");
+  pills("caBtns", [["le", t("caLe")], ["all", t("caAll")], ["ihd", t("caIhd")], ["stroke", t("caStroke")]], caKey, (k) => { caKey = k; });
+  const mean = (r) => CA.reduce((a, c) => a + r[c], 0) / 5;
+  document.getElementById("heat").innerHTML = `<thead><tr><th></th>${CA.map((c) => `<th class="n" title="${esc(CN[c][L === "ru" ? 1 : 0])}">${c}</th>`).join("")}</tr></thead><tbody>` + D.ca_heat.map((r) => `<tr><td>${esc(nameOf(RU_CAUSE, EN_CAUSE, r.cause))}</td>${CA.map((c) => { const q = r[c] / mean(r); const bg = q > 1.25 ? "color-mix(in srgb,var(--red) 40%,transparent)" : q > 1.05 ? "color-mix(in srgb,var(--red) 16%,transparent)" : q < 0.8 ? "color-mix(in srgb,var(--c2) 35%,transparent)" : q < 0.95 ? "color-mix(in srgb,var(--c2) 14%,transparent)" : "transparent"; return `<td class="n" style="background:${bg}${c === "KGZ" ? ";font-weight:700" : ""}">${nf(r[c], r[c] < 10 ? 1 : 0)}</td>`; }).join("")}</tr>`).join("") + "</tbody>";
+  pills("mapBtns", [["p1", t("mP1")], ["p2", t("mP2")], ["ch", t("mCh")], ["lisa", t("mLisa")]], mapMode, (k) => { mapMode = k; });
+  const ob = D.oblasts.filter((o) => o.name !== "Kyrgyz Republic");
+  barRows("oblasts", ob.map((o) => ({label: L === "ru" ? (RU_REG[o.name] || o.name) : o.name, v: o.p1 - 600, txt: nf(o.p1)})), Math.max(...ob.map((o) => o.p1 - 600)));
+  const rd = D.districts[ray], rs = document.getElementById("raySel");
+  rs.innerHTML = D.districts.map((d, i) => [i, L === "ru" ? d.ru : d.en]).sort((a, b) => a[1].localeCompare(b[1], L)).map((q) => `<option value="${q[0]}" ${q[0] === ray ? "selected" : ""}>${esc(q[1])}</option>`).join("");
+  rs.onchange = () => selectRayon(+rs.value);
+  let li = rd.ts.length - 1; while (rd.ts[li] == null) li--;
+  document.getElementById("rayHead").innerHTML = `<b>${nf(rd.ts[li])}</b><span class="note" style="margin:0">${esc(t("rcNow")(D.rayon_years[li]))} · ${esc(L === "ru" ? (RU_REG[rd.oblast] || rd.oblast) : rd.oblast)}</span>`;
+  document.getElementById("rayLeg").innerHTML = `<span><i style="background:var(--ink);height:3px"></i>${esc(t("rReg"))}</span><span><i style="background:var(--ink2);border-radius:50%;width:10px"></i>${esc(t("rPers"))}</span><span><i style="background:var(--c3);border-radius:50%;width:10px"></i>${esc(t("rRf"))}</span>`;
+  document.getElementById("rayNote").textContent = t("rNote")(nf(D.rayon_fc_mae.persistence), nf(D.rayon_fc_mae.rf_spatial)) + (rd.changed24 ? " " + t("rChanged") : "");
+  document.getElementById("whyLead").textContent = t("whyLead")(nf(D.shap_rayon_base), nf(rd.shap_pred), nf(rd.shap_obs));
+  const ws = Object.entries(rd.shap).sort((a, b) => Math.abs(b[1]) - Math.abs(a[1])), wm = Math.max(...ws.map((q) => Math.abs(q[1])), 1);
+  document.getElementById("whyRows").innerHTML = ws.map(([f, v]) => `<div class="row"><span>${esc(nameOf(RU_FEAT, EN_FEAT, f))}</span><div style="position:relative;height:12px"><div style="position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--ink2)"></div><div class="bar ${v > 0 ? "r" : "b"}" style="position:absolute;${v > 0 ? "left:50%" : "right:50%"};width:${Math.abs(v) / wm * 50}%"></div></div><span class="val">${sgn(v, 0)}</span></div>`).join("") + `<div class="row" style="border-top:1px solid var(--rule);padding-top:8px"><span><b>${esc(t("whyTotal"))}</b></span><span></span><span class="val">${nf(rd.shap_pred)}</span></div>`;
+  pills("regBtns", [["2016-2019", t("regP1")], ["2022-2023", t("regP2")]], regS, (k) => { regS = k; });
+  document.getElementById("coefLeg").innerHTML = RMOD.map((md) => `<span><i style="background:${md[2]};border-radius:50%;width:10px"></i>${esc(t(md[1]))}</span>`).join("");
+  document.getElementById("regFit").innerHTML = RMOD.map((md) => { const f = D.reg_fit.find((q) => q.sample === regS && q.model === md[0]); return `<div class="chip">${esc(t(md[1]))}<b style="font-size:15px">${esc(t("fitT")(nf(f.aic, 1), nf(f.r2, 2)))}</b></div>`; }).join("");
+  const ab = D.ablation.filter((d) => d.h === hz), abm = Math.max(...ab.map((d) => Math.abs(d.pct)));
+  const TN = {ihd: "tIhd", cvd: "tCvd", allc: "tAllc"};
+  document.getElementById("abRows").innerHTML = ["ihd", "allc", "cvd"].flatMap((tg) => ["random_forest", "xgboost", "linear"].map((mo) => { const d = ab.find((q) => q.target === tg && q.model === mo);
+    return `<div class="row"><span>${esc(t(TN[tg]))} · ${esc(t(mo))}</span><div style="position:relative;height:12px"><div style="position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--ink2)"></div><div class="bar" style="position:absolute;${d.pct > 0 ? "left:50%" : "right:50%"};width:${Math.abs(d.pct) / abm * 50}%;background:${d.pct > 0 ? "var(--red)" : "var(--c3)"}"></div></div><span class="val">${sgn(d.pct)}%</span></div>`; })).join("");
+  document.getElementById("abLeg").innerHTML = `<span><i style="background:var(--c3)"></i>${esc(t("abHelp"))}</span><span><i style="background:var(--red)"></i>${esc(t("abHurt"))}</span><span>${esc(hz === 1 ? t("h1b") : t("h3b"))}</span>`;
+  document.getElementById("abNote").textContent = t(hz === 1 ? "abNote1" : "abNote");
+  pills("tgtBtns", [["ihd", t("tIhd")], ["cvd", t("tCvd")], ["allc", t("tAllc")]], tgt, (k) => { tgt = k; });
+  pills("hBtns", [["1", t("h1b")], ["3", t("h3b")]], String(hz), (k) => { hz = +k; });
+  const mt = D.t2_metrics[`${tgt}_${hz}`], best = Math.min(...MODELS.map((mo) => mt[mo].mae)), worst = Math.max(...MODELS.map((mo) => mt[mo].mae));
+  document.getElementById("board").innerHTML = MODELS.map((mo) => `<div class="row"><span>${esc(t(mo))}</span><div class="bar" style="width:${mt[mo].mae / worst * 100}%;background:${MCOL[mo]}"></div><span class="val" style="${mt[mo].mae === best ? "color:var(--c3)" : ""}">${nf(mt[mo].mae, 1)}</span></div>`).join("");
+  const f = D.t2_forecast.filter((d) => d.target === tgt);
+  document.getElementById("nextFc").innerHTML = `<div class="chip">2022<b>${nf(f[0].now)}</b></div>` + f.map((d) => `<div class="chip">${d.year}<b>${nf(d.rf)}</b></div>`).join("");
+  barRows("shapR", D.shap_rayon.map((d) => ({label: nameOf(RU_FEAT, EN_FEAT, d.feature), v: d.v, txt: `±${nf(d.v, 0)}`, cls: d.spatial ? "r" : "b"})), D.shap_rayon[0].v);
+  const sk = D.shap_t2.slice().sort((a, b) => Math.abs(b.kgz) - Math.abs(a.kgz)).slice(0, 7), skm = Math.max(...sk.map((d) => Math.abs(d.kgz)));
+  document.getElementById("shapT").innerHTML = sk.map((d) => `<div class="row"><span>${esc(nameOf(RU_FEAT, EN_FEAT, d.feature))}</span><div style="position:relative;height:12px"><div style="position:absolute;left:50%;top:-3px;bottom:-3px;width:1px;background:var(--ink2)"></div><div class="bar ${d.kgz > 0 ? "r" : "b"}" style="position:absolute;${d.kgz > 0 ? "left:50%" : "right:50%"};width:${Math.abs(d.kgz) / skm * 50}%"></div></div><span class="val">${sgn(d.kgz)}</span></div>`).join("");
+  document.getElementById("ivLegend").innerHTML = `<span><i style="background:var(--red)"></i>${esc(t("nact"))}</span><span><i style="background:var(--c2)"></i>${esc(t("qrf"))}</span><span><i style="background:var(--ink);border-radius:50%;width:10px"></i>${esc(t("point"))}</span><span>┆ 2022: ${nf(D.t4_kgz[0].now, 1)}</span>`;
+  const cv = D.t4_methods.filter((d) => d.period === "test 2017-2022").sort((a, b) => a.score - b.score);
+  barRows("cov", cv.map((d) => ({label: nameOf(RU_METHOD, EN_METHOD, d.method), v: d.cov, txt: `${nf(d.cov, 1)}%`, cls: d.method.startsWith("Proposed") ? "r" : "b"})), 100);
+  pills("sTgt", [["ihd", t("tIhd")], ["cvd", t("tCvd")], ["allc", t("tAllc")]], sTgt, (k) => { sTgt = k; cVal = null; cValEl.value = ""; });
+  pills("sMod", [["random_forest", t("random_forest")], ["linear", t("linear")], ["xgboost", t("xgboost")]], sMod, (k) => { sMod = k; });
+  pills("sStart", [2023, 2024, 2025, 2026, 2027].map((y) => [String(y), String(y)]), String(sStart), (k) => { sStart = +k; if (sH < sStart) sH = sStart; });
+  pills("sHor", [2023, 2024, 2025, 2026, 2027].map((y) => [String(y), String(y)]), String(sH), (k) => { sH = +k; if (sStart > sH) sStart = sH; });
+  pills("sRamp", [["now", t("rampNow")], ["2", t("ramp2")]], sRamp, (k) => { sRamp = k; });
+  pills("cYear", [2023, 2024, 2025, 2026, 2027].map((y) => [String(y), String(y)]), String(cYear), (k) => { cYear = +k; });
+  document.getElementById("simLeg").innerHTML = `<span><i style="background:${SCOL[sTgt]};height:3px"></i>${esc(t("sReg"))}</span><span><i style="background:var(--ink);height:3px;opacity:.7"></i>${esc(t("sBase"))}</span><span><i style="background:var(--red);height:3px"></i>${esc(t("sProg"))}</span><span><i style="background:var(--mass)"></i>${esc(t("sBand"))}</span>`;
+  document.getElementById("histLeg").innerHTML = `<span><i style="background:var(--mass)"></i>${esc(t("hBand"))}</span><span><i style="background:var(--ink);border-radius:50%;width:10px"></i>${esc(t("hIn"))}</span><span><i style="background:var(--red);border-radius:50%;width:10px"></i>${esc(t("hOut"))}</span>`;
+  drawSim();
+  document.getElementById("srcList").innerHTML = t("src").map((q) => `<li>${esc(q)}</li>`).join("");
+  document.getElementById("limList").innerHTML = t("lim").map((q) => `<li>${esc(q)}</li>`).join("");
+  charts.forEach((d) => d());
+}
+const setLang = (l) => { L = l; try { localStorage.setItem("kgz-lang", L); } catch (e) {} render(); };
+document.getElementById("l-en").onclick = () => setLang("en");
+document.getElementById("l-ru").onclick = () => setLang("ru");
+render();
+}
+</script>
+</body>
+</html>

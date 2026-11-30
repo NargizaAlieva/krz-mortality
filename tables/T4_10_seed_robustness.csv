@@ -1,0 +1,37 @@
+seed,period,method,coverage,width,interval_score
+42,test 2017-2022,CQR (conformalised QRF),0.8143,25.5124,55.5346
+42,test 2017-2022,Gaussian (OOB residual SD),0.6822,16.5273,75.1579
+42,test 2017-2022,Gradient-boosting quantile regression,0.6436,15.5827,67.5055
+42,test 2017-2022,Proposed: N-ACI,0.8156,26.5975,53.9326
+42,test 2017-2022,Quantile regression forest,0.7563,22.0102,59.1348
+42,test 2017-2022,Split conformal,0.7869,23.967,64.7942
+42,COVID and rebound 2020-2022,CQR (conformalised QRF),0.6799,26.4035,82.4485
+42,COVID and rebound 2020-2022,Gaussian (OOB residual SD),0.5387,16.6521,116.7331
+42,COVID and rebound 2020-2022,Gradient-boosting quantile regression,0.5033,16.5729,103.387
+42,COVID and rebound 2020-2022,Proposed: N-ACI,0.6985,29.6682,78.4962
+42,COVID and rebound 2020-2022,Quantile regression forest,0.6264,22.9888,90.3419
+42,COVID and rebound 2020-2022,Split conformal,0.6438,24.3476,98.0865
+7,test 2017-2022,CQR (conformalised QRF),0.8145,25.5381,55.6012
+7,test 2017-2022,Gaussian (OOB residual SD),0.6814,16.5206,75.2066
+7,test 2017-2022,Gradient-boosting quantile regression,0.6436,15.5827,67.5055
+7,test 2017-2022,Proposed: N-ACI,0.8148,26.1301,53.965
+7,test 2017-2022,Quantile regression forest,0.756,21.8753,59.2026
+7,test 2017-2022,Split conformal,0.7888,24.0072,64.8341
+7,COVID and rebound 2020-2022,CQR (conformalised QRF),0.6769,26.4954,82.7188
+7,COVID and rebound 2020-2022,Gaussian (OOB residual SD),0.5399,16.6598,116.8642
+7,COVID and rebound 2020-2022,Gradient-boosting quantile regression,0.5033,16.5729,103.387
+7,COVID and rebound 2020-2022,Proposed: N-ACI,0.6973,29.0865,78.7998
+7,COVID and rebound 2020-2022,Quantile regression forest,0.621,22.9548,90.9359
+7,COVID and rebound 2020-2022,Split conformal,0.6438,24.3101,98.2629
+123,test 2017-2022,CQR (conformalised QRF),0.8156,25.6547,55.4688
+123,test 2017-2022,Gaussian (OOB residual SD),0.6806,16.5526,74.9833
+123,test 2017-2022,Gradient-boosting quantile regression,0.6436,15.5827,67.5055
+123,test 2017-2022,Proposed: N-ACI,0.8172,26.417,53.8931
+123,test 2017-2022,Quantile regression forest,0.7552,21.9655,59.1831
+123,test 2017-2022,Split conformal,0.7901,23.8974,64.8402
+123,COVID and rebound 2020-2022,CQR (conformalised QRF),0.6811,26.6062,82.279
+123,COVID and rebound 2020-2022,Gaussian (OOB residual SD),0.5345,16.7064,116.5898
+123,COVID and rebound 2020-2022,Gradient-boosting quantile regression,0.5033,16.5729,103.387
+123,COVID and rebound 2020-2022,Proposed: N-ACI,0.7015,29.4411,78.3698
+123,COVID and rebound 2020-2022,Quantile regression forest,0.6228,23.0311,90.5198
+123,COVID and rebound 2020-2022,Split conformal,0.6432,24.2321,98.2878

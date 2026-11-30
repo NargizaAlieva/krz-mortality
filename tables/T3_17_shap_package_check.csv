@@ -1,0 +1,5 @@
+model,comparison,max_abs_diff,corr
+rayon RF (9 features),own exact vs shap.TreeExplainer (interventional),0.38371398190148653,0.9999986777433587
+rayon RF (9 features),own exact vs shap.explainers.Exact,1.6555645743210334e-12,1.0
+"Task 2 RF, IHD h=3 (19 features, 29 countries)",own permutation sampling vs shap PermutationExplainer,0.002871361857780483,0.9996840170851299
+"Task 2 RF, IHD h=3","mean |SHAP| per feature, own vs shap",0.0002182804597990924,0.9999667531953974

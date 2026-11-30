@@ -1,0 +1,46 @@
+ghe_cause,mdb_cause,sex,ghe_estimated,ghe_low,ghe_high,registered_2023,ratio_est_to_reg,excess_pct,registered_inside_ghe_interval
+All Causes,All causes,both,31647.65,26075.77,38049.21,31499.0,1.0,0.47,True
+All Causes,All causes,male,17669.95,14592.84,21217.37,17535.0,1.01,0.77,True
+All Causes,All causes,female,13977.7,11482.93,16831.83,13964.0,1.0,0.1,True
+Ischaemic heart disease,Ischaemic heart disease,both,9807.47,8045.75,11874.6,9916.0,0.99,-1.09,True
+Ischaemic heart disease,Ischaemic heart disease,male,4923.38,4054.45,5942.61,4873.0,1.01,1.03,True
+Ischaemic heart disease,Ischaemic heart disease,female,4884.09,3991.3,5932.0,5043.0,0.97,-3.15,True
+Stroke,Cerebrovascular diseases,both,3496.01,2718.08,4444.25,3523.0,0.99,-0.77,True
+Stroke,Cerebrovascular diseases,male,1905.61,1501.69,2404.75,1943.0,0.98,-1.92,True
+Stroke,Cerebrovascular diseases,female,1590.4,1216.39,2039.5,1580.0,1.01,0.66,True
+Cirrhosis of the liver,Chronic liver disease and cirrhosis,both,1595.3,891.91,2520.02,1055.0,1.51,51.21,True
+Cirrhosis of the liver,Chronic liver disease and cirrhosis,male,1059.8,604.84,1646.9,703.0,1.51,50.75,True
+Cirrhosis of the liver,Chronic liver disease and cirrhosis,female,535.5,287.07,873.12,352.0,1.52,52.13,True
+Chronic obstructive pulmonary disease,Chronic lower respiratory diseases,both,943.53,750.04,1171.81,932.0,1.01,1.24,True
+Chronic obstructive pulmonary disease,Chronic lower respiratory diseases,male,545.53,436.98,672.58,521.0,1.05,4.71,True
+Chronic obstructive pulmonary disease,Chronic lower respiratory diseases,female,398.01,313.06,499.23,411.0,0.97,-3.16,True
+Lower respiratory infections,Pneumonia,both,733.3,552.06,934.72,788.0,0.93,-6.94,True
+Lower respiratory infections,Pneumonia,male,429.76,324.49,545.56,468.0,0.92,-8.17,True
+Lower respiratory infections,Pneumonia,female,303.54,227.56,389.17,320.0,0.95,-5.14,True
+Stomach cancer,Malignant neoplasm of stomach,both,915.47,719.61,1150.47,663.0,1.38,38.08,False
+Stomach cancer,Malignant neoplasm of stomach,male,631.96,499.29,790.8,459.0,1.38,37.68,False
+Stomach cancer,Malignant neoplasm of stomach,female,283.51,220.32,359.67,204.0,1.39,38.98,False
+"Trachea, bronchus, lung cancers","Malignant neoplasm of trachea, bronchus and lung",both,729.94,578.47,914.33,487.0,1.5,49.89,False
+"Trachea, bronchus, lung cancers","Malignant neoplasm of trachea, bronchus and lung",male,555.56,442.83,690.23,360.0,1.54,54.32,False
+"Trachea, bronchus, lung cancers","Malignant neoplasm of trachea, bronchus and lung",female,174.38,135.65,224.11,127.0,1.37,37.31,False
+Road injury,Motor vehicle traffic accidents,both,974.69,720.95,1288.8,671.0,1.45,45.26,False
+Road injury,Motor vehicle traffic accidents,male,771.41,574.15,1014.16,503.0,1.53,53.36,False
+Road injury,Motor vehicle traffic accidents,female,203.28,146.8,274.64,168.0,1.21,21.0,True
+Self-harm,Suicide and intentional self-harm,both,493.28,371.06,640.65,340.0,1.45,45.08,False
+Self-harm,Suicide and intentional self-harm,male,384.24,290.23,495.56,273.0,1.41,40.75,False
+Self-harm,Suicide and intentional self-harm,female,109.04,80.84,145.08,67.0,1.63,62.75,False
+Interpersonal violence,Homicide and assault,both,173.8,128.61,230.52,37.0,4.7,369.73,False
+Interpersonal violence,Homicide and assault,male,132.42,98.39,175.24,26.0,5.09,409.31,False
+Interpersonal violence,Homicide and assault,female,41.38,30.22,55.28,11.0,3.76,276.18,False
+Diabetes mellitus,Diabetes mellitus,both,321.82,247.67,410.73,475.0,0.68,-32.25,False
+Diabetes mellitus,Diabetes mellitus,male,133.62,104.3,171.21,220.0,0.61,-39.26,False
+Diabetes mellitus,Diabetes mellitus,female,188.2,143.38,239.52,255.0,0.74,-26.2,False
+Tuberculosis,Tuberculosis,both,219.8,201.98,239.17,316.0,0.7,-30.44,False
+Tuberculosis,Tuberculosis,male,158.38,145.54,172.35,202.0,0.78,-21.59,False
+Tuberculosis,Tuberculosis,female,61.41,56.43,66.83,114.0,0.54,-46.13,False
+Breast cancer,Malignant neoplasm of breast,both,330.41,253.83,423.75,298.0,1.11,10.88,True
+Breast cancer,Malignant neoplasm of breast,male,5.89,4.27,7.97,7.0,0.84,-15.86,True
+Breast cancer,Malignant neoplasm of breast,female,324.52,249.56,415.78,291.0,1.12,11.52,True
+COVID-19,COVID-19,both,322.09,252.32,403.97,21.0,15.34,1433.76,False
+COVID-19,COVID-19,male,163.5,128.21,204.64,9.0,18.17,1716.67,False
+COVID-19,COVID-19,female,158.59,124.11,199.34,12.0,13.22,1221.58,False

@@ -1,0 +1,13 @@
+sample,test,statistic,p
+SDR 2016-2019,LM_error,1.7152,0.1903
+SDR 2016-2019,LM_lag,2.6889,0.101
+SDR 2016-2019,robust_LM_error,1.0115,0.3145
+SDR 2016-2019,robust_LM_lag,1.9853,0.1588
+SDR 2016-2019 without Tokmok,LM_error,2.8626,0.0907
+SDR 2016-2019 without Tokmok,LM_lag,3.0694,0.0798
+SDR 2016-2019 without Tokmok,robust_LM_error,0.004,0.9498
+SDR 2016-2019 without Tokmok,robust_LM_lag,0.2107,0.6462
+SDR 2022-2023,LM_error,0.0342,0.8532
+SDR 2022-2023,LM_lag,0.5971,0.4397
+SDR 2022-2023,robust_LM_error,8.5522,0.0035
+SDR 2022-2023,robust_LM_lag,9.1151,0.0025

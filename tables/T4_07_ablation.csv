@@ -1,0 +1,25 @@
+period,variant,coverage,width,interval_score,proposed_minus_variant,ci,significant
+test 2017-2022,+ time weighting (lambda=0.25),0.814,27.4314,54.3613,-0.4287,[-1.06; 0.36],False
+test 2017-2022,+ time weighting (lambda=0.5),0.8186,28.0112,54.6474,-0.7148,[-1.57; 0.23],False
+test 2017-2022,- CQR score instead of normalised score,0.8137,25.5821,54.0376,-0.105,[-0.97; 0.81],False
+test 2017-2022,"- no normalisation, no adaptation (= split conformal)",0.7869,23.967,64.7942,-10.8616,[-15.63; -7.02],True
+test 2017-2022,- normalised by tree SD instead of QRF width,0.8108,26.1187,53.8442,0.0884,[-0.57; 0.82],False
+test 2017-2022,- without adaptive alpha (gamma=0),0.8137,26.1623,55.665,-1.7323,[-3.04; -0.53],True
+test 2017-2022,- without normalisation,0.7928,24.1537,61.3886,-7.456,[-11.86; -4.05],True
+test 2017-2022,Proposed: N-ACI,0.8156,26.5975,53.9326,0.0,[0.00; 0.00],False
+COVID and rebound 2020-2022,+ time weighting (lambda=0.25),0.7045,32.1819,79.4945,-0.9983,[-2.19; 0.45],False
+COVID and rebound 2020-2022,+ time weighting (lambda=0.5),0.7153,33.5524,80.0337,-1.5375,[-3.14; 0.34],False
+COVID and rebound 2020-2022,- CQR score instead of normalised score,0.6913,27.3944,79.0615,-0.5653,[-2.06; 0.88],False
+COVID and rebound 2020-2022,"- no normalisation, no adaptation (= split conformal)",0.6438,24.3476,98.0865,-19.5902,[-27.88; -11.95],True
+COVID and rebound 2020-2022,- normalised by tree SD instead of QRF width,0.6919,28.5082,78.4786,0.0176,[-1.18; 1.35],False
+COVID and rebound 2020-2022,- without adaptive alpha (gamma=0),0.6817,27.1889,82.0631,-3.5669,[-6.42; -0.96],True
+COVID and rebound 2020-2022,- without normalisation,0.6625,25.7103,90.315,-11.8188,[-18.83; -5.85],True
+COVID and rebound 2020-2022,Proposed: N-ACI,0.6985,29.6682,78.4962,0.0,[0.00; 0.00],False
+pre-COVID test 2017-2019,+ time weighting (lambda=0.25),0.9025,23.5937,34.0572,0.0314,[-0.24; 0.27],False
+pre-COVID test 2017-2019,+ time weighting (lambda=0.5),0.902,23.5346,34.1388,-0.0502,[-0.37; 0.24],False
+pre-COVID test 2017-2019,- CQR score instead of normalised score,0.9127,24.1181,33.8217,0.2669,[-0.57; 1.18],False
+pre-COVID test 2017-2019,"- no normalisation, no adaptation (= split conformal)",0.9025,23.6594,37.8986,-3.81,[-8.92; -0.32],True
+pre-COVID test 2017-2019,- normalised by tree SD instead of QRF width,0.9068,24.1884,33.9431,0.1455,[-0.46; 0.88],False
+pre-COVID test 2017-2019,- without adaptive alpha (gamma=0),0.9204,25.3329,34.3389,-0.2503,[-0.67; 0.26],False
+pre-COVID test 2017-2019,- without normalisation,0.8981,22.8962,38.0201,-3.9315,[-9.41; -0.33],True
+pre-COVID test 2017-2019,Proposed: N-ACI,0.9102,24.1168,34.0886,0.0,[0.00; 0.00],False

@@ -1,0 +1,37 @@
+target,h,method,coverage,width,interval_score
+allc,1,CQR (conformalised QRF),0.73,15.193,60.656
+allc,1,Gaussian (OOB residual SD),0.614,9.574,84.652
+allc,1,Gradient-boosting quantile regression,0.608,10.094,67.227
+allc,1,Proposed: N-ACI,0.835,26.199,49.317
+allc,1,Quantile regression forest,0.695,13.488,64.516
+allc,1,Split conformal,0.654,11.362,79.05
+allc,3,CQR (conformalised QRF),0.639,17.331,75.54
+allc,3,Gaussian (OOB residual SD),0.44,9.323,98.895
+allc,3,Gradient-boosting quantile regression,0.456,10.171,95.435
+allc,3,Proposed: N-ACI,0.626,17.003,73.612
+allc,3,Quantile regression forest,0.538,13.657,87.328
+allc,3,Split conformal,0.663,15.715,77.365
+cvd,1,CQR (conformalised QRF),0.898,22.763,35.624
+cvd,1,Gaussian (OOB residual SD),0.829,19.222,44.759
+cvd,1,Gradient-boosting quantile regression,0.768,16.144,41.272
+cvd,1,Proposed: N-ACI,0.886,22.507,37.09
+cvd,1,Quantile regression forest,0.87,21.667,35.801
+cvd,1,Split conformal,0.863,23.509,42.354
+cvd,3,CQR (conformalised QRF),0.917,38.353,46.728
+cvd,3,Gaussian (OOB residual SD),0.721,20.656,66.959
+cvd,3,Gradient-boosting quantile regression,0.673,20.09,62.093
+cvd,3,Proposed: N-ACI,0.879,34.589,47.365
+cvd,3,Quantile regression forest,0.835,29.497,47.677
+cvd,3,Split conformal,0.899,37.59,53.54
+ihd,1,CQR (conformalised QRF),0.852,24.605,50.065
+ihd,1,Gaussian (OOB residual SD),0.803,19.073,63.466
+ihd,1,Gradient-boosting quantile regression,0.737,17.102,54.23
+ihd,1,Proposed: N-ACI,0.868,26.412,49.314
+ihd,1,Quantile regression forest,0.848,24.055,50.412
+ihd,1,Split conformal,0.821,21.622,60.783
+ihd,3,CQR (conformalised QRF),0.848,35.24,65.191
+ihd,3,Gaussian (OOB residual SD),0.681,21.367,93.176
+ihd,3,Gradient-boosting quantile regression,0.614,19.995,85.946
+ihd,3,Proposed: N-ACI,0.796,33.012,67.665
+ihd,3,Quantile regression forest,0.748,29.897,69.861
+ihd,3,Split conformal,0.822,34.456,76.03

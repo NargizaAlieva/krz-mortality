@@ -1,0 +1,21 @@
+WHO Global Health Estimates (GHE) time series and WHO life expectancy, five Central Asian countries
+Downloaded 2026-11-29 from public WHO APIs (no login). Countries: KGZ, KAZ, TJK, TKM, UZB.
+
+1. GHE_FULL_CentralAsia_2000_2023_allages_allcauses.csv  (81 360 rows)
+   https://xmart-api-public.who.int/DEX_CMS/GHE_FULL
+   filter: DIM_AGEGROUP_CODE = 'TOTAL'; all 226 GHE causes; sexes TOTAL/MALE/FEMALE; years 2000-2023.
+2. GHE_FULL_CentralAsia_2000_2023_byage_15causes.csv  (118 800 rows)
+   same table, all age groups (Y0T1 ... Y_GE85, plus overlapping D0T27, M1T11, TOTAL) for 15 causes:
+   0 All causes, 30 Tuberculosis, 390 Lower respiratory infections, 395 COVID-19, 640 Stomach cancer,
+   680 Trachea/bronchus/lung cancers, 700 Breast cancer, 800 Diabetes mellitus, 1130 Ischaemic heart disease,
+   1140 Stroke, 1180 COPD, 1230 Cirrhosis of the liver, 1530 Road injury, 1610 Self-harm, 1620 Interpersonal violence.
+   Used to compute age-standardised rates (deaths and population by 5-year age group).
+   Columns: country, year, age group, sex, cause code/title, level, rankable flag, population, deaths (point, low, high), crude rate per 100 000.
+3. GHO_WHOSIS_000001_CentralAsia.json  Life expectancy at birth (years), by sex, 2000-2023
+   https://ghoapi.azureedge.net/api/WHOSIS_000001
+4. GHO_WHOSIS_000002_CentralAsia.json  Healthy life expectancy (HALE) at birth, by sex, 2000-2023
+   https://ghoapi.azureedge.net/api/WHOSIS_000002
+
+Checks done on download: 2023 values identical to data/raw/ghe/GHE2023_full_CentralAsia.csv (same release);
+5-year age groups sum to the all-ages total (ratio 0.999-1.002); no missing death values.
+These are modelled WHO estimates, not registered deaths. Licence: CC BY-NC-SA 3.0 IGO (WHO).

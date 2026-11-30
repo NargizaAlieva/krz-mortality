@@ -1,0 +1,25 @@
+cause,year,sdr_male,sdr_female,rate_ratio_m_f,rate_difference
+All causes,2000,1620.28,1014.01,1.6,606.27
+All causes,2010,1517.28,932.96,1.63,584.32
+All causes,2019,1172.41,707.24,1.66,465.17
+All causes,2022,1064.88,646.9,1.65,417.98
+Ischaemic heart disease,2000,435.88,276.17,1.58,159.71
+Ischaemic heart disease,2010,534.24,373.4,1.43,160.84
+Ischaemic heart disease,2019,434.53,307.47,1.41,127.06
+Ischaemic heart disease,2022,401.52,277.92,1.44,123.6
+Stroke (cerebrovascular),2000,282.01,236.0,1.19,46.01
+Stroke (cerebrovascular),2010,246.01,179.64,1.37,66.37
+Stroke (cerebrovascular),2019,166.71,100.98,1.65,65.73
+Stroke (cerebrovascular),2022,131.61,81.78,1.61,49.83
+Chronic liver disease & cirrhosis,2000,63.62,40.59,1.57,23.03
+Chronic liver disease & cirrhosis,2010,90.68,39.54,2.29,51.14
+Chronic liver disease & cirrhosis,2019,54.28,24.97,2.17,29.31
+Chronic liver disease & cirrhosis,2022,38.09,17.06,2.23,21.03
+Chronic lower respiratory diseases,2000,151.71,74.55,2.04,77.16
+Chronic lower respiratory diseases,2010,100.89,49.8,2.03,51.09
+Chronic lower respiratory diseases,2019,55.63,25.98,2.14,29.65
+Chronic lower respiratory diseases,2022,38.88,17.29,2.25,21.59
+Pneumonia,2000,38.59,24.83,1.55,13.76
+Pneumonia,2010,22.55,12.56,1.8,9.99
+Pneumonia,2019,15.21,7.92,1.92,7.29
+Pneumonia,2022,16.15,10.23,1.58,5.92

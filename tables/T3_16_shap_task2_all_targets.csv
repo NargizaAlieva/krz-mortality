@@ -1,0 +1,58 @@
+target,feature,mean_abs_shap_pct,kgz_shap_pct,rank
+allc,Population 65+ (%),3.935,-1.092,1
+allc,Obesity (%),3.665,8.085,2
+allc,"allc change, last 3 years",1.402,0.54,3
+allc,Stroke level (log SDR),1.372,-0.323,4
+allc,log GDP per capita,0.643,1.389,5
+allc,"allc change, last year",0.601,0.806,6
+allc,Unemployment,0.411,-0.377,7
+allc,Out-of-pocket share (%),0.405,0.269,8
+allc,Gini,0.325,0.119,9
+allc,Alcohol (litres),0.285,0.146,10
+allc,Health spending (% GDP),0.283,0.315,11
+allc,IHD level (log SDR),0.205,-0.465,12
+allc,Physicians,0.202,0.421,13
+allc,Hospital beds,0.191,0.007,14
+allc,Current allc level (log SDR),0.127,-0.079,15
+allc,Measles vaccination,0.081,-0.013,16
+allc,Sex: female,0.008,-0.001,17
+allc,Sex: male,0.002,-0.0,18
+allc,Origin year is COVID,0.0,0.0,19
+cvd,Population 65+ (%),1.473,-0.772,1
+cvd,Current cvd level (log SDR),1.319,-0.605,2
+cvd,log GDP per capita,1.296,4.559,3
+cvd,Health spending (% GDP),1.073,0.598,4
+cvd,Hospital beds,1.038,-1.691,5
+cvd,"cvd change, last 3 years",0.911,0.469,6
+cvd,"cvd change, last year",0.695,0.139,7
+cvd,Obesity (%),0.571,5.084,8
+cvd,Out-of-pocket share (%),0.532,-0.398,9
+cvd,Alcohol (litres),0.35,0.098,10
+cvd,IHD level (log SDR),0.284,0.32,11
+cvd,Physicians,0.231,-0.348,12
+cvd,Gini,0.202,-0.222,13
+cvd,Measles vaccination,0.192,0.317,14
+cvd,All-cause level (log SDR),0.181,-0.196,15
+cvd,Unemployment,0.161,0.012,16
+cvd,Sex: female,0.021,0.036,17
+cvd,Sex: male,0.016,-0.031,18
+cvd,Origin year is COVID,0.0,0.0,19
+ihd,log GDP per capita,3.832,3.403,1
+ihd,Alcohol (litres),2.534,-5.428,2
+ihd,Obesity (%),1.9,2.593,3
+ihd,Population 65+ (%),1.384,0.866,4
+ihd,Physicians,1.351,5.826,5
+ihd,"IHD change, last 3 years",1.086,-1.3,6
+ihd,Unemployment,1.017,0.181,7
+ihd,Out-of-pocket share (%),0.894,0.69,8
+ihd,Hospital beds,0.707,-0.296,9
+ihd,"IHD change, last year",0.642,-0.119,10
+ihd,Health spending (% GDP),0.407,0.117,11
+ihd,Current IHD level (log SDR),0.34,-0.44,12
+ihd,Stroke level (log SDR),0.28,-0.272,13
+ihd,Gini,0.276,0.096,14
+ihd,Measles vaccination,0.175,0.337,15
+ihd,Sex: female,0.123,0.064,16
+ihd,All-cause level (log SDR),0.056,-0.105,17
+ihd,Sex: male,0.011,-0.005,18
+ihd,Origin year is COVID,0.0,0.0,19

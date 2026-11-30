@@ -1,0 +1,20 @@
+feature,code,mean_abs_shap_logpts,mean_abs_shap_pct,kgz_shap_pct,kgz_value
+log GDP per capita,log_gdp,0.0383,3.832,3.4029,7.1517
+Alcohol (litres),alcohol_l,0.0253,2.5339,-5.4275,4.02
+Obesity (%),obesity_pct,0.019,1.8997,2.5929,26.6
+Population 65+ (%),pop65_pct,0.0138,1.3843,0.8661,5.23
+Physicians,physicians_100k,0.0135,1.3515,5.8256,185.38
+"IHD change, last 3 years",d3,0.0109,1.0864,-1.3004,-0.0308
+Unemployment,unemployment,0.0102,1.0172,0.1807,6.2
+Out-of-pocket share (%),oop_pct,0.0089,0.8938,0.6904,39.4
+Hospital beds,beds_100k,0.0071,0.7075,-0.2964,441.32
+"IHD change, last year",d1,0.0064,0.6416,-0.119,-0.0308
+Health spending (% GDP),health_exp_gdp,0.0041,0.4067,0.1172,6.48
+Current IHD level (log SDR),lvl,0.0034,0.3403,-0.4403,5.7978
+Stroke level (log SDR),log_cvd,0.0028,0.2799,-0.2725,4.6366
+Gini,gini,0.0028,0.276,0.0964,29.0
+Measles vaccination,measles_vacc,0.0017,0.1745,0.3367,94.0
+Sex: female,female,0.0012,0.1228,0.0635,0.0
+All-cause level (log SDR),log_allc,0.0006,0.056,-0.1046,6.7172
+Sex: male,male,0.0001,0.0114,-0.0048,0.0
+Origin year is COVID,covid_t,0.0,0.0,0.0,0.0

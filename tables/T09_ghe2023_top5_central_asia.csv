@@ -1,0 +1,26 @@
+country,cause,deaths,crude_rate,rank
+UZB,Ischaemic heart disease,89818.54,251.93,1
+TKM,Ischaemic heart disease,12962.04,176.01,1
+KAZ,Ischaemic heart disease,29353.55,144.38,1
+KGZ,Ischaemic heart disease,9807.47,138.65,1
+TJK,Ischaemic heart disease,9437.1,90.83,1
+TKM,Stroke,6383.4,86.68,2
+KAZ,Stroke,15314.63,75.33,2
+UZB,Stroke,25309.23,70.99,2
+KAZ,Chronic obstructive pulmonary disease,11139.59,54.79,3
+KGZ,Stroke,3496.01,49.42,2
+TKM,Cirrhosis of the liver,3519.79,47.79,3
+TJK,Stroke,4385.37,42.21,2
+KAZ,Cirrhosis of the liver,7869.56,38.71,4
+KAZ,Lower respiratory infections,5316.66,26.15,5
+KGZ,Cirrhosis of the liver,1595.3,22.55,3
+TKM,Preterm birth complications,1623.49,22.04,4
+TKM,Lower respiratory infections,1620.84,22.01,5
+TJK,Lower respiratory infections,2282.42,21.97,3
+UZB,Cirrhosis of the liver,7748.72,21.73,3
+UZB,Diabetes mellitus,7220.13,20.25,4
+TJK,Preterm birth complications,1748.09,16.83,4
+UZB,Hypertensive heart disease,5542.96,15.55,5
+KGZ,Road injury,974.69,13.78,4
+KGZ,Chronic obstructive pulmonary disease,943.53,13.34,5
+TJK,Congenital anomalies,1363.77,13.13,5

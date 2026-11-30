@@ -1,0 +1,25 @@
+nominal,period,method,coverage,width,interval_score
+0.8,test 2017-2022,CQR (conformalised QRF),0.6983,18.2786,41.1329
+0.8,test 2017-2022,Gaussian (OOB residual SD),0.6041,12.8769,48.1015
+0.8,test 2017-2022,Gradient-boosting quantile regression,0.5215,11.5572,45.3142
+0.8,test 2017-2022,Proposed: N-ACI,0.6948,18.5411,40.6286
+0.8,test 2017-2022,Quantile regression forest,0.6339,15.8227,42.6284
+0.8,test 2017-2022,Split conformal,0.6855,16.7195,45.384
+0.8,back-test 2010-2016,CQR (conformalised QRF),0.8085,18.7404,28.9805
+0.8,back-test 2010-2016,Gaussian (OOB residual SD),0.7241,13.0612,31.7904
+0.8,back-test 2010-2016,Gradient-boosting quantile regression,0.5799,10.5008,30.3536
+0.8,back-test 2010-2016,Proposed: N-ACI,0.805,19.5156,29.312
+0.8,back-test 2010-2016,Quantile regression forest,0.7396,15.516,28.6618
+0.8,back-test 2010-2016,Split conformal,0.8101,17.2141,31.0139
+0.95,test 2017-2022,CQR (conformalised QRF),0.8822,34.8193,73.9838
+0.95,test 2017-2022,Gaussian (OOB residual SD),0.7319,19.6935,120.2211
+0.95,test 2017-2022,Gradient-boosting quantile regression,0.7174,18.6413,105.3481
+0.95,test 2017-2022,Proposed: N-ACI,0.8773,35.0201,72.4642
+0.95,test 2017-2022,Quantile regression forest,0.836,28.4899,81.8213
+0.95,test 2017-2022,Split conformal,0.8588,34.8738,85.4183
+0.95,back-test 2010-2016,CQR (conformalised QRF),0.956,38.1767,50.9092
+0.95,back-test 2010-2016,Gaussian (OOB residual SD),0.8688,19.9754,67.6294
+0.95,back-test 2010-2016,Gradient-boosting quantile regression,0.8042,17.2734,58.7869
+0.95,back-test 2010-2016,Proposed: N-ACI,0.9597,38.0803,49.0593
+0.95,back-test 2010-2016,Quantile regression forest,0.9202,28.167,49.2953
+0.95,back-test 2010-2016,Split conformal,0.957,38.0065,60.5512

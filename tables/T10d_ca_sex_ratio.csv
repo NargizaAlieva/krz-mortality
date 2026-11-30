@@ -1,0 +1,36 @@
+country,cause,rate_ratio_m_f_2000,rate_ratio_m_f_2023,asdr_male_2023,asdr_female_2023
+KGZ,All causes,1.44,1.51,1037.52,689.23
+KAZ,All causes,1.88,1.91,1169.37,612.38
+UZB,All causes,1.39,1.35,1288.52,951.33
+TJK,All causes,1.2,1.34,1013.49,758.89
+TKM,All causes,1.49,1.69,1548.39,914.97
+KGZ,Ischaemic heart disease,1.3,1.35,389.78,289.12
+KAZ,Ischaemic heart disease,1.89,1.53,248.52,162.73
+UZB,Ischaemic heart disease,1.06,1.37,650.78,475.11
+TJK,Ischaemic heart disease,1.16,1.27,357.82,282.26
+TKM,Ischaemic heart disease,1.48,1.68,605.08,360.59
+KGZ,Stroke,1.01,1.51,127.47,84.39
+KAZ,Stroke,1.37,1.28,117.97,92.05
+UZB,Stroke,0.9,1.34,172.7,128.47
+TJK,Stroke,0.94,1.15,143.84,124.97
+TKM,Stroke,1.24,1.7,261.41,154.15
+KGZ,Cirrhosis of the liver,1.53,2.2,49.71,22.55
+KAZ,Cirrhosis of the liver,2.07,2.22,71.62,32.26
+UZB,Cirrhosis of the liver,1.02,1.6,40.54,25.36
+TJK,Cirrhosis of the liver,1.0,1.6,32.5,20.33
+TKM,Cirrhosis of the liver,1.6,2.56,106.14,41.43
+KGZ,COPD,1.75,1.92,44.42,23.15
+KAZ,COPD,3.79,3.24,142.1,43.79
+UZB,COPD,1.19,1.52,16.84,11.05
+TJK,COPD,1.81,1.49,33.94,22.82
+TKM,COPD,2.19,1.87,22.84,12.22
+KGZ,Road injury,3.33,3.86,24.93,6.46
+KAZ,Road injury,3.26,3.43,23.46,6.84
+UZB,Road injury,3.47,2.94,15.93,5.41
+TJK,Road injury,3.45,2.93,22.69,7.75
+TKM,Road injury,3.93,3.14,10.82,3.45
+KGZ,Self-harm,4.65,3.69,13.26,3.59
+KAZ,Self-harm,5.88,5.42,31.88,5.88
+UZB,Self-harm,3.72,1.63,9.38,5.76
+TJK,Self-harm,2.56,2.6,7.54,2.9
+TKM,Self-harm,4.39,3.29,17.38,5.28

@@ -1,0 +1,11 @@
+seed,model,MAE,RMSE
+1,random_forest,10.589,21.636
+1,xgboost,10.374,22.115
+7,random_forest,10.502,21.536
+7,xgboost,10.579,22.421
+42,random_forest,10.699,21.831
+42,xgboost,10.425,21.934
+123,random_forest,10.549,21.529
+123,xgboost,10.514,22.028
+2024,random_forest,10.573,21.551
+2024,xgboost,10.459,22.126

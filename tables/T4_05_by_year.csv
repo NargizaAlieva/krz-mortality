@@ -1,0 +1,97 @@
+method,target_year,coverage,width,interval_score
+CQR (conformalised QRF),2007,1.0,,
+CQR (conformalised QRF),2008,0.9659,20.2143,25.0548
+CQR (conformalised QRF),2009,0.9425,17.681,26.8203
+CQR (conformalised QRF),2010,0.9367,26.6157,40.7405
+CQR (conformalised QRF),2011,0.8902,25.6258,41.1202
+CQR (conformalised QRF),2012,0.9007,28.0622,35.9017
+CQR (conformalised QRF),2013,0.9048,27.7828,39.4047
+CQR (conformalised QRF),2014,0.9072,26.4854,37.2578
+CQR (conformalised QRF),2015,0.8326,26.3246,39.3883
+CQR (conformalised QRF),2016,0.9466,25.8092,33.1989
+CQR (conformalised QRF),2017,0.9254,24.8115,27.2342
+CQR (conformalised QRF),2018,0.9365,25.0393,36.0283
+CQR (conformalised QRF),2019,0.9064,24.5232,38.0838
+CQR (conformalised QRF),2020,0.6536,23.8424,76.3703
+CQR (conformalised QRF),2021,0.7276,27.255,86.3082
+CQR (conformalised QRF),2022,0.6586,28.6102,85.6124
+Gaussian (OOB residual SD),2007,0.7714,16.9836,57.7198
+Gaussian (OOB residual SD),2008,0.7743,16.5484,44.0763
+Gaussian (OOB residual SD),2009,0.7908,16.0805,45.5373
+Gaussian (OOB residual SD),2010,0.8191,16.894,50.8545
+Gaussian (OOB residual SD),2011,0.834,16.7128,42.5735
+Gaussian (OOB residual SD),2012,0.8222,16.8136,42.3969
+Gaussian (OOB residual SD),2013,0.795,16.8434,51.6645
+Gaussian (OOB residual SD),2014,0.8087,16.7166,46.1287
+Gaussian (OOB residual SD),2015,0.772,16.6123,48.5729
+Gaussian (OOB residual SD),2016,0.8369,16.7321,37.0029
+Gaussian (OOB residual SD),2017,0.8012,16.6238,31.9178
+Gaussian (OOB residual SD),2018,0.7951,16.3918,44.951
+Gaussian (OOB residual SD),2019,0.7982,16.2643,47.7997
+Gaussian (OOB residual SD),2020,0.5392,16.3401,102.2459
+Gaussian (OOB residual SD),2021,0.5789,16.8077,119.2395
+Gaussian (OOB residual SD),2022,0.4929,16.8624,131.819
+Gradient-boosting quantile regression,2007,0.6041,11.5022,67.5386
+Gradient-boosting quantile regression,2008,0.5945,10.955,54.3754
+Gradient-boosting quantile regression,2009,0.7242,12.5479,48.2167
+Gradient-boosting quantile regression,2010,0.7261,12.4686,49.2796
+Gradient-boosting quantile regression,2011,0.664,12.1412,43.2802
+Gradient-boosting quantile regression,2012,0.6523,13.3789,42.9531
+Gradient-boosting quantile regression,2013,0.6825,14.6835,44.7456
+Gradient-boosting quantile regression,2014,0.737,14.5736,40.6977
+Gradient-boosting quantile regression,2015,0.658,15.0815,42.1427
+Gradient-boosting quantile regression,2016,0.7908,15.5848,32.9906
+Gradient-boosting quantile regression,2017,0.731,15.1533,31.2645
+Gradient-boosting quantile regression,2018,0.7821,14.7131,41.1303
+Gradient-boosting quantile regression,2019,0.7573,14.4828,43.1258
+Gradient-boosting quantile regression,2020,0.5,14.9133,98.0221
+Gradient-boosting quantile regression,2021,0.5376,16.8736,110.1573
+Gradient-boosting quantile regression,2022,0.4687,18.2858,102.3879
+Proposed: N-ACI,2007,1.0,,
+Proposed: N-ACI,2008,0.9685,19.8053,25.4726
+Proposed: N-ACI,2009,0.9477,17.7972,25.9006
+Proposed: N-ACI,2010,0.9264,28.2887,43.3573
+Proposed: N-ACI,2011,0.8956,26.1935,41.1957
+Proposed: N-ACI,2012,0.9098,29.9856,36.5947
+Proposed: N-ACI,2013,0.9101,29.1167,38.4942
+Proposed: N-ACI,2014,0.917,26.7809,36.7076
+Proposed: N-ACI,2015,0.8413,26.3772,37.946
+Proposed: N-ACI,2016,0.9466,25.839,31.6753
+Proposed: N-ACI,2017,0.9079,24.3628,28.0799
+Proposed: N-ACI,2018,0.9192,24.515,35.9686
+Proposed: N-ACI,2019,0.9035,23.4674,38.1926
+Proposed: N-ACI,2020,0.6373,22.8629,76.6649
+Proposed: N-ACI,2021,0.7473,32.7722,87.8627
+Proposed: N-ACI,2022,0.7192,34.5829,70.2019
+Quantile regression forest,2007,0.8186,20.272,48.6403
+Quantile regression forest,2008,0.8176,18.7227,38.0081
+Quantile regression forest,2009,0.868,19.667,40.3572
+Quantile regression forest,2010,0.8876,20.7879,40.5257
+Quantile regression forest,2011,0.8568,20.26,37.2362
+Quantile regression forest,2012,0.8523,21.975,34.9671
+Quantile regression forest,2013,0.8452,22.4766,39.3625
+Quantile regression forest,2014,0.8551,21.993,38.0123
+Quantile regression forest,2015,0.7763,22.3723,40.7446
+Quantile regression forest,2016,0.9134,21.7896,31.1917
+Quantile regression forest,2017,0.848,20.9978,27.3977
+Quantile regression forest,2018,0.8817,21.4113,35.3863
+Quantile regression forest,2019,0.8538,21.247,38.968
+Quantile regression forest,2020,0.6062,20.6713,82.9696
+Quantile regression forest,2021,0.6667,23.7889,94.0241
+Quantile regression forest,2022,0.6061,24.9522,95.306
+Split conformal,2007,1.0,,
+Split conformal,2008,0.9567,21.019,31.2785
+Split conformal,2009,0.9595,19.7587,29.6304
+Split conformal,2010,0.938,27.3579,48.4413
+Split conformal,2011,0.9304,25.0293,43.9294
+Split conformal,2012,0.915,25.7888,38.1336
+Split conformal,2013,0.8955,25.2757,47.8468
+Split conformal,2014,0.9142,24.0723,42.3144
+Split conformal,2015,0.8658,24.0529,43.753
+Split conformal,2016,0.9264,24.1946,37.0827
+Split conformal,2017,0.9211,23.8326,30.552
+Split conformal,2018,0.8947,23.719,41.4103
+Split conformal,2019,0.8918,23.4259,41.6873
+Split conformal,2020,0.6373,23.5413,86.0368
+Split conformal,2021,0.6631,24.4242,101.7071
+Split conformal,2022,0.6303,25.2583,108.9028

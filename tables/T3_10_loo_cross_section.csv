@@ -1,0 +1,13 @@
+sample,model,LOO_MAE,LOO_RMSE,LOO_R2,diff_vs_nonspatial,diff_ci95
+SDR 2016-2019,Mean of other rayons,88.162,111.167,-0.051,,
+SDR 2016-2019,Neighbours' mean only,72.143,93.277,0.26,,
+SDR 2016-2019,"OLS, covariates",88.673,110.333,-0.035,,
+SDR 2016-2019,"OLS, covariates + neighbours' SDR",78.951,100.691,0.138,-9.722,[-19.8; 0.6]
+SDR 2016-2019,"RF, covariates",77.727,97.74,0.188,,
+SDR 2016-2019,"RF, covariates + neighbours' SDR and covariates",76.008,97.502,0.192,-1.719,[-9.8; 6.2]
+SDR 2022-2023,Mean of other rayons,63.216,74.306,-0.051,,
+SDR 2022-2023,Neighbours' mean only,59.64,71.28,0.033,,
+SDR 2022-2023,"OLS, covariates",65.834,78.986,-0.187,,
+SDR 2022-2023,"OLS, covariates + neighbours' SDR",68.032,81.712,-0.27,2.198,[-1.2; 5.8]
+SDR 2022-2023,"RF, covariates",66.436,79.42,-0.2,,
+SDR 2022-2023,"RF, covariates + neighbours' SDR and covariates",60.163,70.062,0.066,-6.273,[-12.0; -0.8]

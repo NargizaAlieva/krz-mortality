@@ -1,0 +1,7 @@
+method,worst_country_coverage,share_countries_below_70pct,coverage_std_across_countries,coverage_both,coverage_female,coverage_male,coverage_Central Asia,coverage_rest of WHO Europe
+CQR (conformalised QRF),0.333,0.19,0.15,0.829,0.812,0.802,0.774,0.818
+Gaussian (OOB residual SD),0.296,0.452,0.207,0.696,0.677,0.673,0.609,0.688
+Gradient-boosting quantile regression,0.111,0.667,0.164,0.646,0.65,0.635,0.659,0.642
+Proposed: N-ACI,0.491,0.167,0.127,0.828,0.819,0.8,0.796,0.817
+Quantile regression forest,0.333,0.262,0.153,0.772,0.754,0.742,0.763,0.756
+Split conformal,0.333,0.31,0.184,0.799,0.783,0.779,0.703,0.794

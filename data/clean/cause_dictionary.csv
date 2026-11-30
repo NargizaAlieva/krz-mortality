@@ -1,0 +1,71 @@
+cause,cause_short,cause_role,first_year,last_year,n_measures
+AIDS/HIV (as recorded by routine mortality statistics system),HIV/AIDS,specific,1991,2023,11
+Accidental drowning and submersion,Drowning,specific,1981,2023,16
+Accidental falls,Falls,specific,1981,2023,16
+Accidental poisoning,Accidental poisoning,aggregate,1981,2023,16
+Accidental poisoning by alcohol,Accidental alcohol poisoning,specific,1991,2023,11
+Accidents,Accidents,aggregate,1981,2023,16
+Alcohol abuse (including alcoholic psychosis),Alcohol use disorders,specific,1991,2023,11
+All causes,All causes,aggregate,1981,2023,16
+Alzheimer's disease and other degenerative diseases of nervous system,Alzheimer & degenerative CNS,specific,2000,2023,11
+Asthma,Asthma,specific,1991,2023,11
+COVID-19,COVID-19,specific,2020,2023,11
+Cerebrovascular diseases,Stroke (cerebrovascular),specific,1981,2023,11
+Certain conditions originating in the perinatal period,Perinatal conditions (ICD chapter),residual,1981,2023,2
+Chronic liver disease and cirrhosis,Chronic liver disease & cirrhosis,specific,1991,2023,11
+Chronic lower respiratory diseases,Chronic lower respiratory diseases,specific,1981,2023,11
+Complications of pregnancy,Maternal conditions,specific,1981,2022,1
+"Complications of pregnancy, childbirth and puerperium",Maternal conditions,specific,1981,2023,1
+Congenital malformations and chromosomal abnormalities,Congenital anomalies,specific,1981,2023,16
+Diabetes mellitus,Diabetes mellitus,specific,1981,2023,11
+Diseases of genitourinary system,Diseases of genitourinary system,aggregate,1981,2023,11
+Diseases of musculoskeletal system and connective tissue,Diseases of musculoskeletal system and connective tissue,aggregate,1981,2023,11
+Diseases of nervous system and sense organs,Diseases of nervous system and sense organs,aggregate,1981,2023,11
+Diseases of skin and subcutaneous tissue,Diseases of skin and subcutaneous tissue,aggregate,1981,2023,11
+"Diseases of the blood, blood forming organs and certain immunity disorders","Diseases of the blood, blood forming organs and certain immunity disorders",aggregate,1981,2023,16
+Diseases of the circulatory system,Diseases of the circulatory system,aggregate,1981,2023,16
+Diseases of the digestive system,Diseases of the digestive system,aggregate,1981,2023,16
+Diseases of the respiratory system,Diseases of the respiratory system,aggregate,1981,2023,16
+Drug dependence and toxicomania,Drug dependence,specific,1991,2021,11
+"Endocrine, nutritional and metabolic diseases","Endocrine, nutritional and metabolic diseases",aggregate,1981,2023,16
+Events of undetermined intent,Events of undetermined intent,residual,1991,2023,11
+"Exposure to smoke, fire and flames",Fire,specific,1981,2023,16
+External causes of injury and poisoning,External causes of injury and poisoning,aggregate,1981,2023,16
+Homicide and assault,Homicide,specific,1981,2023,11
+Infectious and parasitic diseases,Infectious and parasitic diseases,aggregate,1981,2023,16
+Influenza,Influenza,specific,1981,2023,11
+Intestinal infectious diseases,Intestinal infections,specific,1981,2023,11
+Ischaemic heart disease,Ischaemic heart disease,specific,1981,2023,11
+Malignant melanoma of skin,Melanoma,specific,1991,2023,11
+Malignant neoplasm of bladder,Bladder cancer,specific,2000,2023,11
+Malignant neoplasm of breast,Breast cancer,specific,1981,2023,11
+Malignant neoplasm of cervix uteri,Cervical cancer,specific,1981,2023,11
+"Malignant neoplasm of colon, rectum and anus",Colorectal cancer,specific,1981,2023,11
+Malignant neoplasm of esophagus,Oesophageal cancer,specific,1981,2023,11
+"Malignant neoplasm of larynx, trachea, bronchus and lung","Malignant neoplasm of larynx, trachea, bronchus and lung",aggregate,1981,2023,11
+Malignant neoplasm of lip/oral cavity/pharynx,Lip/oral/pharynx cancer,specific,1981,2023,11
+Malignant neoplasm of liver and intrahepatic bile ducts,Liver cancer,specific,2000,2023,11
+Malignant neoplasm of lymphoid and haematopoietic tissue,Lymphoid/haematopoietic cancer,specific,1981,2023,16
+Malignant neoplasm of other parts of uterus,Uterine cancer,specific,1981,2023,11
+Malignant neoplasm of ovary,Ovarian cancer,specific,2000,2023,11
+Malignant neoplasm of pancreas,Pancreatic cancer,specific,2000,2023,11
+Malignant neoplasm of prostate,Prostate cancer,specific,1981,2023,11
+Malignant neoplasm of stomach,Stomach cancer,specific,1981,2023,11
+"Malignant neoplasm of trachea, bronchus and lung",Lung cancer,specific,1981,2023,11
+Malignant neoplasms,Malignant neoplasms,aggregate,1981,2023,16
+Meningitis,Meningitis,specific,1981,2023,11
+Meningococcal infection,Meningococcal infection,specific,1981,2023,11
+Mental and behavioural disorders,Mental and behavioural disorders,aggregate,1981,2023,11
+Motor vehicle traffic accidents,Road traffic (motor vehicle),specific,1981,2023,16
+Neoplasms,Neoplasms,aggregate,1981,2023,16
+Other acute respiratory infections,Other acute respiratory infections,specific,1991,2023,11
+Pneumonia,Pneumonia,specific,1981,2023,16
+Psychoactive substance use,Psychoactive substance use,aggregate,1991,2023,11
+Pulmonary heart disease and other heart diseases,Other heart diseases (residual),residual,1981,2023,11
+"Sudden and unattended death, cause unknown","Sudden death, cause unknown",residual,2000,2023,12
+Suicide and intentional self-harm,Suicide,specific,1981,2023,11
+"Symptoms, signs, abnormal findings, ill-defined causes",Ill-defined causes (R00-R99),residual,1981,2023,11
+Transport accidents,Transport accidents,aggregate,1981,2023,16
+Tuberculosis,Tuberculosis,specific,1981,2023,11
+Ulcer of stomach and duodenum,Peptic ulcer,specific,1981,2023,11
+Viral hepatitis,Viral hepatitis,specific,1991,2023,11

@@ -1,0 +1,16 @@
+period,baseline,IS_difference,ci_low,ci_high,relative_change_pct,significant
+test 2017-2022,Gaussian (OOB residual SD),-21.225,-29.799,-13.184,-28.241,True
+test 2017-2022,Quantile regression forest,-5.202,-7.745,-2.806,-8.797,True
+test 2017-2022,Gradient-boosting quantile regression,-13.573,-18.933,-8.599,-20.106,True
+test 2017-2022,Split conformal,-10.862,-15.591,-6.925,-16.763,True
+test 2017-2022,CQR (conformalised QRF),-1.602,-3.052,-0.223,-2.885,True
+COVID and rebound 2020-2022,Gaussian (OOB residual SD),-38.237,-51.315,-25.524,-32.756,True
+COVID and rebound 2020-2022,Quantile regression forest,-11.846,-16.728,-7.584,-13.112,True
+COVID and rebound 2020-2022,Gradient-boosting quantile regression,-24.891,-33.213,-17.486,-24.075,True
+COVID and rebound 2020-2022,Split conformal,-19.59,-27.969,-11.831,-19.972,True
+COVID and rebound 2020-2022,CQR (conformalised QRF),-3.952,-6.871,-1.149,-4.794,True
+pre-COVID test 2017-2019,Gaussian (OOB residual SD),-7.482,-16.032,-1.443,-17.999,True
+pre-COVID test 2017-2019,Quantile regression forest,0.165,-1.393,1.519,0.486,False
+pre-COVID test 2017-2019,Gradient-boosting quantile regression,-4.43,-9.927,-0.023,-11.5,True
+pre-COVID test 2017-2019,Split conformal,-3.81,-8.555,-0.203,-10.053,True
+pre-COVID test 2017-2019,CQR (conformalised QRF),0.297,-0.512,1.232,0.878,False

@@ -1,0 +1,16 @@
+method,eta,period,coverage,width,interval_score
+Aggregated ACI,0.1,tune 2010-2016,0.9043,27.4858,38.4574
+N-ACI (tuned),,tune 2010-2016,0.907,27.5619,38.0959
+Aggregated ACI,0.1,test 2017-2022,0.857,31.5313,52.331
+N-ACI (tuned),,test 2017-2022,0.8156,26.5975,53.9326
+Aggregated ACI,0.1,COVID and rebound 2020-2022,0.7742,36.7749,73.3141
+N-ACI (tuned),,COVID and rebound 2020-2022,0.6985,29.6682,78.4962
+Aggregated ACI,1.0,tune 2010-2016,0.9043,27.4851,38.4569
+Aggregated ACI,1.0,test 2017-2022,0.857,31.5102,52.3345
+Aggregated ACI,1.0,COVID and rebound 2020-2022,0.7742,36.7434,73.3323
+Aggregated ACI,10.0,tune 2010-2016,0.9043,27.4789,38.4521
+Aggregated ACI,10.0,test 2017-2022,0.8556,31.3042,52.374
+Aggregated ACI,10.0,COVID and rebound 2020-2022,0.7718,36.4351,73.5193
+Aggregated ACI,100.0,tune 2010-2016,0.9043,27.4231,38.4094
+Aggregated ACI,100.0,test 2017-2022,0.8341,29.789,53.7029
+Aggregated ACI,100.0,COVID and rebound 2020-2022,0.7285,34.1608,77.0716

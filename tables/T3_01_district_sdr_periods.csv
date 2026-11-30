@@ -1,0 +1,42 @@
+territory,territory_en,P1_2016_2019,C_2020_2021,P2_2022_2023,covid_excess_pct,change_P2_vs_P1_pct,oblast,adm2_name,pop_mean_thous
+Айтматовский район,Aitmatov District,944.67,979.99,778.48,3.74,-17.59,Talas,Kara-Buura,68.1
+Ак-Суйский район,Ak-Suu District,1130.86,1281.21,922.66,13.29,-18.41,Issyk-Kul,Ak-Suu,70.55
+Ак-Талинский район,Ak-Talaa District,1170.92,1129.84,951.71,-3.51,-18.72,Naryn,Ak-Talaa,33.09
+Аксыйский район,Aksy District,915.75,1029.38,780.84,12.41,-14.73,Jalal-Abad,Aksy,134.91
+Ала-Букинский район,Ala-Buka District,880.28,1040.28,841.75,18.18,-4.38,Jalal-Abad,Ala-Buka,107.92
+Алайский район,Alay District,978.03,1108.32,773.18,13.32,-20.95,Osh,Alay,87.78
+Аламудунский район,Alamudun District,865.2,873.9,769.69,1.01,-11.04,Chui,Alamudun,185.35
+Араванский район,Aravan District,940.3,1117.44,794.06,18.84,-15.55,Osh,Aravan,135.01
+Ат-Башынский район,At-Bashy District,1033.48,1215.19,806.56,17.58,-21.96,Naryn,At-Bashy,56.94
+Базар-Коргонский район,Bazar-Korgon District,940.65,1045.08,811.04,11.1,-13.78,Jalal-Abad,Bazar-Korgon,180.6
+Бакай-Атинский район,Bakai-Ata District,1058.21,1299.41,807.48,22.79,-23.69,Talas,Bakay-Ata,52.54
+Баткенский район,Batken District,1006.13,1066.91,785.08,6.04,-21.97,Batken,Batken,91.69
+Жайылский район,Jayil District,1128.22,1257.64,920.65,11.47,-18.4,Chui,Jayyl,110.5
+Жети-Огузский район,Jeti-Oguz District,1084.19,1268.51,911.35,17.0,-15.94,Issyk-Kul,Jeti-Oguz,94.14
+Жумгальский район,Jumgal District,1190.69,1246.82,877.1,4.71,-26.34,Naryn,Jumgal,45.75
+Иссык-Кульский район,Issyk-Kul District,1052.55,1195.05,853.6,13.54,-18.9,Issyk-Kul,Issyk Kul,88.39
+Кадамжайский район,Kadamjay District,889.74,977.75,727.14,9.89,-18.28,Batken,Kadamjay,195.6
+Кара-Кулжинский район,Kara-Kulja District,923.19,1066.33,815.39,15.5,-11.68,Osh,Kara-Kulja,98.85
+Кара-Сууский район,Kara-Suu District,998.88,1098.06,845.91,9.93,-15.31,Osh,Kara-Suu,443.15
+Кеминский район,Kemin District,1329.78,1408.51,979.62,5.92,-26.33,Chui,Kemin,48.56
+Кочкорский район,Kochkor District,1084.16,1263.04,800.54,16.5,-26.16,Naryn,Kochkor,67.04
+Лейлекский район,Leilek District,910.41,1067.09,737.28,17.21,-19.02,Batken,Leilek,143.15
+Манасский район,Manas District,861.94,944.5,778.49,9.58,-9.68,Talas,Manas,36.26
+Московский район,Moskva District,1075.74,1203.12,877.96,11.84,-18.39,Chui,Moskva,99.34
+Нарынский район,Naryn District,1034.99,1115.89,877.97,7.82,-15.17,Naryn,Naryn,50.3
+Ноокатский район,Nookat District,836.91,1009.04,756.44,20.57,-9.62,Osh,Nookat,298.23
+Ноокенский район,Nooken District,1003.17,1201.85,876.5,19.8,-12.63,Jalal-Abad,Nooken,143.01
+Панфиловский район,Panfilov District,1049.84,1250.01,983.72,19.07,-6.3,Chui,Panfilov,47.36
+Сокулукский район,Sokuluk District,935.73,1015.2,774.41,8.49,-17.24,Chui,Sokuluk,213.16
+Сузакский район,Suzak District,1015.65,1158.75,885.3,14.09,-12.83,Jalal-Abad,Suzak,303.31
+Таласский район,Talas District,1074.87,1330.3,738.22,23.76,-31.32,Talas,Talas,69.03
+Тогуз-Тороуский район,Toguz-Toro District,1253.66,1329.22,825.41,6.03,-34.16,Jalal-Abad,Toguz-Toro,25.8
+Токтогульский район,Toktogul District,1064.74,1190.22,866.98,11.79,-18.57,Jalal-Abad,Toktogul,101.98
+Тонский район,Tong District,1026.9,1129.9,846.01,10.03,-17.62,Issyk-Kul,Tong,55.44
+Тюпский район,Tup District,1085.8,1372.38,1002.32,26.39,-7.69,Issyk-Kul,Tup,66.89
+Узгенский район,Uzgen District,1052.83,1084.94,793.12,3.05,-24.67,Osh,Uzgen,277.1
+Чаткальский район,Chatkal District,942.54,921.22,774.89,-2.26,-17.79,Jalal-Abad,Chatkal,28.36
+Чон-Алайский район,Chong-Alay District,836.86,1018.17,731.71,21.67,-12.56,Osh,Chong-Alay,32.84
+Чуйский район,Chui District,994.47,1116.21,768.37,12.24,-22.74,Chui,Chuy,56.16
+Ысык-Атинский район,Ysyk-Ata District,1104.81,1247.86,915.9,12.95,-17.1,Chui,Ysyk-Ata,152.31
+г. Токмок,Tokmok (town),1078.9,1242.82,911.45,15.19,-15.52,Chui,City of Tomok,67.89

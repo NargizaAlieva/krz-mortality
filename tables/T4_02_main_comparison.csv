@@ -1,0 +1,25 @@
+period,method,coverage,coverage_ci,width_logpts,interval_score,n
+test 2017-2022,CQR (conformalised QRF),0.8143,[0.772; 0.852],25.5124,55.5346,3726
+test 2017-2022,Gaussian (OOB residual SD),0.6822,[0.623; 0.740],16.5273,75.1579,3726
+test 2017-2022,Gradient-boosting quantile regression,0.6436,[0.604; 0.683],15.5827,67.5055,3726
+test 2017-2022,Proposed: N-ACI,0.8156,[0.778; 0.854],26.5975,53.9326,3726
+test 2017-2022,Quantile regression forest,0.7563,[0.715; 0.795],22.0102,59.1348,3726
+test 2017-2022,Split conformal,0.7869,[0.733; 0.840],23.967,64.7942,3726
+pre-COVID test 2017-2019,CQR (conformalised QRF),0.9229,[0.888; 0.952],24.7924,33.7919,2061
+pre-COVID test 2017-2019,Gaussian (OOB residual SD),0.7982,[0.740; 0.849],16.4265,41.571,2061
+pre-COVID test 2017-2019,Gradient-boosting quantile regression,0.7569,[0.719; 0.796],14.7828,38.5183,2061
+pre-COVID test 2017-2019,Proposed: N-ACI,0.9102,[0.873; 0.937],24.1168,34.0886,2061
+pre-COVID test 2017-2019,Quantile regression forest,0.8612,[0.823; 0.895],21.2196,33.9237,2061
+pre-COVID test 2017-2019,Split conformal,0.9025,[0.853; 0.944],23.6594,37.8986,2061
+COVID and rebound 2020-2022,CQR (conformalised QRF),0.6799,[0.612; 0.747],26.4035,82.4485,1665
+COVID and rebound 2020-2022,Gaussian (OOB residual SD),0.5387,[0.460; 0.615],16.6521,116.7331,1665
+COVID and rebound 2020-2022,Gradient-boosting quantile regression,0.5033,[0.437; 0.564],16.5729,103.387,1665
+COVID and rebound 2020-2022,Proposed: N-ACI,0.6985,[0.635; 0.759],29.6682,78.4962,1665
+COVID and rebound 2020-2022,Quantile regression forest,0.6264,[0.555; 0.693],22.9888,90.3419,1665
+COVID and rebound 2020-2022,Split conformal,0.6438,[0.569; 0.719],24.3476,98.0865,1665
+back-test 2010-2016,CQR (conformalised QRF),0.9031,[0.878; 0.926],26.6928,38.1977,5139
+back-test 2010-2016,Gaussian (OOB residual SD),0.8128,[0.761; 0.863],16.7639,45.6815,5139
+back-test 2010-2016,Gradient-boosting quantile regression,0.7007,[0.669; 0.734],13.9461,42.4524,5139
+back-test 2010-2016,Proposed: N-ACI,0.907,[0.885; 0.929],27.5619,38.0959,5139
+back-test 2010-2016,Quantile regression forest,0.8556,[0.829; 0.884],21.6518,37.472,5139
+back-test 2010-2016,Split conformal,0.9126,[0.869; 0.949],25.1527,43.152,5139

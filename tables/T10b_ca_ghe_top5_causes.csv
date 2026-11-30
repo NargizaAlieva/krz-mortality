@@ -1,0 +1,76 @@
+country,year,rank,cause,deaths,pct_of_all_deaths
+KGZ,2000,1,Ischaemic heart disease,8790.59,22.31
+KGZ,2000,2,Stroke,6265.69,15.9
+KGZ,2000,3,Lower respiratory infections,2974.74,7.55
+KGZ,2000,4,Chronic obstructive pulmonary disease,2322.53,5.89
+KGZ,2000,5,Cirrhosis of the liver,1648.61,4.18
+KGZ,2019,1,Ischaemic heart disease,10093.17,29.23
+KGZ,2019,2,Stroke,3662.75,10.61
+KGZ,2019,3,Cirrhosis of the liver,1818.51,5.27
+KGZ,2019,4,Chronic obstructive pulmonary disease,1184.02,3.43
+KGZ,2019,5,Stomach cancer,1143.93,3.31
+KGZ,2023,1,Ischaemic heart disease,9807.47,30.99
+KGZ,2023,2,Stroke,3496.01,11.05
+KGZ,2023,3,Cirrhosis of the liver,1595.3,5.04
+KGZ,2023,4,Road injury,974.69,3.08
+KGZ,2023,5,Chronic obstructive pulmonary disease,943.53,2.98
+KAZ,2000,1,Ischaemic heart disease,46517.14,29.04
+KAZ,2000,2,Stroke,23763.44,14.83
+KAZ,2000,3,Self-harm,5593.27,3.49
+KAZ,2000,4,Chronic obstructive pulmonary disease,5287.44,3.3
+KAZ,2000,5,"Trachea, bronchus, lung cancers",4536.76,2.83
+KAZ,2019,1,Ischaemic heart disease,31078.66,22.58
+KAZ,2019,2,Stroke,16948.74,12.32
+KAZ,2019,3,Chronic obstructive pulmonary disease,13122.72,9.54
+KAZ,2019,4,Cirrhosis of the liver,8547.24,6.21
+KAZ,2019,5,Lower respiratory infections,5121.88,3.72
+KAZ,2023,1,Ischaemic heart disease,29353.55,22.44
+KAZ,2023,2,Stroke,15314.63,11.71
+KAZ,2023,3,Chronic obstructive pulmonary disease,11139.59,8.52
+KAZ,2023,4,Cirrhosis of the liver,7869.56,6.02
+KAZ,2023,5,Lower respiratory infections,5316.66,4.06
+UZB,2000,1,Ischaemic heart disease,46827.06,25.17
+UZB,2000,2,Stroke,21150.78,11.37
+UZB,2000,3,Cirrhosis of the liver,8078.74,4.34
+UZB,2000,4,Preterm birth complications,6915.99,3.72
+UZB,2000,5,Stomach cancer,6832.14,3.67
+UZB,2019,1,Ischaemic heart disease,55056.99,34.23
+UZB,2019,2,Stroke,16847.55,10.48
+UZB,2019,3,Cirrhosis of the liver,5819.59,3.62
+UZB,2019,4,Diabetes mellitus,5253.89,3.27
+UZB,2019,5,Stomach cancer,4444.18,2.76
+UZB,2023,1,Ischaemic heart disease,89818.54,42.96
+UZB,2023,2,Stroke,25309.23,12.11
+UZB,2023,3,Cirrhosis of the liver,7748.72,3.71
+UZB,2023,4,Diabetes mellitus,7220.13,3.45
+UZB,2023,5,Hypertensive heart disease,5542.96,2.65
+TJK,2000,1,Ischaemic heart disease,7298.09,18.19
+TJK,2000,2,Lower respiratory infections,4927.02,12.28
+TJK,2000,3,Stroke,4062.5,10.12
+TJK,2000,4,Diarrhoeal diseases,3512.27,8.75
+TJK,2000,5,Preterm birth complications,1839.6,4.58
+TJK,2019,1,Ischaemic heart disease,10331.6,25.97
+TJK,2019,2,Stroke,5076.29,12.76
+TJK,2019,3,Lower respiratory infections,2431.47,6.11
+TJK,2019,4,Preterm birth complications,1796.79,4.52
+TJK,2019,5,Road injury,1632.05,4.1
+TJK,2023,1,Ischaemic heart disease,9437.1,25.12
+TJK,2023,2,Stroke,4385.37,11.68
+TJK,2023,3,Lower respiratory infections,2282.42,6.08
+TJK,2023,4,Preterm birth complications,1748.09,4.65
+TJK,2023,5,Congenital anomalies,1363.77,3.63
+TKM,2000,1,Ischaemic heart disease,10468.85,30.74
+TKM,2000,2,Stroke,3193.61,9.38
+TKM,2000,3,Lower respiratory infections,2027.08,5.95
+TKM,2000,4,Preterm birth complications,1624.96,4.77
+TKM,2000,5,Cirrhosis of the liver,1316.56,3.87
+TKM,2019,1,Ischaemic heart disease,11642.37,27.16
+TKM,2019,2,Stroke,5915.65,13.8
+TKM,2019,3,Cirrhosis of the liver,3216.73,7.51
+TKM,2019,4,Preterm birth complications,1854.23,4.33
+TKM,2019,5,Lower respiratory infections,1780.05,4.15
+TKM,2023,1,Ischaemic heart disease,12962.04,28.45
+TKM,2023,2,Stroke,6383.4,14.01
+TKM,2023,3,Cirrhosis of the liver,3519.79,7.72
+TKM,2023,4,Preterm birth complications,1623.49,3.56
+TKM,2023,5,Lower respiratory infections,1620.84,3.56

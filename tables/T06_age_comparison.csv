@@ -1,0 +1,109 @@
+cause,age_band,sex,sdr_2000,sdr_2019,sdr_2022,pct_change_2000_2022,rate_ratio_m_f_2022
+All causes,0-14,both,270.11,147.68,138.67,-48.66,1.2
+All causes,0-14,male,306.51,165.43,151.02,-50.73,1.2
+All causes,0-14,female,232.17,129.07,125.58,-45.91,1.2
+All causes,15-29,both,140.52,69.38,59.32,-57.79,2.3
+All causes,15-29,male,197.33,91.57,82.9,-57.99,2.3
+All causes,15-29,female,82.65,46.36,36.06,-56.37,2.3
+All causes,30-44,both,396.83,219.88,183.03,-53.88,2.3
+All causes,30-44,male,587.16,315.31,255.99,-56.4,2.3
+All causes,30-44,female,210.87,125.27,111.39,-47.18,2.3
+All causes,45-59,both,1165.26,690.75,575.31,-50.63,2.34
+All causes,45-59,male,1645.12,996.06,820.33,-50.14,2.34
+All causes,45-59,female,726.43,415.45,350.88,-51.7,2.34
+All causes,60-74,both,3447.05,2384.78,2159.54,-37.35,1.84
+All causes,60-74,male,4500.28,3333.23,2914.59,-35.24,1.84
+All causes,60-74,female,2627.26,1687.68,1585.17,-39.66,1.84
+All causes,75+,both,11596.11,9798.01,9272.78,-20.04,1.36
+All causes,75+,male,12976.19,11284.26,11166.72,-13.94,1.36
+All causes,75+,female,11018.51,8929.77,8197.66,-25.6,1.36
+Ischaemic heart disease,0-14,both,0.0,0.05,0.04,,inf
+Ischaemic heart disease,0-14,male,0.0,0.0,0.08,,inf
+Ischaemic heart disease,0-14,female,0.0,0.11,0.0,,inf
+Ischaemic heart disease,15-29,both,4.58,0.9,1.28,-72.05,3.23
+Ischaemic heart disease,15-29,male,7.67,1.42,1.97,-74.32,3.23
+Ischaemic heart disease,15-29,female,1.43,0.36,0.61,-57.34,3.23
+Ischaemic heart disease,30-44,both,34.12,16.84,16.89,-50.5,3.42
+Ischaemic heart disease,30-44,male,57.46,28.2,26.27,-54.28,3.42
+Ischaemic heart disease,30-44,female,11.4,5.61,7.68,-32.63,3.42
+Ischaemic heart disease,45-59,both,192.9,118.75,116.66,-39.52,2.58
+Ischaemic heart disease,45-59,male,294.37,187.55,171.54,-41.73,2.58
+Ischaemic heart disease,45-59,female,100.08,57.11,66.55,-33.5,2.58
+Ischaemic heart disease,60-74,both,950.91,836.29,779.71,-18.0,1.78
+Ischaemic heart disease,60-74,male,1270.32,1153.61,1038.79,-18.23,1.78
+Ischaemic heart disease,60-74,female,704.57,602.97,583.07,-17.24,1.78
+Ischaemic heart disease,75+,both,4512.18,5840.43,5221.44,15.72,1.23
+Ischaemic heart disease,75+,male,5272.18,6309.3,5915.15,12.2,1.23
+Ischaemic heart disease,75+,female,4222.88,5560.25,4822.53,14.2,1.23
+Stroke (cerebrovascular),0-14,both,0.11,0.29,0.31,181.82,1.3
+Stroke (cerebrovascular),0-14,male,0.11,0.36,0.35,218.18,1.3
+Stroke (cerebrovascular),0-14,female,0.11,0.21,0.27,145.45,1.3
+Stroke (cerebrovascular),15-29,both,4.52,0.86,0.85,-81.19,2.56
+Stroke (cerebrovascular),15-29,male,6.46,1.08,1.23,-80.96,2.56
+Stroke (cerebrovascular),15-29,female,2.55,0.62,0.48,-81.18,2.56
+Stroke (cerebrovascular),30-44,both,30.54,11.89,11.02,-63.92,2.96
+Stroke (cerebrovascular),30-44,male,39.27,17.05,16.55,-57.86,2.96
+Stroke (cerebrovascular),30-44,female,22.07,6.8,5.59,-74.67,2.96
+Stroke (cerebrovascular),45-59,both,214.29,87.12,68.27,-68.14,2.05
+Stroke (cerebrovascular),45-59,male,267.57,118.46,93.39,-65.1,2.05
+Stroke (cerebrovascular),45-59,female,165.75,58.96,45.45,-72.58,2.05
+Stroke (cerebrovascular),60-74,both,859.72,421.44,329.33,-61.69,2.01
+Stroke (cerebrovascular),60-74,male,1002.53,599.82,461.63,-53.95,2.01
+Stroke (cerebrovascular),60-74,female,747.58,292.39,229.34,-69.32,2.01
+Stroke (cerebrovascular),75+,both,2642.87,1448.21,1186.54,-55.1,1.23
+Stroke (cerebrovascular),75+,male,2464.26,1678.71,1343.07,-45.5,1.23
+Stroke (cerebrovascular),75+,female,2698.53,1312.37,1095.95,-59.39,1.23
+Chronic liver disease & cirrhosis,0-14,both,0.87,0.1,0.18,-79.31,0.94
+Chronic liver disease & cirrhosis,0-14,male,1.12,0.11,0.17,-84.82,0.94
+Chronic liver disease & cirrhosis,0-14,female,0.61,0.09,0.18,-70.49,0.94
+Chronic liver disease & cirrhosis,15-29,both,6.16,2.07,1.05,-82.95,2.44
+Chronic liver disease & cirrhosis,15-29,male,6.95,2.01,1.49,-78.56,2.44
+Chronic liver disease & cirrhosis,15-29,female,5.36,2.14,0.61,-88.62,2.44
+Chronic liver disease & cirrhosis,30-44,both,29.65,25.54,19.33,-34.81,2.92
+Chronic liver disease & cirrhosis,30-44,male,40.96,35.87,28.92,-29.39,2.92
+Chronic liver disease & cirrhosis,30-44,female,18.66,15.3,9.91,-46.89,2.92
+Chronic liver disease & cirrhosis,45-59,both,82.93,76.59,49.36,-40.48,3.38
+Chronic liver disease & cirrhosis,45-59,male,113.95,112.82,77.8,-31.72,3.38
+Chronic liver disease & cirrhosis,45-59,female,54.5,43.57,23.04,-57.72,3.38
+Chronic liver disease & cirrhosis,60-74,both,166.11,102.52,70.87,-57.34,1.75
+Chronic liver disease & cirrhosis,60-74,male,194.32,145.68,93.66,-51.8,1.75
+Chronic liver disease & cirrhosis,60-74,female,143.85,70.27,53.37,-62.9,1.75
+Chronic liver disease & cirrhosis,75+,both,183.61,123.74,105.37,-42.61,1.28
+Chronic liver disease & cirrhosis,75+,male,179.97,156.39,121.58,-32.44,1.28
+Chronic liver disease & cirrhosis,75+,female,181.36,103.62,94.97,-47.63,1.28
+Chronic lower respiratory diseases,0-14,both,0.42,0.1,0.13,-69.05,inf
+Chronic lower respiratory diseases,0-14,male,0.48,0.19,0.26,-45.83,inf
+Chronic lower respiratory diseases,0-14,female,0.36,0.0,0.0,-100.0,inf
+Chronic lower respiratory diseases,15-29,both,3.03,0.12,0.24,-92.08,2.77
+Chronic lower respiratory diseases,15-29,male,2.64,0.12,0.36,-86.36,2.77
+Chronic lower respiratory diseases,15-29,female,3.44,0.12,0.13,-96.22,2.77
+Chronic lower respiratory diseases,30-44,both,11.9,1.5,1.67,-85.97,0.32
+Chronic lower respiratory diseases,30-44,male,16.38,2.22,0.81,-95.05,0.32
+Chronic lower respiratory diseases,30-44,female,7.51,0.77,2.51,-66.58,0.32
+Chronic lower respiratory diseases,45-59,both,64.27,15.53,9.06,-85.9,2.97
+Chronic lower respiratory diseases,45-59,male,93.35,23.03,13.89,-85.12,2.97
+Chronic lower respiratory diseases,45-59,female,37.71,8.87,4.68,-87.59,2.97
+Chronic lower respiratory diseases,60-74,both,341.88,92.19,59.46,-82.61,2.56
+Chronic lower respiratory diseases,60-74,male,495.22,145.72,91.29,-81.57,2.56
+Chronic lower respiratory diseases,60-74,female,224.25,54.32,35.6,-84.12,2.56
+Chronic lower respiratory diseases,75+,both,1177.59,577.36,407.18,-65.42,2.15
+Chronic lower respiratory diseases,75+,male,1737.82,825.21,621.16,-64.26,2.15
+Chronic lower respiratory diseases,75+,female,942.92,437.43,288.25,-69.43,2.15
+Pneumonia,0-14,both,62.45,13.58,15.75,-74.78,1.22
+Pneumonia,0-14,male,65.33,14.62,17.28,-73.55,1.22
+Pneumonia,0-14,female,59.44,12.48,14.13,-76.23,1.22
+Pneumonia,15-29,both,3.66,1.44,2.13,-41.8,1.5
+Pneumonia,15-29,male,4.36,1.14,2.56,-41.28,1.5
+Pneumonia,15-29,female,2.94,1.74,1.71,-41.84,1.5
+Pneumonia,30-44,both,9.68,5.23,3.23,-66.63,2.42
+Pneumonia,30-44,male,13.26,8.96,4.6,-65.31,2.42
+Pneumonia,30-44,female,6.2,1.56,1.9,-69.35,2.42
+Pneumonia,45-59,both,17.83,9.3,9.67,-45.77,2.7
+Pneumonia,45-59,male,30.61,14.95,14.37,-53.05,2.7
+Pneumonia,45-59,female,6.14,4.17,5.32,-13.36,2.7
+Pneumonia,60-74,both,46.69,18.74,22.27,-52.3,1.81
+Pneumonia,60-74,male,67.99,27.92,29.89,-56.04,1.81
+Pneumonia,60-74,female,30.22,11.85,16.5,-45.4,1.81
+Pneumonia,75+,both,133.83,67.17,92.52,-30.87,1.32
+Pneumonia,75+,male,155.86,88.32,109.55,-29.71,1.32
+Pneumonia,75+,female,124.4,55.61,82.96,-33.31,1.32

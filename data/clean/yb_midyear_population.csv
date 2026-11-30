@@ -1,0 +1,301 @@
+region,year,sex,pop_thous,edition,source_file
+Batken,2016,both,498.1,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2016,female,244.7,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2016,male,253.4,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2017,both,508.5,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2017,female,249.7,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2017,male,258.8,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2018,both,519.4,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2018,female,254.9,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2018,male,264.5,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2019,both,531.2,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2019,female,260.6,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2019,male,270.6,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2020,both,542.8,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2020,female,266.3,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2020,male,276.5,2020,demographic_yearbook_2016_2020.xlsx
+Batken,2021,both,554.2,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2021,female,274.5,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2021,male,279.7,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2022,both,565.2,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2022,female,279.9,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2022,male,285.3,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2023,both,577.2,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2023,female,285.5,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2023,male,291.7,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2024,both,589.0,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2024,female,291.1,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2024,male,297.9,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2025,both,600.0,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2025,female,296.6,2025,demographic_yearbook_2021_2025.xlsx
+Batken,2025,male,303.4,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2016,both,969.4,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2016,female,516.4,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2016,male,453.0,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2017,both,991.2,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2017,female,527.6,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2017,male,463.6,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2018,both,1014.7,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2018,female,539.7,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2018,male,475.0,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2019,both,1040.6,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2019,female,552.7,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2019,male,487.9,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2020,both,1064.0,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2020,female,564.5,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2020,male,499.5,2020,demographic_yearbook_2016_2020.xlsx
+Bishkek city,2021,both,1101.1,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2021,female,601.8,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2021,male,499.3,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2022,both,1129.4,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2022,female,617.8,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2022,male,511.6,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2023,both,1219.9,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2023,female,666.3,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2023,male,553.6,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2024,both,1308.3,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2024,female,714.0,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2024,male,594.3,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2025,both,1340.3,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2025,female,731.6,2025,demographic_yearbook_2021_2025.xlsx
+Bishkek city,2025,male,608.7,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2016,both,896.3,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2016,female,454.9,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2016,male,441.4,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2017,both,913.5,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2017,female,463.7,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2017,male,449.8,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2018,both,931.4,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2018,female,472.8,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2018,male,458.6,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2019,both,950.5,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2019,female,482.3,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2019,male,468.2,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2020,both,967.4,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2020,female,491.0,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2020,male,476.4,2020,demographic_yearbook_2016_2020.xlsx
+Chui,2021,both,1046.6,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2021,female,526.7,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2021,male,519.9,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2022,both,1061.6,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2022,female,534.1,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2022,male,527.5,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2023,both,1013.1,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2023,female,508.4,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2023,male,504.7,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2024,both,964.4,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2024,female,482.6,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2024,male,481.8,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2025,both,977.5,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2025,female,489.0,2025,demographic_yearbook_2021_2025.xlsx
+Chui,2025,male,488.5,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2016,both,473.4,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2016,female,238.0,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2016,male,235.4,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2017,both,479.9,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2017,female,241.1,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2017,male,238.8,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2018,both,486.4,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2018,female,244.2,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2018,male,242.2,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2019,both,492.9,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2019,female,247.4,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2019,male,245.5,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2020,both,499.0,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2020,female,250.5,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2020,male,248.5,2020,demographic_yearbook_2016_2020.xlsx
+Issyk-Kul,2021,both,530.7,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2021,female,266.1,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2021,male,264.6,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2022,both,536.1,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2022,female,268.7,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2022,male,267.4,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2023,both,541.4,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2023,female,270.9,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2023,male,270.5,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2024,both,547.1,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2024,female,273.4,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2024,male,273.7,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2025,both,552.1,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2025,female,275.6,2025,demographic_yearbook_2021_2025.xlsx
+Issyk-Kul,2025,male,276.5,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2016,both,1157.6,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2016,female,576.0,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2016,male,581.6,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2017,both,1179.7,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2017,female,586.6,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2017,male,593.1,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2018,both,1202.5,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2018,female,597.6,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2018,male,604.9,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2019,both,1226.6,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2019,female,609.4,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2019,male,617.2,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2020,both,1249.7,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2020,female,620.7,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2020,male,629.0,2020,demographic_yearbook_2016_2020.xlsx
+Jalal-Abad,2021,both,1277.4,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2021,female,635.3,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2021,male,642.1,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2022,both,1299.7,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2022,female,646.1,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2022,male,653.6,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2023,both,1323.4,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2023,female,657.4,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2023,male,666.0,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2024,both,1347.2,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2024,female,668.8,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2024,male,678.4,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2025,both,1369.2,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2025,female,679.5,2025,demographic_yearbook_2021_2025.xlsx
+Jalal-Abad,2025,male,689.7,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2016,both,6079.8,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2016,female,3068.1,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2016,male,3011.7,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2017,both,6198.5,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2017,female,3126.3,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2017,male,3072.2,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2018,both,6323.1,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2018,female,3187.4,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2018,male,3135.7,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2019,both,6456.5,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2019,female,3252.9,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2019,male,3203.6,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2020,both,6580.2,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2020,female,3314.3,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2020,male,3265.9,2020,demographic_yearbook_2016_2020.xlsx
+Kyrgyz Republic,2021,both,6851.2,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2021,female,3463.8,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2021,male,3387.4,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2022,both,6975.2,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2022,female,3526.4,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2022,male,3448.8,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2023,both,7099.7,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2023,female,3588.2,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2023,male,3511.5,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2024,both,7221.9,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2024,female,3648.9,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2024,male,3573.0,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2025,both,7343.1,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2025,female,3709.6,2025,demographic_yearbook_2021_2025.xlsx
+Kyrgyz Republic,2025,male,3633.5,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2016,both,279.4,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2016,female,137.6,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2016,male,141.8,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2017,both,282.5,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2017,female,138.9,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2017,male,143.6,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2018,both,285.4,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2018,female,140.2,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2018,male,145.2,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2019,both,288.3,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2019,female,141.6,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2019,male,146.7,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2020,both,290.9,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2020,female,142.8,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2020,male,148.1,2020,demographic_yearbook_2016_2020.xlsx
+Naryn,2021,both,304.9,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2021,female,151.0,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2021,male,153.9,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2022,both,307.4,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2022,female,152.2,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2022,male,155.2,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2023,both,310.2,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2023,female,153.4,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2023,male,156.8,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2024,both,313.5,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2024,female,154.6,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2024,male,158.9,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2025,both,315.5,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2025,female,155.3,2025,demographic_yearbook_2021_2025.xlsx
+Naryn,2025,male,160.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2016,both,1273.6,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2016,female,631.0,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2016,male,642.6,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2017,both,1300.8,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2017,female,644.0,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2017,male,656.8,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2018,both,1328.0,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2018,female,657.1,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2018,male,670.9,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2019,both,1355.0,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2019,female,670.0,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2019,male,685.0,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2020,both,1379.8,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2020,female,682.1,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2020,male,697.7,2020,demographic_yearbook_2016_2020.xlsx
+Osh,2021,both,1423.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2021,female,706.9,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2021,male,716.3,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2022,both,1448.0,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2022,female,719.1,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2022,male,728.9,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2023,both,1427.0,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2023,female,707.4,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2023,male,719.6,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2024,both,1405.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2024,female,695.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2024,male,710.0,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2025,both,1428.0,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2025,female,706.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh,2025,male,721.8,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2016,both,278.8,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2016,female,144.2,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2016,male,134.6,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2017,both,285.4,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2017,female,147.5,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2017,male,137.9,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2018,both,294.1,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2018,female,151.7,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2018,male,142.4,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2019,both,306.0,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2019,female,157.7,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2019,male,148.3,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2020,both,317.4,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2020,female,163.3,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2020,male,154.1,2020,demographic_yearbook_2016_2020.xlsx
+Osh city,2021,both,344.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2021,female,168.3,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2021,male,175.9,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2022,both,355.9,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2022,female,173.7,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2022,male,182.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2023,both,412.2,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2023,female,202.5,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2023,male,209.7,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2024,both,468.4,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2024,female,231.3,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2024,male,237.1,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2025,both,478.8,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2025,female,236.7,2025,demographic_yearbook_2021_2025.xlsx
+Osh city,2025,male,242.1,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2016,both,253.2,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2016,female,125.3,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2016,male,127.9,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2017,both,257.0,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2017,female,127.2,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2017,male,129.8,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2018,both,261.2,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2018,female,129.2,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2018,male,132.0,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2019,both,265.4,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2019,female,131.2,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2019,male,134.2,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2020,both,269.2,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2020,female,133.1,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2020,male,136.1,2020,demographic_yearbook_2016_2020.xlsx
+Talas,2021,both,268.9,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2021,female,133.2,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2021,male,135.7,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2022,both,271.9,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2022,female,134.8,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2022,male,137.1,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2023,both,275.3,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2023,female,136.4,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2023,male,138.9,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2024,both,278.8,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2024,female,137.9,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2024,male,140.9,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2025,both,281.7,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2025,female,139.1,2025,demographic_yearbook_2021_2025.xlsx
+Talas,2025,male,142.6,2025,demographic_yearbook_2021_2025.xlsx

@@ -1,0 +1,6 @@
+model,mean_rank_MAE,mean_rank_RMSE,worst_skill_pct,best_skill_pct,mean_abs_bias
+random_forest,2.0,1.83,-7.36,17.61,2.78
+drift,2.33,3.5,-19.75,31.68,1.64
+linear,2.83,3.67,-15.36,7.36,1.95
+xgboost,3.17,3.33,-11.32,12.56,1.6
+persistence,4.67,2.67,0.0,0.0,10.41

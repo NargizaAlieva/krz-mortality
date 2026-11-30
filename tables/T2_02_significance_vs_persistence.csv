@@ -1,0 +1,49 @@
+target,horizon,subset,model,mae_minus_persistence,ci95_lo,ci95_hi,significant_at_95,n,n_countries
+ihd,1,"all countries, 2018-2022",drift,0.2109,-0.4695,1.0149,False,513,41
+ihd,1,"all countries, pre-COVID test years 2018-2019",drift,-1.0022,-1.9624,0.0528,False,237,40
+ihd,1,"all countries, 2018-2022",linear,0.6279,-0.4945,2.3139,False,513,41
+ihd,1,"all countries, pre-COVID test years 2018-2019",linear,-0.1715,-1.8001,2.051,False,237,40
+ihd,1,"all countries, 2018-2022",random_forest,0.5601,-0.2789,1.5313,False,513,41
+ihd,1,"all countries, pre-COVID test years 2018-2019",random_forest,-1.0008,-2.1753,0.4634,False,237,40
+ihd,1,"all countries, 2018-2022",xgboost,1.0478,0.0335,2.3076,True,513,41
+ihd,1,"all countries, pre-COVID test years 2018-2019",xgboost,-0.495,-1.8594,1.1349,False,237,40
+ihd,3,"all countries, 2018-2022",drift,-0.1747,-2.71,2.6431,False,501,40
+ihd,3,"all countries, pre-COVID test years 2018-2019",drift,-3.5513,-7.4317,0.6687,False,222,39
+ihd,3,"all countries, 2018-2022",linear,-0.8088,-3.536,2.6469,False,501,40
+ihd,3,"all countries, pre-COVID test years 2018-2019",linear,-5.4653,-9.445,-1.3769,True,222,39
+ihd,3,"all countries, 2018-2022",random_forest,-1.2523,-4.0624,2.119,False,501,40
+ihd,3,"all countries, pre-COVID test years 2018-2019",random_forest,-6.2214,-10.1449,-2.4779,True,222,39
+ihd,3,"all countries, 2018-2022",xgboost,-1.1672,-4.284,2.7593,False,501,40
+ihd,3,"all countries, pre-COVID test years 2018-2019",xgboost,-6.4955,-10.8404,-2.4675,True,222,39
+allc,1,"all countries, 2018-2022",drift,4.1953,2.426,6.1466,True,513,41
+allc,1,"all countries, pre-COVID test years 2018-2019",drift,-0.9988,-3.6977,2.3526,False,237,40
+allc,1,"all countries, 2018-2022",linear,10.0925,6.3558,14.6031,True,513,41
+allc,1,"all countries, pre-COVID test years 2018-2019",linear,-0.8568,-3.2257,2.6141,False,237,40
+allc,1,"all countries, 2018-2022",random_forest,13.2068,8.1991,19.1087,True,513,41
+allc,1,"all countries, pre-COVID test years 2018-2019",random_forest,0.567,-2.0721,3.6486,False,237,40
+allc,1,"all countries, 2018-2022",xgboost,13.7146,8.1565,20.225,True,513,41
+allc,1,"all countries, pre-COVID test years 2018-2019",xgboost,2.0503,-0.5642,5.0556,False,237,40
+allc,3,"all countries, 2018-2022",drift,8.546,5.3725,12.0559,True,501,40
+allc,3,"all countries, pre-COVID test years 2018-2019",drift,-1.5141,-10.001,9.4554,False,222,39
+allc,3,"all countries, 2018-2022",linear,6.5416,-0.194,14.7806,False,501,40
+allc,3,"all countries, pre-COVID test years 2018-2019",linear,-12.7615,-20.7953,-4.3896,True,222,39
+allc,3,"all countries, 2018-2022",random_forest,8.9605,2.7195,16.2062,True,501,40
+allc,3,"all countries, pre-COVID test years 2018-2019",random_forest,-10.6814,-18.7884,-1.8669,True,222,39
+allc,3,"all countries, 2018-2022",xgboost,5.1275,-0.0962,11.3276,False,501,40
+allc,3,"all countries, pre-COVID test years 2018-2019",xgboost,-10.2804,-17.335,-1.7858,True,222,39
+cvd,1,"all countries, 2018-2022",drift,0.0746,-0.3694,0.5822,False,513,41
+cvd,1,"all countries, pre-COVID test years 2018-2019",drift,-0.3571,-1.0552,0.5793,False,237,40
+cvd,1,"all countries, 2018-2022",linear,0.1005,-0.289,0.589,False,513,41
+cvd,1,"all countries, pre-COVID test years 2018-2019",linear,-0.3044,-0.9268,0.4833,False,237,40
+cvd,1,"all countries, 2018-2022",random_forest,0.0567,-0.3324,0.501,False,513,41
+cvd,1,"all countries, pre-COVID test years 2018-2019",random_forest,-0.3924,-1.0385,0.373,False,237,40
+cvd,1,"all countries, 2018-2022",xgboost,0.2402,-0.2397,0.775,False,513,41
+cvd,1,"all countries, pre-COVID test years 2018-2019",xgboost,-0.0012,-0.8063,1.0457,False,237,40
+cvd,3,"all countries, 2018-2022",drift,-1.0337,-1.9923,-0.0019,True,501,40
+cvd,3,"all countries, pre-COVID test years 2018-2019",drift,-3.4628,-5.7417,-1.4717,True,222,39
+cvd,3,"all countries, 2018-2022",linear,-0.3153,-2.228,2.0377,False,501,40
+cvd,3,"all countries, pre-COVID test years 2018-2019",linear,-2.1702,-4.0265,0.1614,False,222,39
+cvd,3,"all countries, 2018-2022",random_forest,-1.2775,-2.7454,0.6399,False,501,40
+cvd,3,"all countries, pre-COVID test years 2018-2019",random_forest,-3.5559,-5.1483,-1.7835,True,222,39
+cvd,3,"all countries, 2018-2022",xgboost,-0.9241,-2.4976,1.2499,False,501,40
+cvd,3,"all countries, pre-COVID test years 2018-2019",xgboost,-2.8126,-4.7558,-0.5323,True,222,39

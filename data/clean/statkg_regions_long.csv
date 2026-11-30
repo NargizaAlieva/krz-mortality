@@ -1,0 +1,1001 @@
+region,region_iso,year,cause_chapter,cause_chapter_ru,deaths,value_was_empty
+Batken,KG-B,2021,Death from all causes,Вcего умерших от всех причин,2753.0,False
+Batken,KG-B,2020,Death from all causes,Вcего умерших от всех причин,2881.0,False
+Batken,KG-B,2019,Death from all causes,Вcего умерших от всех причин,2357.0,False
+Batken,KG-B,2018,Death from all causes,Вcего умерших от всех причин,2359.0,False
+Batken,KG-B,2017,Death from all causes,Вcего умерших от всех причин,2377.0,False
+Batken,KG-B,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,41.0,False
+Batken,KG-B,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,26.0,False
+Batken,KG-B,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,47.0,False
+Batken,KG-B,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,45.0,False
+Batken,KG-B,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,47.0,False
+Batken,KG-B,2021,Neoplasms,новообразований,209.0,False
+Batken,KG-B,2020,Neoplasms,новообразований,185.0,False
+Batken,KG-B,2019,Neoplasms,новообразований,199.0,False
+Batken,KG-B,2018,Neoplasms,новообразований,225.0,False
+Batken,KG-B,2017,Neoplasms,новообразований,166.0,False
+Batken,KG-B,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Batken,KG-B,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Batken,KG-B,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",6.0,False
+Batken,KG-B,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Batken,KG-B,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",5.0,False
+Batken,KG-B,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",60.0,False
+Batken,KG-B,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",48.0,False
+Batken,KG-B,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",41.0,False
+Batken,KG-B,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",29.0,False
+Batken,KG-B,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",34.0,False
+Batken,KG-B,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,6.0,False
+Batken,KG-B,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,5.0,False
+Batken,KG-B,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,6.0,False
+Batken,KG-B,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,5.0,False
+Batken,KG-B,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,7.0,False
+Batken,KG-B,2021,Diseases of the nervous system,болезней нервной системы,46.0,False
+Batken,KG-B,2020,Diseases of the nervous system,болезней нервной системы,31.0,False
+Batken,KG-B,2019,Diseases of the nervous system,болезней нервной системы,39.0,False
+Batken,KG-B,2018,Diseases of the nervous system,болезней нервной системы,42.0,False
+Batken,KG-B,2017,Diseases of the nervous system,болезней нервной системы,25.0,False
+Batken,KG-B,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Batken,KG-B,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Batken,KG-B,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Batken,KG-B,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Batken,KG-B,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Batken,KG-B,2021,Diseases of the circulatory system,болезней системы кровообращения,1559.0,False
+Batken,KG-B,2020,Diseases of the circulatory system,болезней системы кровообращения,1726.0,False
+Batken,KG-B,2019,Diseases of the circulatory system,болезней системы кровообращения,1337.0,False
+Batken,KG-B,2018,Diseases of the circulatory system,болезней системы кровообращения,1336.0,False
+Batken,KG-B,2017,Diseases of the circulatory system,болезней системы кровообращения,1360.0,False
+Batken,KG-B,2021,Diseases of the respiratory system,болезней органов дыхания,108.0,False
+Batken,KG-B,2020,Diseases of the respiratory system,болезней органов дыхания,149.0,False
+Batken,KG-B,2019,Diseases of the respiratory system,болезней органов дыхания,134.0,False
+Batken,KG-B,2018,Diseases of the respiratory system,болезней органов дыхания,127.0,False
+Batken,KG-B,2017,Diseases of the respiratory system,болезней органов дыхания,176.0,False
+Batken,KG-B,2021,Diseases of the digestive system,болезней органов пищеварения,129.0,False
+Batken,KG-B,2020,Diseases of the digestive system,болезней органов пищеварения,88.0,False
+Batken,KG-B,2019,Diseases of the digestive system,болезней органов пищеварения,101.0,False
+Batken,KG-B,2018,Diseases of the digestive system,болезней органов пищеварения,133.0,False
+Batken,KG-B,2017,Diseases of the digestive system,болезней органов пищеварения,125.0,False
+Batken,KG-B,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Batken,KG-B,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Batken,KG-B,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Batken,KG-B,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Batken,KG-B,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Batken,KG-B,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Batken,KG-B,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,12.0,False
+Batken,KG-B,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,7.0,False
+Batken,KG-B,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,5.0,False
+Batken,KG-B,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,7.0,False
+Batken,KG-B,2021,Diseases of the genitourinary system,болезней мочеполовой системы,31.0,False
+Batken,KG-B,2020,Diseases of the genitourinary system,болезней мочеполовой системы,31.0,False
+Batken,KG-B,2019,Diseases of the genitourinary system,болезней мочеполовой системы,22.0,False
+Batken,KG-B,2018,Diseases of the genitourinary system,болезней мочеполовой системы,35.0,False
+Batken,KG-B,2017,Diseases of the genitourinary system,болезней мочеполовой системы,40.0,False
+Batken,KG-B,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",5.0,False
+Batken,KG-B,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",6.0,False
+Batken,KG-B,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",4.0,False
+Batken,KG-B,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",5.0,False
+Batken,KG-B,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",7.0,False
+Batken,KG-B,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",129.0,False
+Batken,KG-B,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",130.0,False
+Batken,KG-B,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",143.0,False
+Batken,KG-B,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",118.0,False
+Batken,KG-B,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",107.0,False
+Batken,KG-B,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",24.0,False
+Batken,KG-B,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",50.0,False
+Batken,KG-B,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",47.0,False
+Batken,KG-B,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",46.0,False
+Batken,KG-B,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",48.0,False
+Batken,KG-B,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",55.0,False
+Batken,KG-B,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",33.0,False
+Batken,KG-B,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",63.0,False
+Batken,KG-B,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",45.0,False
+Batken,KG-B,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",35.0,False
+Batken,KG-B,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",229.0,False
+Batken,KG-B,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",171.0,False
+Batken,KG-B,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",159.0,False
+Batken,KG-B,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",162.0,False
+Batken,KG-B,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",186.0,False
+Batken,KG-B,2021,COVID-19,COVID-19,114.0,False
+Batken,KG-B,2020,COVID-19,COVID-19,189.0,False
+Batken,KG-B,2019,COVID-19,COVID-19,0.0,True
+Batken,KG-B,2018,COVID-19,COVID-19,0.0,True
+Batken,KG-B,2017,COVID-19,COVID-19,0.0,True
+Bishkek city,KG-GB,2021,Death from all causes,Вcего умерших от всех причин,6174.0,False
+Bishkek city,KG-GB,2020,Death from all causes,Вcего умерших от всех причин,5907.0,False
+Bishkek city,KG-GB,2019,Death from all causes,Вcего умерших от всех причин,4845.0,False
+Bishkek city,KG-GB,2018,Death from all causes,Вcего умерших от всех причин,4815.0,False
+Bishkek city,KG-GB,2017,Death from all causes,Вcего умерших от всех причин,4762.0,False
+Bishkek city,KG-GB,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,81.0,False
+Bishkek city,KG-GB,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,93.0,False
+Bishkek city,KG-GB,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,94.0,False
+Bishkek city,KG-GB,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,108.0,False
+Bishkek city,KG-GB,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,99.0,False
+Bishkek city,KG-GB,2021,Neoplasms,новообразований,667.0,False
+Bishkek city,KG-GB,2020,Neoplasms,новообразований,732.0,False
+Bishkek city,KG-GB,2019,Neoplasms,новообразований,668.0,False
+Bishkek city,KG-GB,2018,Neoplasms,новообразований,703.0,False
+Bishkek city,KG-GB,2017,Neoplasms,новообразований,685.0,False
+Bishkek city,KG-GB,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",15.0,False
+Bishkek city,KG-GB,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",9.0,False
+Bishkek city,KG-GB,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",3.0,False
+Bishkek city,KG-GB,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Bishkek city,KG-GB,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Bishkek city,KG-GB,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",30.0,False
+Bishkek city,KG-GB,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",53.0,False
+Bishkek city,KG-GB,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",33.0,False
+Bishkek city,KG-GB,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",40.0,False
+Bishkek city,KG-GB,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",49.0,False
+Bishkek city,KG-GB,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,0.0,True
+Bishkek city,KG-GB,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Bishkek city,KG-GB,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Bishkek city,KG-GB,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Bishkek city,KG-GB,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,3.0,False
+Bishkek city,KG-GB,2021,Diseases of the nervous system,болезней нервной системы,38.0,False
+Bishkek city,KG-GB,2020,Diseases of the nervous system,болезней нервной системы,43.0,False
+Bishkek city,KG-GB,2019,Diseases of the nervous system,болезней нервной системы,40.0,False
+Bishkek city,KG-GB,2018,Diseases of the nervous system,болезней нервной системы,42.0,False
+Bishkek city,KG-GB,2017,Diseases of the nervous system,болезней нервной системы,38.0,False
+Bishkek city,KG-GB,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Bishkek city,KG-GB,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Bishkek city,KG-GB,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Bishkek city,KG-GB,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Bishkek city,KG-GB,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Bishkek city,KG-GB,2021,Diseases of the circulatory system,болезней системы кровообращения,2778.0,False
+Bishkek city,KG-GB,2020,Diseases of the circulatory system,болезней системы кровообращения,2703.0,False
+Bishkek city,KG-GB,2019,Diseases of the circulatory system,болезней системы кровообращения,2470.0,False
+Bishkek city,KG-GB,2018,Diseases of the circulatory system,болезней системы кровообращения,2362.0,False
+Bishkek city,KG-GB,2017,Diseases of the circulatory system,болезней системы кровообращения,2403.0,False
+Bishkek city,KG-GB,2021,Diseases of the respiratory system,болезней органов дыхания,153.0,False
+Bishkek city,KG-GB,2020,Diseases of the respiratory system,болезней органов дыхания,358.0,False
+Bishkek city,KG-GB,2019,Diseases of the respiratory system,болезней органов дыхания,169.0,False
+Bishkek city,KG-GB,2018,Diseases of the respiratory system,болезней органов дыхания,155.0,False
+Bishkek city,KG-GB,2017,Diseases of the respiratory system,болезней органов дыхания,139.0,False
+Bishkek city,KG-GB,2021,Diseases of the digestive system,болезней органов пищеварения,325.0,False
+Bishkek city,KG-GB,2020,Diseases of the digestive system,болезней органов пищеварения,288.0,False
+Bishkek city,KG-GB,2019,Diseases of the digestive system,болезней органов пищеварения,258.0,False
+Bishkek city,KG-GB,2018,Diseases of the digestive system,болезней органов пищеварения,251.0,False
+Bishkek city,KG-GB,2017,Diseases of the digestive system,болезней органов пищеварения,282.0,False
+Bishkek city,KG-GB,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,8.0,False
+Bishkek city,KG-GB,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,7.0,False
+Bishkek city,KG-GB,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,7.0,False
+Bishkek city,KG-GB,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Bishkek city,KG-GB,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Bishkek city,KG-GB,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,4.0,False
+Bishkek city,KG-GB,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,4.0,False
+Bishkek city,KG-GB,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Bishkek city,KG-GB,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Bishkek city,KG-GB,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,3.0,False
+Bishkek city,KG-GB,2021,Diseases of the genitourinary system,болезней мочеполовой системы,16.0,False
+Bishkek city,KG-GB,2020,Diseases of the genitourinary system,болезней мочеполовой системы,25.0,False
+Bishkek city,KG-GB,2019,Diseases of the genitourinary system,болезней мочеполовой системы,27.0,False
+Bishkek city,KG-GB,2018,Diseases of the genitourinary system,болезней мочеполовой системы,35.0,False
+Bishkek city,KG-GB,2017,Diseases of the genitourinary system,болезней мочеполовой системы,24.0,False
+Bishkek city,KG-GB,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",4.0,False
+Bishkek city,KG-GB,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",5.0,False
+Bishkek city,KG-GB,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",5.0,False
+Bishkek city,KG-GB,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",5.0,False
+Bishkek city,KG-GB,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",3.0,False
+Bishkek city,KG-GB,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",333.0,False
+Bishkek city,KG-GB,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",396.0,False
+Bishkek city,KG-GB,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",480.0,False
+Bishkek city,KG-GB,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",500.0,False
+Bishkek city,KG-GB,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",405.0,False
+Bishkek city,KG-GB,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",109.0,False
+Bishkek city,KG-GB,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",125.0,False
+Bishkek city,KG-GB,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",128.0,False
+Bishkek city,KG-GB,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",152.0,False
+Bishkek city,KG-GB,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",143.0,False
+Bishkek city,KG-GB,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",200.0,False
+Bishkek city,KG-GB,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",129.0,False
+Bishkek city,KG-GB,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",126.0,False
+Bishkek city,KG-GB,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",140.0,False
+Bishkek city,KG-GB,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",123.0,False
+Bishkek city,KG-GB,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",423.0,False
+Bishkek city,KG-GB,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",290.0,False
+Bishkek city,KG-GB,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",329.0,False
+Bishkek city,KG-GB,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",311.0,False
+Bishkek city,KG-GB,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",361.0,False
+Bishkek city,KG-GB,2021,COVID-19,COVID-19,990.0,False
+Bishkek city,KG-GB,2020,COVID-19,COVID-19,646.0,False
+Bishkek city,KG-GB,2019,COVID-19,COVID-19,0.0,True
+Bishkek city,KG-GB,2018,COVID-19,COVID-19,0.0,True
+Bishkek city,KG-GB,2017,COVID-19,COVID-19,0.0,True
+Chui,KG-C,2021,Death from all causes,Вcего умерших от всех причин,7535.0,False
+Chui,KG-C,2020,Death from all causes,Вcего умерших от всех причин,7368.0,False
+Chui,KG-C,2019,Death from all causes,Вcего умерших от всех причин,6318.0,False
+Chui,KG-C,2018,Death from all causes,Вcего умерших от всех причин,6497.0,False
+Chui,KG-C,2017,Death from all causes,Вcего умерших от всех причин,6423.0,False
+Chui,KG-C,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,107.0,False
+Chui,KG-C,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,142.0,False
+Chui,KG-C,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,127.0,False
+Chui,KG-C,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,157.0,False
+Chui,KG-C,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,200.0,False
+Chui,KG-C,2021,Neoplasms,новообразований,930.0,False
+Chui,KG-C,2020,Neoplasms,новообразований,903.0,False
+Chui,KG-C,2019,Neoplasms,новообразований,918.0,False
+Chui,KG-C,2018,Neoplasms,новообразований,908.0,False
+Chui,KG-C,2017,Neoplasms,новообразований,834.0,False
+Chui,KG-C,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",6.0,False
+Chui,KG-C,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",3.0,False
+Chui,KG-C,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",7.0,False
+Chui,KG-C,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",6.0,False
+Chui,KG-C,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Chui,KG-C,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",59.0,False
+Chui,KG-C,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",96.0,False
+Chui,KG-C,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",63.0,False
+Chui,KG-C,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",71.0,False
+Chui,KG-C,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",61.0,False
+Chui,KG-C,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Chui,KG-C,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,0.0,True
+Chui,KG-C,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,0.0,True
+Chui,KG-C,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,7.0,False
+Chui,KG-C,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Chui,KG-C,2021,Diseases of the nervous system,болезней нервной системы,48.0,False
+Chui,KG-C,2020,Diseases of the nervous system,болезней нервной системы,64.0,False
+Chui,KG-C,2019,Diseases of the nervous system,болезней нервной системы,59.0,False
+Chui,KG-C,2018,Diseases of the nervous system,болезней нервной системы,58.0,False
+Chui,KG-C,2017,Diseases of the nervous system,болезней нервной системы,79.0,False
+Chui,KG-C,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Chui,KG-C,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Chui,KG-C,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Chui,KG-C,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Chui,KG-C,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Chui,KG-C,2021,Diseases of the circulatory system,болезней системы кровообращения,3834.0,False
+Chui,KG-C,2020,Diseases of the circulatory system,болезней системы кровообращения,3923.0,False
+Chui,KG-C,2019,Diseases of the circulatory system,болезней системы кровообращения,3429.0,False
+Chui,KG-C,2018,Diseases of the circulatory system,болезней системы кровообращения,3512.0,False
+Chui,KG-C,2017,Diseases of the circulatory system,болезней системы кровообращения,3450.0,False
+Chui,KG-C,2021,Diseases of the respiratory system,болезней органов дыхания,233.0,False
+Chui,KG-C,2020,Diseases of the respiratory system,болезней органов дыхания,504.0,False
+Chui,KG-C,2019,Diseases of the respiratory system,болезней органов дыхания,236.0,False
+Chui,KG-C,2018,Diseases of the respiratory system,болезней органов дыхания,255.0,False
+Chui,KG-C,2017,Diseases of the respiratory system,болезней органов дыхания,251.0,False
+Chui,KG-C,2021,Diseases of the digestive system,болезней органов пищеварения,371.0,False
+Chui,KG-C,2020,Diseases of the digestive system,болезней органов пищеварения,411.0,False
+Chui,KG-C,2019,Diseases of the digestive system,болезней органов пищеварения,434.0,False
+Chui,KG-C,2018,Diseases of the digestive system,болезней органов пищеварения,422.0,False
+Chui,KG-C,2017,Diseases of the digestive system,болезней органов пищеварения,388.0,False
+Chui,KG-C,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Chui,KG-C,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Chui,KG-C,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Chui,KG-C,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,9.0,False
+Chui,KG-C,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,3.0,False
+Chui,KG-C,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,2.0,False
+Chui,KG-C,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Chui,KG-C,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,4.0,False
+Chui,KG-C,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Chui,KG-C,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,5.0,False
+Chui,KG-C,2021,Diseases of the genitourinary system,болезней мочеполовой системы,53.0,False
+Chui,KG-C,2020,Diseases of the genitourinary system,болезней мочеполовой системы,45.0,False
+Chui,KG-C,2019,Diseases of the genitourinary system,болезней мочеполовой системы,39.0,False
+Chui,KG-C,2018,Diseases of the genitourinary system,болезней мочеполовой системы,44.0,False
+Chui,KG-C,2017,Diseases of the genitourinary system,болезней мочеполовой системы,50.0,False
+Chui,KG-C,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",3.0,False
+Chui,KG-C,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",7.0,False
+Chui,KG-C,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",8.0,False
+Chui,KG-C,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",4.0,False
+Chui,KG-C,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",5.0,False
+Chui,KG-C,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",152.0,False
+Chui,KG-C,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",149.0,False
+Chui,KG-C,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",192.0,False
+Chui,KG-C,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",139.0,False
+Chui,KG-C,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",118.0,False
+Chui,KG-C,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",54.0,False
+Chui,KG-C,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",46.0,False
+Chui,KG-C,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",54.0,False
+Chui,KG-C,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",68.0,False
+Chui,KG-C,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",69.0,False
+Chui,KG-C,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",306.0,False
+Chui,KG-C,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",275.0,False
+Chui,KG-C,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",246.0,False
+Chui,KG-C,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",251.0,False
+Chui,KG-C,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",249.0,False
+Chui,KG-C,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",597.0,False
+Chui,KG-C,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",505.0,False
+Chui,KG-C,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",502.0,False
+Chui,KG-C,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",580.0,False
+Chui,KG-C,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",658.0,False
+Chui,KG-C,2021,COVID-19,COVID-19,777.0,False
+Chui,KG-C,2020,COVID-19,COVID-19,288.0,False
+Chui,KG-C,2019,COVID-19,COVID-19,0.0,True
+Chui,KG-C,2018,COVID-19,COVID-19,0.0,True
+Chui,KG-C,2017,COVID-19,COVID-19,0.0,True
+Jalal-Abad,KG-J,2021,Death from all causes,Вcего умерших от всех причин,6698.0,False
+Jalal-Abad,KG-J,2020,Death from all causes,Вcего умерших от всех причин,6754.0,False
+Jalal-Abad,KG-J,2019,Death from all causes,Вcего умерших от всех причин,5687.0,False
+Jalal-Abad,KG-J,2018,Death from all causes,Вcего умерших от всех причин,5485.0,False
+Jalal-Abad,KG-J,2017,Death from all causes,Вcего умерших от всех причин,5621.0,False
+Jalal-Abad,KG-J,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,104.0,False
+Jalal-Abad,KG-J,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,83.0,False
+Jalal-Abad,KG-J,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,82.0,False
+Jalal-Abad,KG-J,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,106.0,False
+Jalal-Abad,KG-J,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,117.0,False
+Jalal-Abad,KG-J,2021,Neoplasms,новообразований,588.0,False
+Jalal-Abad,KG-J,2020,Neoplasms,новообразований,631.0,False
+Jalal-Abad,KG-J,2019,Neoplasms,новообразований,624.0,False
+Jalal-Abad,KG-J,2018,Neoplasms,новообразований,595.0,False
+Jalal-Abad,KG-J,2017,Neoplasms,новообразований,600.0,False
+Jalal-Abad,KG-J,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",7.0,False
+Jalal-Abad,KG-J,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",5.0,False
+Jalal-Abad,KG-J,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",4.0,False
+Jalal-Abad,KG-J,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",3.0,False
+Jalal-Abad,KG-J,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",9.0,False
+Jalal-Abad,KG-J,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",169.0,False
+Jalal-Abad,KG-J,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",203.0,False
+Jalal-Abad,KG-J,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",130.0,False
+Jalal-Abad,KG-J,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",127.0,False
+Jalal-Abad,KG-J,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",108.0,False
+Jalal-Abad,KG-J,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Jalal-Abad,KG-J,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Jalal-Abad,KG-J,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,0.0,True
+Jalal-Abad,KG-J,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,5.0,False
+Jalal-Abad,KG-J,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,8.0,False
+Jalal-Abad,KG-J,2021,Diseases of the nervous system,болезней нервной системы,61.0,False
+Jalal-Abad,KG-J,2020,Diseases of the nervous system,болезней нервной системы,62.0,False
+Jalal-Abad,KG-J,2019,Diseases of the nervous system,болезней нервной системы,89.0,False
+Jalal-Abad,KG-J,2018,Diseases of the nervous system,болезней нервной системы,76.0,False
+Jalal-Abad,KG-J,2017,Diseases of the nervous system,болезней нервной системы,95.0,False
+Jalal-Abad,KG-J,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Jalal-Abad,KG-J,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Jalal-Abad,KG-J,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Jalal-Abad,KG-J,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Jalal-Abad,KG-J,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Jalal-Abad,KG-J,2021,Diseases of the circulatory system,болезней системы кровообращения,3650.0,False
+Jalal-Abad,KG-J,2020,Diseases of the circulatory system,болезней системы кровообращения,3654.0,False
+Jalal-Abad,KG-J,2019,Diseases of the circulatory system,болезней системы кровообращения,2982.0,False
+Jalal-Abad,KG-J,2018,Diseases of the circulatory system,болезней системы кровообращения,2860.0,False
+Jalal-Abad,KG-J,2017,Diseases of the circulatory system,болезней системы кровообращения,2879.0,False
+Jalal-Abad,KG-J,2021,Diseases of the respiratory system,болезней органов дыхания,315.0,False
+Jalal-Abad,KG-J,2020,Diseases of the respiratory system,болезней органов дыхания,424.0,False
+Jalal-Abad,KG-J,2019,Diseases of the respiratory system,болезней органов дыхания,333.0,False
+Jalal-Abad,KG-J,2018,Diseases of the respiratory system,болезней органов дыхания,311.0,False
+Jalal-Abad,KG-J,2017,Diseases of the respiratory system,болезней органов дыхания,329.0,False
+Jalal-Abad,KG-J,2021,Diseases of the digestive system,болезней органов пищеварения,416.0,False
+Jalal-Abad,KG-J,2020,Diseases of the digestive system,болезней органов пищеварения,461.0,False
+Jalal-Abad,KG-J,2019,Diseases of the digestive system,болезней органов пищеварения,420.0,False
+Jalal-Abad,KG-J,2018,Diseases of the digestive system,болезней органов пищеварения,440.0,False
+Jalal-Abad,KG-J,2017,Diseases of the digestive system,болезней органов пищеварения,467.0,False
+Jalal-Abad,KG-J,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Jalal-Abad,KG-J,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Jalal-Abad,KG-J,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Jalal-Abad,KG-J,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Jalal-Abad,KG-J,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Jalal-Abad,KG-J,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,8.0,False
+Jalal-Abad,KG-J,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,5.0,False
+Jalal-Abad,KG-J,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,7.0,False
+Jalal-Abad,KG-J,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Jalal-Abad,KG-J,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,12.0,False
+Jalal-Abad,KG-J,2021,Diseases of the genitourinary system,болезней мочеполовой системы,99.0,False
+Jalal-Abad,KG-J,2020,Diseases of the genitourinary system,болезней мочеполовой системы,81.0,False
+Jalal-Abad,KG-J,2019,Diseases of the genitourinary system,болезней мочеполовой системы,83.0,False
+Jalal-Abad,KG-J,2018,Diseases of the genitourinary system,болезней мочеполовой системы,83.0,False
+Jalal-Abad,KG-J,2017,Diseases of the genitourinary system,болезней мочеполовой системы,108.0,False
+Jalal-Abad,KG-J,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",9.0,False
+Jalal-Abad,KG-J,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",16.0,False
+Jalal-Abad,KG-J,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",12.0,False
+Jalal-Abad,KG-J,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",12.0,False
+Jalal-Abad,KG-J,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",16.0,False
+Jalal-Abad,KG-J,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",265.0,False
+Jalal-Abad,KG-J,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",243.0,False
+Jalal-Abad,KG-J,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",285.0,False
+Jalal-Abad,KG-J,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",297.0,False
+Jalal-Abad,KG-J,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",256.0,False
+Jalal-Abad,KG-J,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",85.0,False
+Jalal-Abad,KG-J,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",60.0,False
+Jalal-Abad,KG-J,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",67.0,False
+Jalal-Abad,KG-J,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",63.0,False
+Jalal-Abad,KG-J,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",99.0,False
+Jalal-Abad,KG-J,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",377.0,False
+Jalal-Abad,KG-J,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",278.0,False
+Jalal-Abad,KG-J,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",291.0,False
+Jalal-Abad,KG-J,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",245.0,False
+Jalal-Abad,KG-J,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",210.0,False
+Jalal-Abad,KG-J,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",302.0,False
+Jalal-Abad,KG-J,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",202.0,False
+Jalal-Abad,KG-J,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",277.0,False
+Jalal-Abad,KG-J,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",255.0,False
+Jalal-Abad,KG-J,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",306.0,False
+Jalal-Abad,KG-J,2021,COVID-19,COVID-19,241.0,False
+Jalal-Abad,KG-J,2020,COVID-19,COVID-19,343.0,False
+Jalal-Abad,KG-J,2019,COVID-19,COVID-19,0.0,True
+Jalal-Abad,KG-J,2018,COVID-19,COVID-19,0.0,True
+Jalal-Abad,KG-J,2017,COVID-19,COVID-19,0.0,True
+Kyrgyz Republic,KG,2021,Death from all causes,Вcего умерших от всех причин,38875.0,False
+Kyrgyz Republic,KG,2020,Death from all causes,Вcего умерших от всех причин,39977.0,False
+Kyrgyz Republic,KG,2019,Death from all causes,Вcего умерших от всех причин,33295.0,False
+Kyrgyz Republic,KG,2018,Death from all causes,Вcего умерших от всех причин,32989.0,False
+Kyrgyz Republic,KG,2017,Death from all causes,Вcего умерших от всех причин,33166.0,False
+Kyrgyz Republic,KG,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,526.0,False
+Kyrgyz Republic,KG,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,594.0,False
+Kyrgyz Republic,KG,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,644.0,False
+Kyrgyz Republic,KG,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,738.0,False
+Kyrgyz Republic,KG,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,801.0,False
+Kyrgyz Republic,KG,2021,Neoplasms,новообразований,3985.0,False
+Kyrgyz Republic,KG,2020,Neoplasms,новообразований,4196.0,False
+Kyrgyz Republic,KG,2019,Neoplasms,новообразований,4138.0,False
+Kyrgyz Republic,KG,2018,Neoplasms,новообразований,4147.0,False
+Kyrgyz Republic,KG,2017,Neoplasms,новообразований,3856.0,False
+Kyrgyz Republic,KG,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",61.0,False
+Kyrgyz Republic,KG,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",31.0,False
+Kyrgyz Republic,KG,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",39.0,False
+Kyrgyz Republic,KG,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",33.0,False
+Kyrgyz Republic,KG,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",27.0,False
+Kyrgyz Republic,KG,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",500.0,False
+Kyrgyz Republic,KG,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",677.0,False
+Kyrgyz Republic,KG,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",478.0,False
+Kyrgyz Republic,KG,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",485.0,False
+Kyrgyz Republic,KG,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",440.0,False
+Kyrgyz Republic,KG,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,27.0,False
+Kyrgyz Republic,KG,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,21.0,False
+Kyrgyz Republic,KG,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,18.0,False
+Kyrgyz Republic,KG,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,48.0,False
+Kyrgyz Republic,KG,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,46.0,False
+Kyrgyz Republic,KG,2021,Diseases of the nervous system,болезней нервной системы,401.0,False
+Kyrgyz Republic,KG,2020,Diseases of the nervous system,болезней нервной системы,421.0,False
+Kyrgyz Republic,KG,2019,Diseases of the nervous system,болезней нервной системы,456.0,False
+Kyrgyz Republic,KG,2018,Diseases of the nervous system,болезней нервной системы,463.0,False
+Kyrgyz Republic,KG,2017,Diseases of the nervous system,болезней нервной системы,480.0,False
+Kyrgyz Republic,KG,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Kyrgyz Republic,KG,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Kyrgyz Republic,KG,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Kyrgyz Republic,KG,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Kyrgyz Republic,KG,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,1.0,False
+Kyrgyz Republic,KG,2021,Diseases of the circulatory system,болезней системы кровообращения,19879.0,False
+Kyrgyz Republic,KG,2020,Diseases of the circulatory system,болезней системы кровообращения,20909.0,False
+Kyrgyz Republic,KG,2019,Diseases of the circulatory system,болезней системы кровообращения,17188.0,False
+Kyrgyz Republic,KG,2018,Diseases of the circulatory system,болезней системы кровообращения,16803.0,False
+Kyrgyz Republic,KG,2017,Diseases of the circulatory system,болезней системы кровообращения,17105.0,False
+Kyrgyz Republic,KG,2021,Diseases of the respiratory system,болезней органов дыхания,1704.0,False
+Kyrgyz Republic,KG,2020,Diseases of the respiratory system,болезней органов дыхания,2718.0,False
+Kyrgyz Republic,KG,2019,Diseases of the respiratory system,болезней органов дыхания,1861.0,False
+Kyrgyz Republic,KG,2018,Diseases of the respiratory system,болезней органов дыхания,1764.0,False
+Kyrgyz Republic,KG,2017,Diseases of the respiratory system,болезней органов дыхания,1905.0,False
+Kyrgyz Republic,KG,2021,Diseases of the digestive system,болезней органов пищеварения,2060.0,False
+Kyrgyz Republic,KG,2020,Diseases of the digestive system,болезней органов пищеварения,2075.0,False
+Kyrgyz Republic,KG,2019,Diseases of the digestive system,болезней органов пищеварения,2062.0,False
+Kyrgyz Republic,KG,2018,Diseases of the digestive system,болезней органов пищеварения,2095.0,False
+Kyrgyz Republic,KG,2017,Diseases of the digestive system,болезней органов пищеварения,2094.0,False
+Kyrgyz Republic,KG,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,16.0,False
+Kyrgyz Republic,KG,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,15.0,False
+Kyrgyz Republic,KG,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,18.0,False
+Kyrgyz Republic,KG,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,17.0,False
+Kyrgyz Republic,KG,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,14.0,False
+Kyrgyz Republic,KG,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,55.0,False
+Kyrgyz Republic,KG,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,58.0,False
+Kyrgyz Republic,KG,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,68.0,False
+Kyrgyz Republic,KG,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,62.0,False
+Kyrgyz Republic,KG,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,75.0,False
+Kyrgyz Republic,KG,2021,Diseases of the genitourinary system,болезней мочеполовой системы,378.0,False
+Kyrgyz Republic,KG,2020,Diseases of the genitourinary system,болезней мочеполовой системы,374.0,False
+Kyrgyz Republic,KG,2019,Diseases of the genitourinary system,болезней мочеполовой системы,350.0,False
+Kyrgyz Republic,KG,2018,Diseases of the genitourinary system,болезней мочеполовой системы,409.0,False
+Kyrgyz Republic,KG,2017,Diseases of the genitourinary system,болезней мочеполовой системы,429.0,False
+Kyrgyz Republic,KG,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",50.0,False
+Kyrgyz Republic,KG,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",61.0,False
+Kyrgyz Republic,KG,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",43.0,False
+Kyrgyz Republic,KG,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",49.0,False
+Kyrgyz Republic,KG,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",49.0,False
+Kyrgyz Republic,KG,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",1558.0,False
+Kyrgyz Republic,KG,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",1618.0,False
+Kyrgyz Republic,KG,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",1806.0,False
+Kyrgyz Republic,KG,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",1745.0,False
+Kyrgyz Republic,KG,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",1499.0,False
+Kyrgyz Republic,KG,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",519.0,False
+Kyrgyz Republic,KG,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",458.0,False
+Kyrgyz Republic,KG,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",488.0,False
+Kyrgyz Republic,KG,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",514.0,False
+Kyrgyz Republic,KG,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",548.0,False
+Kyrgyz Republic,KG,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",1353.0,False
+Kyrgyz Republic,KG,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",1051.0,False
+Kyrgyz Republic,KG,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",1103.0,False
+Kyrgyz Republic,KG,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",1042.0,False
+Kyrgyz Republic,KG,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",948.0,False
+Kyrgyz Republic,KG,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",2843.0,False
+Kyrgyz Republic,KG,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",2252.0,False
+Kyrgyz Republic,KG,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",2535.0,False
+Kyrgyz Republic,KG,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",2575.0,False
+Kyrgyz Republic,KG,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",2849.0,False
+Kyrgyz Republic,KG,2021,COVID-19,COVID-19,2960.0,False
+Kyrgyz Republic,KG,2020,COVID-19,COVID-19,2448.0,False
+Kyrgyz Republic,KG,2019,COVID-19,COVID-19,0.0,True
+Kyrgyz Republic,KG,2018,COVID-19,COVID-19,0.0,True
+Kyrgyz Republic,KG,2017,COVID-19,COVID-19,0.0,True
+Naryn,KG-N,2021,Death from all causes,Вcего умерших от всех причин,2113.0,False
+Naryn,KG-N,2020,Death from all causes,Вcего умерших от всех причин,2122.0,False
+Naryn,KG-N,2019,Death from all causes,Вcего умерших от всех причин,1925.0,False
+Naryn,KG-N,2018,Death from all causes,Вcего умерших от всех причин,1895.0,False
+Naryn,KG-N,2017,Death from all causes,Вcего умерших от всех причин,1881.0,False
+Naryn,KG-N,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,24.0,False
+Naryn,KG-N,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,35.0,False
+Naryn,KG-N,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,40.0,False
+Naryn,KG-N,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,47.0,False
+Naryn,KG-N,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,53.0,False
+Naryn,KG-N,2021,Neoplasms,новообразований,210.0,False
+Naryn,KG-N,2020,Neoplasms,новообразований,234.0,False
+Naryn,KG-N,2019,Neoplasms,новообразований,241.0,False
+Naryn,KG-N,2018,Neoplasms,новообразований,251.0,False
+Naryn,KG-N,2017,Neoplasms,новообразований,231.0,False
+Naryn,KG-N,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Naryn,KG-N,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Naryn,KG-N,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",5.0,False
+Naryn,KG-N,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Naryn,KG-N,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Naryn,KG-N,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",22.0,False
+Naryn,KG-N,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",28.0,False
+Naryn,KG-N,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",23.0,False
+Naryn,KG-N,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",21.0,False
+Naryn,KG-N,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",12.0,False
+Naryn,KG-N,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Naryn,KG-N,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Naryn,KG-N,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Naryn,KG-N,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,0.0,True
+Naryn,KG-N,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Naryn,KG-N,2021,Diseases of the nervous system,болезней нервной системы,37.0,False
+Naryn,KG-N,2020,Diseases of the nervous system,болезней нервной системы,24.0,False
+Naryn,KG-N,2019,Diseases of the nervous system,болезней нервной системы,27.0,False
+Naryn,KG-N,2018,Diseases of the nervous system,болезней нервной системы,32.0,False
+Naryn,KG-N,2017,Diseases of the nervous system,болезней нервной системы,28.0,False
+Naryn,KG-N,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Naryn,KG-N,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Naryn,KG-N,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Naryn,KG-N,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Naryn,KG-N,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Naryn,KG-N,2021,Diseases of the circulatory system,болезней системы кровообращения,974.0,False
+Naryn,KG-N,2020,Diseases of the circulatory system,болезней системы кровообращения,991.0,False
+Naryn,KG-N,2019,Diseases of the circulatory system,болезней системы кровообращения,914.0,False
+Naryn,KG-N,2018,Diseases of the circulatory system,болезней системы кровообращения,879.0,False
+Naryn,KG-N,2017,Diseases of the circulatory system,болезней системы кровообращения,855.0,False
+Naryn,KG-N,2021,Diseases of the respiratory system,болезней органов дыхания,158.0,False
+Naryn,KG-N,2020,Diseases of the respiratory system,болезней органов дыхания,245.0,False
+Naryn,KG-N,2019,Diseases of the respiratory system,болезней органов дыхания,178.0,False
+Naryn,KG-N,2018,Diseases of the respiratory system,болезней органов дыхания,148.0,False
+Naryn,KG-N,2017,Diseases of the respiratory system,болезней органов дыхания,170.0,False
+Naryn,KG-N,2021,Diseases of the digestive system,болезней органов пищеварения,175.0,False
+Naryn,KG-N,2020,Diseases of the digestive system,болезней органов пищеварения,150.0,False
+Naryn,KG-N,2019,Diseases of the digestive system,болезней органов пищеварения,153.0,False
+Naryn,KG-N,2018,Diseases of the digestive system,болезней органов пищеварения,152.0,False
+Naryn,KG-N,2017,Diseases of the digestive system,болезней органов пищеварения,134.0,False
+Naryn,KG-N,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Naryn,KG-N,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Naryn,KG-N,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Naryn,KG-N,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Naryn,KG-N,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Naryn,KG-N,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,2.0,False
+Naryn,KG-N,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,0.0,True
+Naryn,KG-N,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,3.0,False
+Naryn,KG-N,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,3.0,False
+Naryn,KG-N,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,2.0,False
+Naryn,KG-N,2021,Diseases of the genitourinary system,болезней мочеполовой системы,18.0,False
+Naryn,KG-N,2020,Diseases of the genitourinary system,болезней мочеполовой системы,16.0,False
+Naryn,KG-N,2019,Diseases of the genitourinary system,болезней мочеполовой системы,21.0,False
+Naryn,KG-N,2018,Diseases of the genitourinary system,болезней мочеполовой системы,25.0,False
+Naryn,KG-N,2017,Diseases of the genitourinary system,болезней мочеполовой системы,32.0,False
+Naryn,KG-N,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",8.0,False
+Naryn,KG-N,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",3.0,False
+Naryn,KG-N,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",1.0,False
+Naryn,KG-N,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",7.0,False
+Naryn,KG-N,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",0.0,True
+Naryn,KG-N,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",39.0,False
+Naryn,KG-N,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",52.0,False
+Naryn,KG-N,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",40.0,False
+Naryn,KG-N,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",51.0,False
+Naryn,KG-N,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",57.0,False
+Naryn,KG-N,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",14.0,False
+Naryn,KG-N,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",12.0,False
+Naryn,KG-N,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",14.0,False
+Naryn,KG-N,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",13.0,False
+Naryn,KG-N,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",19.0,False
+Naryn,KG-N,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",74.0,False
+Naryn,KG-N,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",67.0,False
+Naryn,KG-N,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",65.0,False
+Naryn,KG-N,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",55.0,False
+Naryn,KG-N,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",42.0,False
+Naryn,KG-N,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",196.0,False
+Naryn,KG-N,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",149.0,False
+Naryn,KG-N,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",196.0,False
+Naryn,KG-N,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",208.0,False
+Naryn,KG-N,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",243.0,False
+Naryn,KG-N,2021,COVID-19,COVID-19,159.0,False
+Naryn,KG-N,2020,COVID-19,COVID-19,111.0,False
+Naryn,KG-N,2019,COVID-19,COVID-19,0.0,True
+Naryn,KG-N,2018,COVID-19,COVID-19,0.0,True
+Naryn,KG-N,2017,COVID-19,COVID-19,0.0,True
+Osh city,KG-GO,2021,Death from all causes,Вcего умерших от всех причин,1876.0,False
+Osh city,KG-GO,2020,Death from all causes,Вcего умерших от всех причин,1999.0,False
+Osh city,KG-GO,2019,Death from all causes,Вcего умерших от всех причин,1631.0,False
+Osh city,KG-GO,2018,Death from all causes,Вcего умерших от всех причин,1606.0,False
+Osh city,KG-GO,2017,Death from all causes,Вcего умерших от всех причин,1583.0,False
+Osh city,KG-GO,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,33.0,False
+Osh city,KG-GO,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,29.0,False
+Osh city,KG-GO,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,38.0,False
+Osh city,KG-GO,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,37.0,False
+Osh city,KG-GO,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,42.0,False
+Osh city,KG-GO,2021,Neoplasms,новообразований,180.0,False
+Osh city,KG-GO,2020,Neoplasms,новообразований,165.0,False
+Osh city,KG-GO,2019,Neoplasms,новообразований,180.0,False
+Osh city,KG-GO,2018,Neoplasms,новообразований,192.0,False
+Osh city,KG-GO,2017,Neoplasms,новообразований,152.0,False
+Osh city,KG-GO,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Osh city,KG-GO,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Osh city,KG-GO,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Osh city,KG-GO,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",3.0,False
+Osh city,KG-GO,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Osh city,KG-GO,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",32.0,False
+Osh city,KG-GO,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",46.0,False
+Osh city,KG-GO,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",30.0,False
+Osh city,KG-GO,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",30.0,False
+Osh city,KG-GO,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",34.0,False
+Osh city,KG-GO,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,3.0,False
+Osh city,KG-GO,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Osh city,KG-GO,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Osh city,KG-GO,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Osh city,KG-GO,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Osh city,KG-GO,2021,Diseases of the nervous system,болезней нервной системы,18.0,False
+Osh city,KG-GO,2020,Diseases of the nervous system,болезней нервной системы,18.0,False
+Osh city,KG-GO,2019,Diseases of the nervous system,болезней нервной системы,29.0,False
+Osh city,KG-GO,2018,Diseases of the nervous system,болезней нервной системы,21.0,False
+Osh city,KG-GO,2017,Diseases of the nervous system,болезней нервной системы,16.0,False
+Osh city,KG-GO,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh city,KG-GO,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh city,KG-GO,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh city,KG-GO,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh city,KG-GO,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh city,KG-GO,2021,Diseases of the circulatory system,болезней системы кровообращения,849.0,False
+Osh city,KG-GO,2020,Diseases of the circulatory system,болезней системы кровообращения,912.0,False
+Osh city,KG-GO,2019,Diseases of the circulatory system,болезней системы кровообращения,639.0,False
+Osh city,KG-GO,2018,Diseases of the circulatory system,болезней системы кровообращения,657.0,False
+Osh city,KG-GO,2017,Diseases of the circulatory system,болезней системы кровообращения,686.0,False
+Osh city,KG-GO,2021,Diseases of the respiratory system,болезней органов дыхания,52.0,False
+Osh city,KG-GO,2020,Diseases of the respiratory system,болезней органов дыхания,78.0,False
+Osh city,KG-GO,2019,Diseases of the respiratory system,болезней органов дыхания,62.0,False
+Osh city,KG-GO,2018,Diseases of the respiratory system,болезней органов дыхания,46.0,False
+Osh city,KG-GO,2017,Diseases of the respiratory system,болезней органов дыхания,62.0,False
+Osh city,KG-GO,2021,Diseases of the digestive system,болезней органов пищеварения,66.0,False
+Osh city,KG-GO,2020,Diseases of the digestive system,болезней органов пищеварения,59.0,False
+Osh city,KG-GO,2019,Diseases of the digestive system,болезней органов пищеварения,53.0,False
+Osh city,KG-GO,2018,Diseases of the digestive system,болезней органов пищеварения,69.0,False
+Osh city,KG-GO,2017,Diseases of the digestive system,болезней органов пищеварения,58.0,False
+Osh city,KG-GO,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Osh city,KG-GO,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Osh city,KG-GO,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Osh city,KG-GO,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Osh city,KG-GO,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Osh city,KG-GO,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,3.0,False
+Osh city,KG-GO,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Osh city,KG-GO,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Osh city,KG-GO,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,2.0,False
+Osh city,KG-GO,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,1.0,False
+Osh city,KG-GO,2021,Diseases of the genitourinary system,болезней мочеполовой системы,7.0,False
+Osh city,KG-GO,2020,Diseases of the genitourinary system,болезней мочеполовой системы,18.0,False
+Osh city,KG-GO,2019,Diseases of the genitourinary system,болезней мочеполовой системы,14.0,False
+Osh city,KG-GO,2018,Diseases of the genitourinary system,болезней мочеполовой системы,19.0,False
+Osh city,KG-GO,2017,Diseases of the genitourinary system,болезней мочеполовой системы,22.0,False
+Osh city,KG-GO,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",3.0,False
+Osh city,KG-GO,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",3.0,False
+Osh city,KG-GO,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",0.0,True
+Osh city,KG-GO,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",1.0,False
+Osh city,KG-GO,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",5.0,False
+Osh city,KG-GO,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",338.0,False
+Osh city,KG-GO,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",355.0,False
+Osh city,KG-GO,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",414.0,False
+Osh city,KG-GO,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",379.0,False
+Osh city,KG-GO,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",322.0,False
+Osh city,KG-GO,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",65.0,False
+Osh city,KG-GO,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",49.0,False
+Osh city,KG-GO,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",45.0,False
+Osh city,KG-GO,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",44.0,False
+Osh city,KG-GO,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",46.0,False
+Osh city,KG-GO,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",45.0,False
+Osh city,KG-GO,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",24.0,False
+Osh city,KG-GO,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",38.0,False
+Osh city,KG-GO,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",30.0,False
+Osh city,KG-GO,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",47.0,False
+Osh city,KG-GO,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",90.0,False
+Osh city,KG-GO,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",85.0,False
+Osh city,KG-GO,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",80.0,False
+Osh city,KG-GO,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",74.0,False
+Osh city,KG-GO,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",87.0,False
+Osh city,KG-GO,2021,COVID-19,COVID-19,90.0,False
+Osh city,KG-GO,2020,COVID-19,COVID-19,148.0,False
+Osh city,KG-GO,2019,COVID-19,COVID-19,0.0,True
+Osh city,KG-GO,2018,COVID-19,COVID-19,0.0,True
+Osh city,KG-GO,2017,COVID-19,COVID-19,0.0,True
+Osh,KG-O,2021,Death from all causes,Вcего умерших от всех причин,6179.0,False
+Osh,KG-O,2020,Death from all causes,Вcего умерших от всех причин,7273.0,False
+Osh,KG-O,2019,Death from all causes,Вcего умерших от всех причин,5841.0,False
+Osh,KG-O,2018,Death from all causes,Вcего умерших от всех причин,5749.0,False
+Osh,KG-O,2017,Death from all causes,Вcего умерших от всех причин,5880.0,False
+Osh,KG-O,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,103.0,False
+Osh,KG-O,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,113.0,False
+Osh,KG-O,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,150.0,False
+Osh,KG-O,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,173.0,False
+Osh,KG-O,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,175.0,False
+Osh,KG-O,2021,Neoplasms,новообразований,644.0,False
+Osh,KG-O,2020,Neoplasms,новообразований,716.0,False
+Osh,KG-O,2019,Neoplasms,новообразований,715.0,False
+Osh,KG-O,2018,Neoplasms,новообразований,677.0,False
+Osh,KG-O,2017,Neoplasms,новообразований,639.0,False
+Osh,KG-O,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",22.0,False
+Osh,KG-O,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",7.0,False
+Osh,KG-O,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",6.0,False
+Osh,KG-O,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",14.0,False
+Osh,KG-O,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",5.0,False
+Osh,KG-O,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",75.0,False
+Osh,KG-O,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",110.0,False
+Osh,KG-O,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",98.0,False
+Osh,KG-O,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",92.0,False
+Osh,KG-O,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",81.0,False
+Osh,KG-O,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,9.0,False
+Osh,KG-O,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,7.0,False
+Osh,KG-O,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,6.0,False
+Osh,KG-O,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,19.0,False
+Osh,KG-O,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,16.0,False
+Osh,KG-O,2021,Diseases of the nervous system,болезней нервной системы,99.0,False
+Osh,KG-O,2020,Diseases of the nervous system,болезней нервной системы,117.0,False
+Osh,KG-O,2019,Diseases of the nervous system,болезней нервной системы,98.0,False
+Osh,KG-O,2018,Diseases of the nervous system,болезней нервной системы,108.0,False
+Osh,KG-O,2017,Diseases of the nervous system,болезней нервной системы,129.0,False
+Osh,KG-O,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh,KG-O,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh,KG-O,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh,KG-O,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Osh,KG-O,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,1.0,False
+Osh,KG-O,2021,Diseases of the circulatory system,болезней системы кровообращения,3482.0,False
+Osh,KG-O,2020,Diseases of the circulatory system,болезней системы кровообращения,4206.0,False
+Osh,KG-O,2019,Diseases of the circulatory system,болезней системы кровообращения,3128.0,False
+Osh,KG-O,2018,Diseases of the circulatory system,болезней системы кровообращения,3045.0,False
+Osh,KG-O,2017,Diseases of the circulatory system,болезней системы кровообращения,3132.0,False
+Osh,KG-O,2021,Diseases of the respiratory system,болезней органов дыхания,400.0,False
+Osh,KG-O,2020,Diseases of the respiratory system,болезней органов дыхания,517.0,False
+Osh,KG-O,2019,Diseases of the respiratory system,болезней органов дыхания,441.0,False
+Osh,KG-O,2018,Diseases of the respiratory system,болезней органов дыхания,409.0,False
+Osh,KG-O,2017,Diseases of the respiratory system,болезней органов дыхания,454.0,False
+Osh,KG-O,2021,Diseases of the digestive system,болезней органов пищеварения,316.0,False
+Osh,KG-O,2020,Diseases of the digestive system,болезней органов пищеварения,315.0,False
+Osh,KG-O,2019,Diseases of the digestive system,болезней органов пищеварения,355.0,False
+Osh,KG-O,2018,Diseases of the digestive system,болезней органов пищеварения,364.0,False
+Osh,KG-O,2017,Diseases of the digestive system,болезней органов пищеварения,376.0,False
+Osh,KG-O,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,4.0,False
+Osh,KG-O,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Osh,KG-O,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,4.0,False
+Osh,KG-O,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Osh,KG-O,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,3.0,False
+Osh,KG-O,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,10.0,False
+Osh,KG-O,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,15.0,False
+Osh,KG-O,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,25.0,False
+Osh,KG-O,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,29.0,False
+Osh,KG-O,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,31.0,False
+Osh,KG-O,2021,Diseases of the genitourinary system,болезней мочеполовой системы,102.0,False
+Osh,KG-O,2020,Diseases of the genitourinary system,болезней мочеполовой системы,102.0,False
+Osh,KG-O,2019,Diseases of the genitourinary system,болезней мочеполовой системы,88.0,False
+Osh,KG-O,2018,Diseases of the genitourinary system,болезней мочеполовой системы,98.0,False
+Osh,KG-O,2017,Diseases of the genitourinary system,болезней мочеполовой системы,92.0,False
+Osh,KG-O,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",7.0,False
+Osh,KG-O,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",8.0,False
+Osh,KG-O,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",9.0,False
+Osh,KG-O,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",7.0,False
+Osh,KG-O,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",9.0,False
+Osh,KG-O,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",71.0,False
+Osh,KG-O,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",101.0,False
+Osh,KG-O,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",69.0,False
+Osh,KG-O,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",89.0,False
+Osh,KG-O,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",71.0,False
+Osh,KG-O,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",92.0,False
+Osh,KG-O,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",60.0,False
+Osh,KG-O,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",76.0,False
+Osh,KG-O,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",73.0,False
+Osh,KG-O,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",82.0,False
+Osh,KG-O,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",126.0,False
+Osh,KG-O,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",131.0,False
+Osh,KG-O,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",130.0,False
+Osh,KG-O,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",131.0,False
+Osh,KG-O,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",133.0,False
+Osh,KG-O,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",436.0,False
+Osh,KG-O,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",346.0,False
+Osh,KG-O,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",443.0,False
+Osh,KG-O,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",420.0,False
+Osh,KG-O,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",451.0,False
+Osh,KG-O,2021,COVID-19,COVID-19,181.0,False
+Osh,KG-O,2020,COVID-19,COVID-19,400.0,False
+Osh,KG-O,2019,COVID-19,COVID-19,0.0,True
+Osh,KG-O,2018,COVID-19,COVID-19,0.0,True
+Osh,KG-O,2017,COVID-19,COVID-19,0.0,True
+Talas,KG-T,2021,Death from all causes,Вcего умерших от всех причин,1636.0,False
+Talas,KG-T,2020,Death from all causes,Вcего умерших от всех причин,1813.0,False
+Talas,KG-T,2019,Death from all causes,Вcего умерших от всех причин,1432.0,False
+Talas,KG-T,2018,Death from all causes,Вcего умерших от всех причин,1377.0,False
+Talas,KG-T,2017,Death from all causes,Вcего умерших от всех причин,1394.0,False
+Talas,KG-T,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,4.0,False
+Talas,KG-T,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,29.0,False
+Talas,KG-T,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,21.0,False
+Talas,KG-T,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,21.0,False
+Talas,KG-T,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,23.0,False
+Talas,KG-T,2021,Neoplasms,новообразований,142.0,False
+Talas,KG-T,2020,Neoplasms,новообразований,203.0,False
+Talas,KG-T,2019,Neoplasms,новообразований,162.0,False
+Talas,KG-T,2018,Neoplasms,новообразований,156.0,False
+Talas,KG-T,2017,Neoplasms,новообразований,161.0,False
+Talas,KG-T,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Talas,KG-T,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Talas,KG-T,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",0.0,True
+Talas,KG-T,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Talas,KG-T,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",1.0,False
+Talas,KG-T,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",11.0,False
+Talas,KG-T,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",16.0,False
+Talas,KG-T,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",12.0,False
+Talas,KG-T,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",10.0,False
+Talas,KG-T,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",9.0,False
+Talas,KG-T,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,0.0,True
+Talas,KG-T,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Talas,KG-T,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,0.0,True
+Talas,KG-T,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,2.0,False
+Talas,KG-T,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,5.0,False
+Talas,KG-T,2021,Diseases of the nervous system,болезней нервной системы,15.0,False
+Talas,KG-T,2020,Diseases of the nervous system,болезней нервной системы,16.0,False
+Talas,KG-T,2019,Diseases of the nervous system,болезней нервной системы,17.0,False
+Talas,KG-T,2018,Diseases of the nervous system,болезней нервной системы,24.0,False
+Talas,KG-T,2017,Diseases of the nervous system,болезней нервной системы,10.0,False
+Talas,KG-T,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Talas,KG-T,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Talas,KG-T,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Talas,KG-T,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Talas,KG-T,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Talas,KG-T,2021,Diseases of the circulatory system,болезней системы кровообращения,948.0,False
+Talas,KG-T,2020,Diseases of the circulatory system,болезней системы кровообращения,913.0,False
+Talas,KG-T,2019,Diseases of the circulatory system,болезней системы кровообращения,796.0,False
+Talas,KG-T,2018,Diseases of the circulatory system,болезней системы кровообращения,683.0,False
+Talas,KG-T,2017,Diseases of the circulatory system,болезней системы кровообращения,776.0,False
+Talas,KG-T,2021,Diseases of the respiratory system,болезней органов дыхания,58.0,False
+Talas,KG-T,2020,Diseases of the respiratory system,болезней органов дыхания,129.0,False
+Talas,KG-T,2019,Diseases of the respiratory system,болезней органов дыхания,65.0,False
+Talas,KG-T,2018,Diseases of the respiratory system,болезней органов дыхания,84.0,False
+Talas,KG-T,2017,Diseases of the respiratory system,болезней органов дыхания,78.0,False
+Talas,KG-T,2021,Diseases of the digestive system,болезней органов пищеварения,54.0,False
+Talas,KG-T,2020,Diseases of the digestive system,болезней органов пищеварения,82.0,False
+Talas,KG-T,2019,Diseases of the digestive system,болезней органов пищеварения,56.0,False
+Talas,KG-T,2018,Diseases of the digestive system,болезней органов пищеварения,71.0,False
+Talas,KG-T,2017,Diseases of the digestive system,болезней органов пищеварения,80.0,False
+Talas,KG-T,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Talas,KG-T,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Talas,KG-T,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Talas,KG-T,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Talas,KG-T,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,0.0,True
+Talas,KG-T,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,9.0,False
+Talas,KG-T,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,4.0,False
+Talas,KG-T,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,1.0,False
+Talas,KG-T,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,0.0,True
+Talas,KG-T,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,5.0,False
+Talas,KG-T,2021,Diseases of the genitourinary system,болезней мочеполовой системы,10.0,False
+Talas,KG-T,2020,Diseases of the genitourinary system,болезней мочеполовой системы,21.0,False
+Talas,KG-T,2019,Diseases of the genitourinary system,болезней мочеполовой системы,14.0,False
+Talas,KG-T,2018,Diseases of the genitourinary system,болезней мочеполовой системы,28.0,False
+Talas,KG-T,2017,Diseases of the genitourinary system,болезней мочеполовой системы,25.0,False
+Talas,KG-T,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",2.0,False
+Talas,KG-T,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",4.0,False
+Talas,KG-T,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",1.0,False
+Talas,KG-T,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",0.0,True
+Talas,KG-T,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",0.0,True
+Talas,KG-T,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",63.0,False
+Talas,KG-T,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",98.0,False
+Talas,KG-T,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",71.0,False
+Talas,KG-T,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",83.0,False
+Talas,KG-T,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",63.0,False
+Talas,KG-T,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",35.0,False
+Talas,KG-T,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",26.0,False
+Talas,KG-T,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",18.0,False
+Talas,KG-T,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",23.0,False
+Talas,KG-T,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",16.0,False
+Talas,KG-T,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",77.0,False
+Talas,KG-T,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",55.0,False
+Talas,KG-T,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",86.0,False
+Talas,KG-T,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",61.0,False
+Talas,KG-T,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",46.0,False
+Talas,KG-T,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",115.0,False
+Talas,KG-T,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",97.0,False
+Talas,KG-T,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",111.0,False
+Talas,KG-T,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",129.0,False
+Talas,KG-T,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",96.0,False
+Talas,KG-T,2021,COVID-19,COVID-19,91.0,False
+Talas,KG-T,2020,COVID-19,COVID-19,118.0,False
+Talas,KG-T,2019,COVID-19,COVID-19,0.0,True
+Talas,KG-T,2018,COVID-19,COVID-19,0.0,True
+Talas,KG-T,2017,COVID-19,COVID-19,0.0,True
+Issyk-Kul,KG-Y,2021,Death from all causes,Вcего умерших от всех причин,3911.0,False
+Issyk-Kul,KG-Y,2020,Death from all causes,Вcего умерших от всех причин,3860.0,False
+Issyk-Kul,KG-Y,2019,Death from all causes,Вcего умерших от всех причин,3259.0,False
+Issyk-Kul,KG-Y,2018,Death from all causes,Вcего умерших от всех причин,3206.0,False
+Issyk-Kul,KG-Y,2017,Death from all causes,Вcего умерших от всех причин,3245.0,False
+Issyk-Kul,KG-Y,2021,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,29.0,False
+Issyk-Kul,KG-Y,2020,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,44.0,False
+Issyk-Kul,KG-Y,2019,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,45.0,False
+Issyk-Kul,KG-Y,2018,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,44.0,False
+Issyk-Kul,KG-Y,2017,Certain infectious and parasitic diseases,некоторых инфекционных и паразитарных болезней,45.0,False
+Issyk-Kul,KG-Y,2021,Neoplasms,новообразований,415.0,False
+Issyk-Kul,KG-Y,2020,Neoplasms,новообразований,427.0,False
+Issyk-Kul,KG-Y,2019,Neoplasms,новообразований,431.0,False
+Issyk-Kul,KG-Y,2018,Neoplasms,новообразований,440.0,False
+Issyk-Kul,KG-Y,2017,Neoplasms,новообразований,388.0,False
+Issyk-Kul,KG-Y,2021,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",4.0,False
+Issyk-Kul,KG-Y,2020,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Issyk-Kul,KG-Y,2019,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",6.0,False
+Issyk-Kul,KG-Y,2018,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",2.0,False
+Issyk-Kul,KG-Y,2017,Diseases of blood and blood-forming organs and certain diorders involving the immune mechanism,"болезней крови, кроветворных органов и отдельных нарушений, вовлекающих иммунный механизм",0.0,True
+Issyk-Kul,KG-Y,2021,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",42.0,False
+Issyk-Kul,KG-Y,2020,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",77.0,False
+Issyk-Kul,KG-Y,2019,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",48.0,False
+Issyk-Kul,KG-Y,2018,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",65.0,False
+Issyk-Kul,KG-Y,2017,"Endocrine, nutritional and metabolic diseases","болезней эндокринной системы, расстройства питания и нарушения обмена веществ",52.0,False
+Issyk-Kul,KG-Y,2021,Mental and behavioural disorders,психических расстройств и расстройств поведения,4.0,False
+Issyk-Kul,KG-Y,2020,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Issyk-Kul,KG-Y,2019,Mental and behavioural disorders,психических расстройств и расстройств поведения,1.0,False
+Issyk-Kul,KG-Y,2018,Mental and behavioural disorders,психических расстройств и расстройств поведения,7.0,False
+Issyk-Kul,KG-Y,2017,Mental and behavioural disorders,психических расстройств и расстройств поведения,4.0,False
+Issyk-Kul,KG-Y,2021,Diseases of the nervous system,болезней нервной системы,39.0,False
+Issyk-Kul,KG-Y,2020,Diseases of the nervous system,болезней нервной системы,46.0,False
+Issyk-Kul,KG-Y,2019,Diseases of the nervous system,болезней нервной системы,58.0,False
+Issyk-Kul,KG-Y,2018,Diseases of the nervous system,болезней нервной системы,60.0,False
+Issyk-Kul,KG-Y,2017,Diseases of the nervous system,болезней нервной системы,60.0,False
+Issyk-Kul,KG-Y,2021,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Issyk-Kul,KG-Y,2020,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Issyk-Kul,KG-Y,2019,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Issyk-Kul,KG-Y,2018,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Issyk-Kul,KG-Y,2017,Diseases of the ear and mastoid process,болезней уха и сосцевидного отростка,0.0,True
+Issyk-Kul,KG-Y,2021,Diseases of the circulatory system,болезней системы кровообращения,1805.0,False
+Issyk-Kul,KG-Y,2020,Diseases of the circulatory system,болезней системы кровообращения,1881.0,False
+Issyk-Kul,KG-Y,2019,Diseases of the circulatory system,болезней системы кровообращения,1493.0,False
+Issyk-Kul,KG-Y,2018,Diseases of the circulatory system,болезней системы кровообращения,1469.0,False
+Issyk-Kul,KG-Y,2017,Diseases of the circulatory system,болезней системы кровообращения,1564.0,False
+Issyk-Kul,KG-Y,2021,Diseases of the respiratory system,болезней органов дыхания,227.0,False
+Issyk-Kul,KG-Y,2020,Diseases of the respiratory system,болезней органов дыхания,314.0,False
+Issyk-Kul,KG-Y,2019,Diseases of the respiratory system,болезней органов дыхания,243.0,False
+Issyk-Kul,KG-Y,2018,Diseases of the respiratory system,болезней органов дыхания,229.0,False
+Issyk-Kul,KG-Y,2017,Diseases of the respiratory system,болезней органов дыхания,246.0,False
+Issyk-Kul,KG-Y,2021,Diseases of the digestive system,болезней органов пищеварения,208.0,False
+Issyk-Kul,KG-Y,2020,Diseases of the digestive system,болезней органов пищеварения,221.0,False
+Issyk-Kul,KG-Y,2019,Diseases of the digestive system,болезней органов пищеварения,232.0,False
+Issyk-Kul,KG-Y,2018,Diseases of the digestive system,болезней органов пищеварения,193.0,False
+Issyk-Kul,KG-Y,2017,Diseases of the digestive system,болезней органов пищеварения,184.0,False
+Issyk-Kul,KG-Y,2021,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Issyk-Kul,KG-Y,2020,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,2.0,False
+Issyk-Kul,KG-Y,2019,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Issyk-Kul,KG-Y,2018,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,1.0,False
+Issyk-Kul,KG-Y,2017,Diseases of the skin and subcutaneous tissue,болезней кожи и подкожной клетчатки,3.0,False
+Issyk-Kul,KG-Y,2021,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,11.0,False
+Issyk-Kul,KG-Y,2020,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,6.0,False
+Issyk-Kul,KG-Y,2019,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,9.0,False
+Issyk-Kul,KG-Y,2018,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,5.0,False
+Issyk-Kul,KG-Y,2017,Diseases of the musculoskeletal system and connective tissue,болезней костно-мышечной системы и соединительной ткани,9.0,False
+Issyk-Kul,KG-Y,2021,Diseases of the genitourinary system,болезней мочеполовой системы,42.0,False
+Issyk-Kul,KG-Y,2020,Diseases of the genitourinary system,болезней мочеполовой системы,35.0,False
+Issyk-Kul,KG-Y,2019,Diseases of the genitourinary system,болезней мочеполовой системы,42.0,False
+Issyk-Kul,KG-Y,2018,Diseases of the genitourinary system,болезней мочеполовой системы,42.0,False
+Issyk-Kul,KG-Y,2017,Diseases of the genitourinary system,болезней мочеполовой системы,36.0,False
+Issyk-Kul,KG-Y,2021,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",9.0,False
+Issyk-Kul,KG-Y,2020,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",9.0,False
+Issyk-Kul,KG-Y,2019,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",3.0,False
+Issyk-Kul,KG-Y,2018,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",8.0,False
+Issyk-Kul,KG-Y,2017,"Pregnancy, childbirth and the puerperium","беременности, родов и послеродового периода",4.0,False
+Issyk-Kul,KG-Y,2021,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",168.0,False
+Issyk-Kul,KG-Y,2020,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",94.0,False
+Issyk-Kul,KG-Y,2019,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",112.0,False
+Issyk-Kul,KG-Y,2018,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",89.0,False
+Issyk-Kul,KG-Y,2017,Certain conditions originating in the perinatal period,"отдельных состояний, возникающих в перинатальном периоде",100.0,False
+Issyk-Kul,KG-Y,2021,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",41.0,False
+Issyk-Kul,KG-Y,2020,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",30.0,False
+Issyk-Kul,KG-Y,2019,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",39.0,False
+Issyk-Kul,KG-Y,2018,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",32.0,False
+Issyk-Kul,KG-Y,2017,"Congenital malformations, deformations and chromosomal abnormalities","врожденных аномалий (пороков развития), деформаций и хромосомных нарушений",26.0,False
+Issyk-Kul,KG-Y,2021,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",93.0,False
+Issyk-Kul,KG-Y,2020,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",59.0,False
+Issyk-Kul,KG-Y,2019,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",58.0,False
+Issyk-Kul,KG-Y,2018,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",84.0,False
+Issyk-Kul,KG-Y,2017,"Symptoms, signs and abnormal clinicaland laboratory findings, not elsewhere classified","симптомов, признаков и отклонений от норм, выявленных при клинических и лабораторных исследованиях, не классифицированных в других рубриках",63.0,False
+Issyk-Kul,KG-Y,2021,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",455.0,False
+Issyk-Kul,KG-Y,2020,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",407.0,False
+Issyk-Kul,KG-Y,2019,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",438.0,False
+Issyk-Kul,KG-Y,2018,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",436.0,False
+Issyk-Kul,KG-Y,2017,"Injury, poisoning and certain other consequences of external causes","травм, отравлений и некоторых других последствий воздействия внешних причин",461.0,False
+Issyk-Kul,KG-Y,2021,COVID-19,COVID-19,317.0,False
+Issyk-Kul,KG-Y,2020,COVID-19,COVID-19,205.0,False
+Issyk-Kul,KG-Y,2019,COVID-19,COVID-19,0.0,True
+Issyk-Kul,KG-Y,2018,COVID-19,COVID-19,0.0,True
+Issyk-Kul,KG-Y,2017,COVID-19,COVID-19,0.0,True

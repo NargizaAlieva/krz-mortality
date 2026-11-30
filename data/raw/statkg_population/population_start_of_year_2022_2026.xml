@@ -1,0 +1,268 @@
+This XML file does not appear to have any style information associated with it. The document tree is shown below.
+<response>
+<data type="list">
+<object type="hash">
+<pk type="integer">147546</pk>
+<priority type="integer">1</priority>
+<title_en>Batken Region</title_en>
+<title_kg>Баткен облусу</title_kg>
+<title_ru>Баткенская область</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">605.3</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">594.7</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">583.4</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">570.9</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">559.5</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147547</pk>
+<priority type="integer">2</priority>
+<title_en>Jalal-Abad Region</title_en>
+<title_kg>Жалал-Абад облусу</title_kg>
+<title_ru>Джалал-Абадская область</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">1379.9</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">1358.5</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">1335.8</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">1311.0</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">1288.4</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147548</pk>
+<priority type="integer">3</priority>
+<title_en>Issyk-Kul Region</title_en>
+<title_kg>Ысык-Көл облусу</title_kg>
+<title_ru>Иссык-Кульская область</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">554.3</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">549.8</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">544.4</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">538.4</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">533.8</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147549</pk>
+<priority type="integer">4</priority>
+<title_en>Naryn Region</title_en>
+<title_kg>Нарын облусу</title_kg>
+<title_ru>Нарынская область</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">316.2</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">314.9</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">312.1</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">308.4</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">306.5</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147550</pk>
+<priority type="integer">5</priority>
+<title_en>Osh Region</title_en>
+<title_kg>Ош облусу</title_kg>
+<title_ru>Ошская область</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">1438.5</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">1416.7</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">1393.6</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">1460.4</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">1435.5</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147551</pk>
+<priority type="integer">6</priority>
+<title_en>Talas Region</title_en>
+<title_kg>Талас облусу</title_kg>
+<title_ru>Таласская область</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">282.9</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">280.5</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">277.1</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">273.5</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">270.3</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147552</pk>
+<priority type="integer">7</priority>
+<title_en>Chui Region</title_en>
+<title_kg>Чүй облусу</title_kg>
+<title_ru>Чуйская область</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">983.7</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">971.3</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">957.6</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">1068.7</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">1054.5</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147553</pk>
+<priority type="integer">8</priority>
+<title_en>Bishkek City</title_en>
+<title_kg>Бишкек ш.</title_kg>
+<title_ru>г.Бишкек</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">1358.6</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">1321.9</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">1294.8</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">1145.0</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">1113.8</value>
+</object>
+</values>
+</object>
+<object type="hash">
+<pk type="integer">147554</pk>
+<priority type="integer">9</priority>
+<title_en>Osh City</title_en>
+<title_kg>Ош ш.</title_kg>
+<title_ru>г.Ош</title_ru>
+<values type="list">
+<object type="hash">
+<key type="integer">2026</key>
+<value type="float">484.9</value>
+</object>
+<object type="hash">
+<key type="integer">2025</key>
+<value type="float">473.5</value>
+</object>
+<object type="hash">
+<key type="integer">2024</key>
+<value type="float">463.1</value>
+</object>
+<object type="hash">
+<key type="integer">2023</key>
+<value type="float">361.3</value>
+</object>
+<object type="hash">
+<key type="integer">2022</key>
+<value type="float">350.6</value>
+</object>
+</values>
+</object>
+</data>
+<title>Resident population as of the beginning of the year</title>
+<units>thous. people</units>
+</response>

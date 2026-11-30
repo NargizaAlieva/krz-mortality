@@ -1,0 +1,7 @@
+method,needs,seconds_per_fold,interval_step_ms_per_fold,extra_memory_MB,stored_calibration_scores
+Gaussian (OOB residual SD),RF fit + OOB,0.5817,,,
+Quantile regression forest,RF fit + leaf weights,1.1526,,2.0486,
+Gradient-boosting quantile regression,2 extra boosted models per alpha,1.0578,,,
+Split conformal,RF fit + stored residuals,0.5821,0.3889,,all past OOS residuals
+CQR (conformalised QRF),QRF + stored scores,1.153,0.4094,2.0486,all past OOS scores
+Proposed: N-ACI,QRF + stored scores + 1 scalar update,1.153,0.4142,2.0486,all past OOS scores + alpha_T

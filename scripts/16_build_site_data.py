@@ -145,6 +145,39 @@ for d in D["districts"]:
     d["shap_pred"], d["shap_obs"] = r(z.prediction), r(z.observed)
 D["shap_rayon_base"] = r(s12.base.iloc[0])
 
+# yearly map layers (district_panel: Nacstatkom yearbooks): infant mortality, birth rate, population
+for d in D["districts"]:
+    q = dp[dp.territory == d["ru"]].set_index("year")
+    d["imr_ts"] = [r(q.imr.get(y)) for y in D["rayon_years"]]
+    d["cbr_ts"] = [r(q.cbr.get(y)) for y in D["rayon_years"]]
+    d["pop_ts"] = [r(q.pop_thous.get(y)) for y in D["rayon_years"]]
+
+
+def nice_breaks(v, n=7):
+    """n-1 class breaks at the quantiles of all rayon-years, rounded to 2 significant digits (fixed across years)."""
+    qs = np.quantile(np.asarray(v, float), [i / n for i in range(1, n)])
+    return [float(f"{x:.2g}") for x in qs]
+
+
+D["map_breaks"] = {"sdr": [700, 800, 900, 1000, 1100, 1200], "imr": nice_breaks(dp.imr), "cbr": nice_breaks(dp.cbr),
+                   "pop": nice_breaks(dp.pop_thous)}
+
+# causes of death by oblast (Nacstatkom yearbooks, crude rates): share of each ICD class in all deaths
+yc = pd.read_csv(C / "yb_cause_rates_region.csv")
+OC = {"circ": "Diseases of the circulatory system", "neo": "Neoplasms", "resp": "Diseases of the respiratory system",
+      "inj": "Injury, poisoning and other consequences of external causes", "dig": "Diseases of the digestive system",
+      "inf": "Certain infectious and parasitic diseases", "ill": "Symptoms, signs and abnormal findings, not elsewhere classified (ill-defined)",
+      "covid": "COVID-19"}
+tot = yc[yc.cause_class_en == "All causes"].set_index(["region", "year"]).rate_per_100k
+D["obl_years"] = sorted(int(y) for y in yc.year.unique())
+D["obl_causes"] = {}
+for reg, g in yc[yc.region != "Kyrgyz Republic"].groupby("region"):
+    gi = g.set_index(["cause_class_en", "year"]).rate_per_100k
+    D["obl_causes"][reg] = {k2: [dict(share=r(gi.get((c2, y), np.nan) / tot[(reg, y)] * 100), rate=r(gi.get((c2, y), np.nan)))
+                                 for y in D["obl_years"]] for k2, c2 in OC.items()}
+kr = yc[yc.region == "Kyrgyz Republic"].set_index(["cause_class_en", "year"]).rate_per_100k
+D["obl_kgz"] = {k2: [r(kr.get((c2, y), np.nan) / tot[("Kyrgyz Republic", y)] * 100) for y in D["obl_years"]] for k2, c2 in OC.items()}
+
 # what explains rayon differences (T3_06, T3_07), spread between rayons (T3_05)
 cf = pd.read_csv(T / "T3_06_spatial_regression_coefficients.csv")
 cf = cf[cf["sample"].isin(["SDR 2016-2019", "SDR 2022-2023"]) & (cf.term != "const")]

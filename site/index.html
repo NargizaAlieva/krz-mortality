@@ -143,6 +143,11 @@ select{font:600 16px "Golos Text",sans-serif;color:var(--ink);background:var(--b
 .rhead{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;margin-bottom:6px}
 .rhead b{font:700 26px Unbounded,sans-serif;letter-spacing:-.03em}
 .map path.sel{stroke:#fff;stroke-width:3}
+.mapyr{display:flex;align-items:center;gap:12px;margin:4px 0 10px;max-width:560px}
+.mapyr button{flex:none;width:46px;height:46px;border-radius:50%;border:0;background:var(--red);color:#fff;font-size:17px;cursor:pointer}
+.mapyr input{flex:1}
+.mapyr b{flex:none;font:700 26px Unbounded,sans-serif;letter-spacing:-.03em;min-width:3.2em}
+.mapyr[hidden],.ctrl[hidden]{display:none}
 .wf .row{grid-template-columns:minmax(0,12em) minmax(0,1fr) auto}
 @media(max-width:600px){.wf .row{grid-template-columns:minmax(0,8em) minmax(0,1fr) auto}}
 .simL{display:flex;flex-direction:column}.simL .fig{flex:1;min-height:360px}
@@ -229,11 +234,17 @@ select{font:600 16px "Golos Text",sans-serif;color:var(--ink);background:var(--b
   <span class="kicker" data-t="k5"></span><h2 data-t="distH"></h2><p class="intro" data-t="distLead"></p>
   <div class="night">
     <div class="ctrl" id="mapBtns"></div>
+    <div class="mapyr" id="mapYrRow"><button id="mapPlay" type="button"></button><input type="range" id="mapYear" min="2016" max="2025" step="1"><b id="mapYearV"></b></div>
+    <div class="ctrl" id="lisaBtns"></div>
     <div class="grid2 w" style="margin-top:8px">
       <div><div class="fig mapfig"><svg id="map" class="map" role="img"></svg></div><div class="legend" id="mapLegend"></div></div>
       <div><h3 data-t="oblH"></h3><div class="rows obl" id="oblasts"></div><p class="note" data-t="oblNote"></p></div>
     </div>
   </div>
+  <div class="plate" style="margin-top:20px"><h3 data-t="ocH"></h3><p class="note" style="margin-top:0" data-t="ocLead"></p><div class="ctrl" id="ocBtns"></div>
+    <div class="mapyr"><button id="ocPlay" type="button"></button><input type="range" id="ocYear" min="2016" max="2025" step="1"><b id="ocYearV"></b></div>
+    <div class="grid2 w"><div><div class="fig mapfig"><svg id="ocMap" class="map" role="img"></svg></div><div class="legend" id="ocLeg"></div></div>
+      <div><div class="rows" id="ocRows"></div><p class="note" data-t="ocNote"></p></div></div></div>
   <div class="grid2 w" id="rayon">
     <div class="plate"><h3 data-t="rcH"></h3><label for="raySel" class="note" style="display:block;margin:0 0 6px" data-t="rcPick"></label><select id="raySel"></select>
       <div class="rhead" id="rayHead"></div><div class="fig short"><svg id="rayChart" role="img"></svg></div><div class="legend" id="rayLeg"></div><p class="note" id="rayNote"></p></div>
@@ -250,7 +261,7 @@ select{font:600 16px "Golos Text",sans-serif;color:var(--ink);background:var(--b
   <div class="orn" aria-hidden="true"></div>
   <span class="kicker" data-t="k6"></span><h2 data-t="fcH"></h2><p class="intro" data-t="fcLead"></p>
   <div class="grid2 w">
-    <div class="plate"><div class="ctrl" id="tgtBtns"></div><div class="ctrl" id="hBtns"></div><div class="fig"><svg id="fcChart" role="img"></svg></div></div>
+    <div class="plate"><div class="ctrl" id="tgtBtns"></div><div class="ctrl" id="hBtns"></div><div class="ctrl" id="fcModBtns"></div><div class="fig"><svg id="fcChart" role="img"></svg></div><div class="legend" id="fcLeg"></div><h3 style="margin-top:16px" data-t="fcErrH"></h3><div class="chips" id="fcErr"></div><p class="note" data-t="fcHow"></p></div>
     <div class="plate"><h3 data-t="mtH"></h3><div class="rows" id="board"></div><p class="note" data-t="mtNote"></p><h3 style="margin-top:18px" data-t="nextH"></h3><div class="chips" id="nextFc"></div></div>
   </div>
   <div class="plate" style="margin-top:20px"><h3 data-t="abH"></h3><p class="note" style="margin-top:0" data-t="abLead"></p><div class="rows wf" id="abRows"></div><div class="legend" id="abLeg"></div><p class="note" id="abNote"></p></div>
@@ -356,6 +367,13 @@ en: {logo: "Mortality Atlas", n1: "Causes", n2: "People", n4: "Neighbours", n6: 
  mP1: "2016–2019", mP2: "2022–2023", mCh: "Change", mLisa: "Clusters", hh: "High–high cluster", ll: "Low–low cluster", lh: "Low among high", hl: "High among low", ns: "Not significant",
  oblH: "Oblasts and cities, 2016–2019", oblNote: "Per 100,000, age-standardised. Bishkek has the lowest rate; Naryn the highest.",
  moranH: "Do neighbouring rayons look alike? (Moran's I by year)", spH: "What explains the differences between rayons?", spText: "Rayons farther from Bishkek and more densely populated have lower mortality. Spatial models, which also account for the neighbours, fit slightly better than ordinary regression and remove the leftover clustering. After COVID (2022–2023) none of the factors is significant any more.",
+ mSdr: "Death rate", mImr: "Infant mortality", mCbr: "Birth rate", mPop: "Population", play: "Play the years", pause: "Pause",
+ uSdr: "deaths per 100,000, age-standardised", uImr: "infant deaths per 1,000 live births", uCbr: "births per 1,000 people", uPop: "thousand people",
+ hatchL: "boundaries changed in 2024 (old outline)", clickCard: "Click for the rayon card",
+ ocH: "What people die of in each oblast", ocLead: "The share of all deaths caused by each class of diseases, by oblast and city. National Statistical Committee yearbooks, 2016–2025.",
+ ocNote: "Shares come from crude rates, which are not age-standardised. Where the population is younger, there are fewer deaths from diseases of old age, so other causes take a larger share. Compare shares, not death levels, between oblasts. Bishkek and Osh cities are shown as circles.",
+ oc: {circ: "Circulatory", neo: "Cancers", resp: "Respiratory", inj: "Injuries & poisoning", dig: "Digestive", inf: "Infections", ill: "Ill-defined", covid: "COVID-19"},
+ ocTip: (sh, ra) => `${sh}% of deaths · ${ra} per 100,000 (crude)`, kgzAll: "Kyrgyzstan",
  rcH: "Rayon card", rcPick: "Choose a rayon or click it on the map", rcNow: (y) => `per 100,000 in ${y}`,
  rReg: "Registered", rPers: "Forecast: same as last year", rRf: "Forecast: Random Forest with neighbours",
  rNote: (p, m) => `One-year-ahead test forecasts (2019 and 2022–2025). Across all rayons the simple "same as last year" forecast was more accurate (average error ${p}) than the models (${m}): yearly changes in a rayon are mostly random.`,
@@ -372,6 +390,9 @@ en: {logo: "Mortality Atlas", n1: "Causes", n2: "People", n4: "Neighbours", n6: 
  abNote: "Three years ahead: most of the signal is still in mortality's own trend. Factors help tree models for heart disease and all causes, but not for stroke, and they never help linear regression. One reason: physicians, beds and health spending series stop in 2014.",
 
  fcH: "Can we see the next few years?", fcLead: "Five models were trained on 51 countries of the WHO European Region, 2000–2022, using only data available at the time of each forecast. Three years ahead, Random Forest and XGBoost cut the error by more than a third.",
+ fcErrH: "How far each forecast missed for Kyrgyzstan", fArrow: "Model forecast", fNaive: "Naive: same as at the start", fMiss: "Miss", fFuture: "Forecast from 2022",
+ fcHow: "Each arrow is one forecast. It starts at the value known when the forecast was made (1 or 3 years earlier) and ends where the model expected the rate to be; the red line is the miss. The grey dashed line is the naive forecast 'same as at the start'. The dashed arrow on the right is the forecast from 2022. Grey band: COVID years.",
+ fcErrChip: (e) => `${e}% of the registered value`,
  tIhd: "Heart disease", tCvd: "Stroke", tAllc: "All causes", h1b: "1 year ahead", h3b: "3 years ahead", actual: "Registered",
  persistence: "Naive (no change)", drift: "Trend", linear: "Linear regression", random_forest: "Random Forest", xgboost: "XGBoost",
  mtH: "Average error, 51 countries, 2018–2019", mtNote: "Per 100,000. Shorter is better. In 2020–2022 no model beat the naive forecast: nothing in past data foreshadowed COVID.",
@@ -442,6 +463,13 @@ ru: {logo: "Атлас смертности", n1: "Причины", n2: "Люд�
  mP1: "2016–2019", mP2: "2022–2023", mCh: "Изменение", mLisa: "Кластеры", hh: "Кластер высоких", ll: "Кластер низких", lh: "Низкий среди высоких", hl: "Высокий среди низких", ns: "Незначимо",
  oblH: "Области и города, 2016–2019", oblNote: "На 100 000, стандартизованно. Самая низкая смертность в Бишкеке, самая высокая в Нарынской области.",
  moranH: "Похожи ли соседние районы? (индекс Морана по годам)", spH: "Чем объясняются различия между районами?", spText: "В районах дальше от Бишкека и с более плотным населением смертность ниже. Пространственные модели, которые учитывают и соседей, подходят немного лучше обычной регрессии и убирают остаточную кластеризацию. После COVID (2022–2023) ни один фактор уже не значим.",
+ mSdr: "Смертность", mImr: "Младенческая смертность", mCbr: "Рождаемость", mPop: "Население", play: "Проиграть годы", pause: "Пауза",
+ uSdr: "смертей на 100 000, стандартизованно", uImr: "умерших младенцев на 1 000 родившихся", uCbr: "рождений на 1 000 человек", uPop: "тыс. человек",
+ hatchL: "границы изменены в 2024 году (старый контур)", clickCard: "Нажмите, чтобы открыть карточку района",
+ ocH: "От чего умирают в областях", ocLead: "Доля каждого класса болезней среди всех смертей, по областям и городам. Статистические ежегодники Нацстаткома, 2016–2025.",
+ ocNote: "Доли рассчитаны по нестандартизованным коэффициентам. Где население моложе, меньше смертей от болезней пожилого возраста, и доля остальных причин выше. Между областями сравнивайте доли, а не уровни смертности. Бишкек и Ош показаны кругами.",
+ oc: {circ: "Кровообращение", neo: "Новообразования", resp: "Органы дыхания", inj: "Травмы и отравления", dig: "Пищеварение", inf: "Инфекции", ill: "Неточно обозначенные", covid: "COVID-19"},
+ ocTip: (sh, ra) => `${sh}% смертей · ${ra} на 100 000 (без стандартизации)`, kgzAll: "Кыргызстан",
  rcH: "Карточка района", rcPick: "Выберите район или нажмите на него на карте", rcNow: (y) => `на 100 000 в ${y} году`,
  rReg: "Зарегистрировано", rPers: "Прогноз: как в прошлом году", rRf: "Прогноз: Random Forest с соседями",
  rNote: (p, m) => `Проверочные прогнозы на 1 год (2019 и 2022–2025). По всем районам простой прогноз «как в прошлом году» оказался точнее (средняя ошибка ${p}), чем модели (${m}): годовые изменения в районе в основном случайны.`,
@@ -458,6 +486,9 @@ ru: {logo: "Атлас смертности", n1: "Причины", n2: "Люд�
  abNote: "На 3 года вперёд основной сигнал тоже в собственном тренде смертности. Факторы помогают моделям-деревьям для болезней сердца и всех причин, но не для инсульта, и никогда не помогают линейной регрессии. Одна из причин: данные о врачах, койках и расходах на здравоохранение заканчиваются в 2014 году.",
  spOld: "В районах дальше от Бишкека и с более плотным населением смертность ниже. Модель пространственного лага подходит немного лучше обычной регрессии и убирает остаточную кластеризацию. Знание соседей объясняет различия между районами, но не помогает прогнозировать следующий год.",
  fcH: "Можно ли заглянуть на несколько лет вперёд?", fcLead: "Пять моделей обучены на 51 стране Европейского региона ВОЗ за 2000–2022 годы, и каждая использует только данные, доступные на момент прогноза. На три года вперёд Random Forest и XGBoost снижают ошибку более чем на треть.",
+ fcErrH: "Насколько ошибся каждый прогноз для Кыргызстана", fArrow: "Прогноз модели", fNaive: "Наивный: как в начале", fMiss: "Промах", fFuture: "Прогноз от 2022 года",
+ fcHow: "Каждая стрелка — один прогноз. Она начинается в значении, известном на момент прогноза (за 1 или 3 года до цели), и заканчивается там, где модель ожидала смертность; красная линия — промах. Серая пунктирная линия — наивный прогноз «как в начале». Пунктирная стрелка справа — прогноз от 2022 года. Серая полоса — годы COVID.",
+ fcErrChip: (e) => `${e}% от зарегистрированного`,
  tIhd: "Болезни сердца", tCvd: "Инсульт", tAllc: "Все причины", h1b: "На 1 год", h3b: "На 3 года", actual: "Зарегистрировано",
  persistence: "Наивный (без изменений)", drift: "Тренд", linear: "Линейная регрессия", random_forest: "Random Forest", xgboost: "XGBoost",
  mtH: "Средняя ошибка, 51 страна, 2018–2019", mtNote: "На 100 000. Чем короче, тем лучше. В 2020–2022 годах ни одна модель не превзошла наивный прогноз: в прошлых данных ничто не предвещало COVID.",
@@ -582,7 +613,7 @@ chart("scene", (s, W, H) => {
 });
 
 // ---------------------------------------------------------------- charts
-let cause = "all", sex = "both", caKey = "le", tgt = "ihd", hz = 3, mapMode = "p1";
+let cause = "all", sex = "both", caKey = "le", tgt = "ihd", hz = 3, mapMode = "sdr";
 const CK = [["all", "allc", "All causes"], ["ihd", "ihd", "Ischaemic heart disease"], ["stroke", "stroke", "Stroke (cerebrovascular)"], ["liver", "liver", "Chronic liver disease & cirrhosis"], ["clrd", "clrd", "Chronic lower respiratory diseases"], ["pneumonia", "pneumonia", "Pneumonia"]];
 const CCOL = {all: "var(--ink)", ihd: "var(--red)", stroke: "var(--c2)", liver: "var(--c3)", clrd: "var(--c4)", pneumonia: "var(--c5)"};
 chart("trendChart", (s, W, H) => {
@@ -596,11 +627,47 @@ chart("caChart", (s, W, H) => { const src = caKey === "le" ? D.ca_le.both : D.ca
 chart("compChart", (s, W, H) => lines(s, W, H, {x: D.ca_years, series: CA.map((c) => ({name: CN[c][L === "ru" ? 1 : 0], color: `var(${COL[c]})`, v: D.ca_completeness[c], w: c === "KGZ" ? 3.5 : 1.8, dots: true})), ref: 1, dec: 2, endLab: true}));
 const MODELS = ["persistence", "drift", "linear", "random_forest", "xgboost"];
 const MCOL = {persistence: "var(--ink2)", drift: "var(--mass)", linear: "var(--c4)", random_forest: "var(--c3)", xgboost: "var(--c5)"};
+let fcMod = "random_forest";
+const FCOL = {persistence: "var(--ink2)", drift: "var(--c2)", linear: "var(--c4)", random_forest: "var(--c3)", xgboost: "var(--c5)"};
+const FKEY = {persistence: "now", drift: "drift", linear: "linear", random_forest: "rf", xgboost: "xgb"};
 chart("fcChart", (s, W, H) => {
-  const a = D.t2_actual, p = D.t2_pred[`${tgt}_${hz}`];
-  const ser = [{name: t("actual"), color: "var(--ink)", v: a[tgt], w: 3, dots: true}];
-  MODELS.forEach((mo) => ser.push({name: t(mo), color: MCOL[mo], v: a.years.map((y) => { const i = p.years.indexOf(y); return i < 0 ? null : p[mo][i]; }), w: 0, dots: true}));
-  lines(s, W, H, {x: a.years, series: ser, shade: [[2019.5, 2021.5]], vline: [2017.5], endLab: true});
+  const a = D.t2_actual, p = D.t2_pred[`${tgt}_${hz}`], act = (y) => a[tgt][a.years.indexOf(y)];
+  const fut = D.t2_forecast.find((d) => d.target === tgt && d.year === 2022 + hz), col = FCOL[fcMod];
+  const x0 = hz === 1 ? 2014 : 2011, x1 = 2022 + hz + 0.3, m = {l: 46, r: W < 520 ? 14 : 70, t: 14, b: 28};
+  const vals = a[tgt].filter((v, i) => a.years[i] >= x0).concat(p[fcMod], [fut[FKEY[fcMod]]]);
+  let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
+  const X = (y) => m.l + (y - x0) / (x1 - x0) * (W - m.l - m.r), Y = (v) => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
+  const step = [5, 10, 20, 25, 50, 100, 200].find((q) => (hi - lo) / q <= 6) || 500;
+  let g = `<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1L9,5L0,9z" fill="${col}"/></marker></defs>`;
+  g += `<rect x="${X(2019.5)}" y="${m.t}" width="${X(2021.5) - X(2019.5)}" height="${H - m.t - m.b}" fill="var(--mass)" opacity=".3" rx="4"/>`;
+  for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
+  for (let y = x0; y <= 2022 + hz; y += W < 520 ? 4 : 2) g += `<text x="${X(y)}" y="${H - 8}" text-anchor="middle">${y}</text>`;
+  g += `<path d="${a.years.filter((y) => y >= x0).map((y, i) => (i ? "L" : "M") + X(y) + "," + Y(act(y))).join("")}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
+  a.years.filter((y) => y >= x0).forEach((y) => { g += `<circle cx="${X(y)}" cy="${Y(act(y))}" r="3.5" fill="var(--ink)"/>`; });
+  const arrow = (x0a, y0a, x1a, y1a, dash) => { const mx = (X(x0a) + X(x1a)) / 2, my = Math.min(Y(y0a), Y(y1a)) - 18;
+    return `<path d="M${X(x0a)},${Y(y0a)}Q${mx},${my} ${X(x1a)},${Y(y1a)}" fill="none" stroke="${col}" stroke-width="2.5" ${dash ? 'stroke-dasharray="6 4"' : ""} marker-end="url(#ah)"/>`; };
+  p.years.forEach((T, i) => { const o = T - hz, yo = act(o), f = p[fcMod][i], y = act(T);
+    if (fcMod !== "persistence") g += `<line x1="${X(o)}" x2="${X(T)}" y1="${Y(yo)}" y2="${Y(yo)}" stroke="var(--ink2)" stroke-width="1.3" stroke-dasharray="3 3" opacity=".8"/>`;
+    g += `<line x1="${X(T)}" x2="${X(T)}" y1="${Y(f)}" y2="${Y(y)}" stroke="var(--red)" stroke-width="3" stroke-linecap="round"/>`;
+    g += arrow(o, yo, T, f, false) + `<circle cx="${X(T)}" cy="${Y(f)}" r="5" fill="var(--card)" stroke="${col}" stroke-width="2.5"><title>${T}: ${nf(f, 1)} / ${nf(y, 1)}</title></circle>`; });
+  const fv = fut[FKEY[fcMod]];
+  g += arrow(2022, act(2022), 2022 + hz, fv, true) + `<circle cx="${X(2022 + hz)}" cy="${Y(fv)}" r="6" fill="${col}" stroke="var(--card)" stroke-width="2"/>`;
+  if (W >= 520) g += `<text class="lab" x="${X(2022 + hz) + 10}" y="${Y(fv) + 4}" style="fill:${col}">${nf(fv)}</text>`;
+  g += `<line class="cx" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink)" opacity="0"/><rect class="hit" x="${m.l}" y="${m.t}" width="${Math.max(0, W - m.l - m.r)}" height="${Math.max(0, H - m.t - m.b)}" fill="transparent"/>`;
+  s.innerHTML = g;
+  s.setAttribute("aria-label", p.years.map((T, i) => `${T}: ${t("fArrow")} ${nf(p[fcMod][i])}, ${t("actual")} ${nf(act(T))}`).join("; "));
+  const cross = s.querySelector(".cx");
+  s.querySelector(".hit").onmousemove = (e) => { const r = s.getBoundingClientRect(), yr = Math.round(x0 + (e.clientX - r.left - m.l) / (W - m.l - m.r) * (x1 - x0)), i = p.years.indexOf(yr);
+    cross.setAttribute("x1", X(yr)); cross.setAttribute("x2", X(yr)); cross.setAttribute("opacity", .3);
+    if (i >= 0) { const f = p[fcMod][i], y = act(yr); showTip(e, `<b>${yr}</b> · ${esc(t(fcMod))}<br>${esc(t("fArrow"))} (${yr - hz}): ${nf(f, 1)}<br>${esc(t("actual"))}: ${nf(y, 1)}<br>${esc(t("fMiss"))}: ${sgn((f / y - 1) * 100)}%`); }
+    else if (yr === 2022 + hz) showTip(e, `<b>${yr}</b> · ${esc(t("fFuture"))}<br>${nf(fv, 1)}`);
+    else if (a.years.includes(yr)) showTip(e, `<b>${yr}</b><br>${esc(t("actual"))}: ${nf(act(yr), 1)}`); else hideTip(); };
+  s.querySelector(".hit").onmouseleave = () => { hideTip(); cross.setAttribute("opacity", 0); };
+  document.getElementById("fcLeg").innerHTML = `<span><i style="background:var(--ink);height:3px"></i>${esc(t("actual"))}</span><span><i style="background:${col};height:3px"></i>${esc(t("fArrow"))}</span>`
+    + (fcMod !== "persistence" ? `<span><i style="background:repeating-linear-gradient(90deg,var(--ink2) 0 3px,transparent 3px 6px);height:2px"></i>${esc(t("fNaive"))}</span>` : "")
+    + `<span><i style="background:var(--red);width:4px;height:12px"></i>${esc(t("fMiss"))}</span><span><i style="background:repeating-linear-gradient(90deg,${col} 0 5px,transparent 5px 8px);height:3px"></i>${esc(t("fFuture"))}</span>`;
+  document.getElementById("fcErr").innerHTML = p.years.map((T, i) => { const e = (p[fcMod][i] / act(T) - 1) * 100;
+    return `<div class="chip">${T}<b style="color:${Math.abs(e) > 10 ? "var(--red)" : "var(--ink)"}">${sgn(e)}%</b></div>`; }).join("");
 });
 const SEQ = ["#d6e6f7", "#a9c9ee", "#78a7e2", "#4b84d2", "#2a64b4", "#1b4a8c", "#10325f"];
 const DIV = ["#1b4a8c", "#4b84d2", "#a9c9ee", "#e9ecee", "#f4b3ae", "#e3554c", "#a11b14"];
@@ -608,19 +675,65 @@ const LISA = {"High-High": "#e3554c", "Low-Low": "#4b84d2", "Low-High": "#a9c9ee
 const LKEY = {"High-High": "hh", "Low-Low": "ll", "Low-High": "lh", "High-Low": "hl", "Not significant": "ns"};
 const lvlBreaks = [780, 840, 900, 960, 1020, 1080], chBreaks = [-25, -18, -12, -6, 0, 6];
 const klass = (v, br) => { let i = 0; while (i < br.length && v >= br[i]) i++; return i; };
+let mapYear = 2025, lisaP = "lisa1", ocKey = "circ", ocYear = 2025;
+const LAYER = {sdr: "ts", imr: "imr_ts", cbr: "cbr_ts", pop: "pop_ts"}, UNIT = {sdr: "uSdr", imr: "uImr", cbr: "uCbr", pop: "uPop"};
+const yearly = () => mapMode in LAYER;
+const regName = (n) => L === "ru" ? (RU_REG[n] || n) : n;
 chart("map", (s, W, H) => {
-  const [bw, bh] = D.map_box, k = Math.min(W / bw, H / bh), ox = (W - bw * k) / 2, oy = (H - bh * k) / 2;
-  const fill = (d) => mapMode === "lisa" ? LISA[d.lisa1] : mapMode === "ch" ? DIV[klass(d.change, chBreaks)] : SEQ[klass(mapMode === "p1" ? d.p1 : d.p2, lvlBreaks)];
-  let g = `<g transform="translate(${ox},${oy}) scale(${k})">` + D.districts.map((d, i) => `<path data-i="${i}" d="${d.path}" fill="${fill(d)}" class="${i === ray ? "sel" : ""}" vector-effect="non-scaling-stroke"/>`).join("") + D.cities.map((c) => `<circle cx="${c.x}" cy="${c.y}" r="${5 / k}" fill="#fff"/>`).join("") + "</g>";
+  const [bw, bh] = D.map_box, k = Math.min(W / bw, H / bh), ox = (W - bw * k) / 2, oy = (H - bh * k) / 2, yi = D.rayon_years.indexOf(mapYear);
+  const val = (d) => yearly() ? d[LAYER[mapMode]][yi] : null;
+  const fill = (d) => mapMode === "lisa" ? LISA[d[lisaP]] : mapMode === "ch" ? DIV[klass(d.change, chBreaks)] : (val(d) == null ? "#2b4258" : SEQ[klass(val(d), D.map_breaks[mapMode])]);
+  const hatch = yearly() && mapYear >= 2024;
+  let g = `<defs><pattern id="hatchM" width="${7 / k}" height="${7 / k}" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="${7 / k}" stroke="#fff" stroke-width="${1.6 / k}" opacity=".7"/></pattern></defs>`;
+  g += `<g transform="translate(${ox},${oy}) scale(${k})">` + D.districts.map((d, i) => `<path data-i="${i}" d="${d.path}" fill="${fill(d)}" class="${i === ray ? "sel" : ""}" vector-effect="non-scaling-stroke"/>`).join("");
+  if (hatch) g += D.districts.filter((d) => d.changed24).map((d) => `<path d="${d.path}" fill="url(#hatchM)" stroke="none" pointer-events="none"/>`).join("");
+  g += D.cities.map((c) => `<circle cx="${c.x}" cy="${c.y}" r="${5 / k}" fill="#fff" pointer-events="none"/>`).join("") + "</g>";
   g += D.cities.map((c) => `<text class="lab" x="${ox + c.x * k + 8}" y="${oy + c.y * k + 4}">${esc(c.key === "osh" ? (L === "ru" ? "Ош" : "Osh") : (L === "ru" ? "Бишкек" : "Bishkek"))}</text>`).join("");
   s.innerHTML = g;
-  s.querySelectorAll("path").forEach((p) => { p.onmousemove = (e) => { const d = D.districts[+p.dataset.i]; showTip(e, `<b>${esc(L === "ru" ? d.ru : d.en)}</b><br>${esc(L === "ru" ? (RU_REG[d.oblast] || d.oblast) : d.oblast)}<br>2016–2019: ${nf(d.p1)}<br>2022–2023: ${nf(d.p2)} (${sgn(d.change)}%)<br>${esc(t(LKEY[d.lisa1]))}`); }; p.onmouseleave = hideTip; p.onclick = () => { hideTip(); selectRayon(+p.dataset.i); }; });
-  const sel = s.querySelector("path.sel"); if (sel) sel.parentNode.appendChild(sel);
+  s.setAttribute("aria-label", yearly() ? `${t("m" + mapMode[0].toUpperCase() + mapMode.slice(1))} ${mapYear}` : t(mapMode === "ch" ? "mCh" : "mLisa"));
+  const sel = s.querySelector("path.sel"); if (sel) sel.parentNode.insertBefore(sel, sel.parentNode.querySelector("path[fill^='url']") || sel.parentNode.querySelector("circle"));
+  s.querySelectorAll("path[data-i]").forEach((p) => {
+    p.onmousemove = (e) => { const d = D.districts[+p.dataset.i];
+      const main = yearly() ? `${mapYear}: <b>${nf(val(d), mapMode === "sdr" || mapMode === "pop" ? (mapMode === "pop" ? 1 : 0) : 1)}</b> ${esc(t(UNIT[mapMode]))}${d.changed24 && mapYear >= 2024 ? `<br>${esc(t("hatchL"))}` : ""}`
+        : mapMode === "lisa" ? esc(t(LKEY[d[lisaP]])) : `2016–2019: ${nf(d.p1)}<br>2022–2023: ${nf(d.p2)} (${sgn(d.change)}%)`;
+      showTip(e, `<b>${esc(L === "ru" ? d.ru : d.en)}</b><br>${esc(regName(d.oblast))}<br>${main}<br><i>${esc(t("clickCard"))}</i>`); };
+    p.onmouseleave = hideTip; p.onclick = () => { hideTip(); selectRayon(+p.dataset.i); }; });
   const lg = document.getElementById("mapLegend");
   if (mapMode === "lisa") lg.innerHTML = Object.keys(LISA).map((q) => `<span><i style="background:${LISA[q]}"></i>${esc(t(LKEY[q]))}</span>`).join("");
   else if (mapMode === "ch") lg.innerHTML = DIV.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "< " + nf(chBreaks[0]) : i === 6 ? "≥ " + nf(chBreaks[5]) : nf(chBreaks[i - 1]) + "…" + nf(chBreaks[i])}%</span>`).join("");
-  else lg.innerHTML = SEQ.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "< " + nf(lvlBreaks[0]) : i === 6 ? "≥ " + nf(lvlBreaks[5]) : nf(lvlBreaks[i - 1]) + "–" + nf(lvlBreaks[i])}</span>`).join("");
+  else { const br = D.map_breaks[mapMode], dd = mapMode === "imr" ? 1 : 0;
+    lg.innerHTML = `<span style="width:100%">${esc(t(UNIT[mapMode]))}</span>` + SEQ.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "< " + nf(br[0], dd) : i === 6 ? "≥ " + nf(br[5], dd) : nf(br[i - 1], dd) + "–" + nf(br[i], dd)}</span>`).join("")
+      + (hatch ? `<span><i style="background:repeating-linear-gradient(45deg,#fff 0 2px,transparent 2px 5px);outline:1px solid #a9bccb"></i>${esc(t("hatchL"))}</span>` : ""); }
 });
+const ocVals = (key) => Object.values(D.obl_causes).flatMap((r) => r[key].map((q) => q.share)).filter((v) => v != null).sort((a, b) => a - b);
+const ocBreaks = (key) => { const v = ocVals(key); return [1, 2, 3, 4, 5, 6].map((i) => Math.round(v[Math.floor(i / 7 * (v.length - 1))] * 10) / 10); };
+chart("ocMap", (s, W, H) => {
+  const [bw, bh] = D.map_box, k = Math.min(W / bw, H / bh), ox = (W - bw * k) / 2, oy = (H - bh * k) / 2, yi = D.obl_years.indexOf(ocYear), br = ocBreaks(ocKey);
+  const sh = (reg) => (D.obl_causes[reg] || {})[ocKey]?.[yi]?.share, col = (v) => v == null ? "var(--mass)" : SEQ[klass(v, br)];
+  let g = `<g transform="translate(${ox},${oy}) scale(${k})">` + D.districts.map((d) => `<path data-r="${esc(d.oblast)}" d="${d.path}" fill="${col(sh(d.oblast))}" stroke="${col(sh(d.oblast))}" stroke-width="1" vector-effect="non-scaling-stroke"/>`).join("") + "</g>";
+  const CITY = {bishkek: "Bishkek city", osh: "Osh city"}, cr = Math.max(9, Math.min(15, W / 45));
+  g += D.cities.map((c) => { const reg = CITY[c.key]; return `<circle data-r="${reg}" cx="${ox + c.x * k}" cy="${oy + c.y * k}" r="${cr}" fill="${col(sh(reg))}" stroke="var(--ink)" stroke-width="2"/><text class="lab" x="${ox + c.x * k + cr + 4}" y="${oy + c.y * k + 4}">${esc(c.key === "osh" ? (L === "ru" ? "г. Ош" : "Osh city") : (L === "ru" ? "г. Бишкек" : "Bishkek city"))}</text>`; }).join("");
+  s.innerHTML = g;
+  s.setAttribute("aria-label", `${t("oc")[ocKey]} ${ocYear}`);
+  s.querySelectorAll("[data-r]").forEach((p) => { p.onmousemove = (e) => { const reg = p.dataset.r, q = D.obl_causes[reg][ocKey][yi]; showTip(e, `<b>${esc(regName(reg))}</b> · ${ocYear}<br>${esc(t("oc")[ocKey])}: ${esc(t("ocTip")(nf(q.share, 1), nf(q.rate, 1)))}`); }; p.onmouseleave = hideTip; });
+  document.getElementById("ocLeg").innerHTML = SEQ.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? "< " + nf(br[0], 1) : i === 6 ? "≥ " + nf(br[5], 1) : nf(br[i - 1], 1) + "–" + nf(br[i], 1)}%</span>`).join("");
+  const rows = Object.keys(D.obl_causes).map((reg) => ({reg, v: sh(reg)})).filter((q) => q.v != null).sort((a, b) => b.v - a.v), mx = Math.max(...rows.map((q) => q.v), 1);
+  const kv = D.obl_kgz[ocKey][yi];
+  document.getElementById("ocRows").innerHTML = rows.map((q) => `<div class="row"><span>${esc(regName(q.reg))}</span><div class="bar" style="width:${q.v / mx * 100}%;background:${col(q.v)}"></div><span class="val">${nf(q.v, 1)}%</span></div>`).join("")
+    + `<div class="row" style="border-top:1px solid var(--rule);padding-top:8px"><span><b>${esc(t("kgzAll"))}</b></span><div class="bar" style="width:${kv / mx * 100}%;background:var(--ink)"></div><span class="val">${nf(kv, 1)}%</span></div>`;
+});
+const redraw = (...ids) => ids.forEach((id) => charts.find((f) => f.sid === id)?.());
+const player = (btnId, inId, outId, get, set, ids) => {
+  const btn = document.getElementById(btnId), inp = document.getElementById(inId); let timer = null;
+  const show = () => { inp.value = get(); document.getElementById(outId).textContent = get(); btn.textContent = timer ? "❚❚" : "▶"; btn.setAttribute("aria-label", t(timer ? "pause" : "play")); inp.setAttribute("aria-valuetext", String(get())); };
+  const stop = () => { clearInterval(timer); timer = null; show(); };
+  inp.oninput = () => { set(+inp.value); show(); redraw(...ids); };
+  btn.onclick = () => { if (timer) return stop(); if (get() >= 2025) set(2016); show(); redraw(...ids);
+    timer = setInterval(() => { set(get() + 1); show(); redraw(...ids); if (get() >= 2025) stop(); }, 900); show(); };
+  return show;
+};
+const showMapYear = player("mapPlay", "mapYear", "mapYearV", () => mapYear, (v) => { mapYear = v; }, ["map"]);
+const showOcYear = player("ocPlay", "ocYear", "ocYearV", () => ocYear, (v) => { ocYear = v; }, ["ocMap"]);
 chart("moranChart", (s, W, H) => lines(s, W, H, {x: D.moran_years.map((d) => d.year), series: [{name: "Moran's I", color: "var(--red)", v: D.moran_years.map((d) => d.I), w: 3, dots: true}], band: D.moran_years.map((d) => ({x: d.year, lo: d.lo, hi: d.hi})), dec: 2}));
 chart("ivChart", (s, W, H) => {
   const m = {l: 52, r: 20, t: 10, b: 30}, lo = 200, hi = 480, X = (v) => m.l + (v - lo) / (hi - lo) * (W - m.l - m.r);
@@ -864,7 +977,12 @@ function render() {
   pills("caBtns", [["le", t("caLe")], ["all", t("caAll")], ["ihd", t("caIhd")], ["stroke", t("caStroke")]], caKey, (k) => { caKey = k; });
   const mean = (r) => CA.reduce((a, c) => a + r[c], 0) / 5;
   document.getElementById("heat").innerHTML = `<thead><tr><th></th>${CA.map((c) => `<th class="n" title="${esc(CN[c][L === "ru" ? 1 : 0])}">${c}</th>`).join("")}</tr></thead><tbody>` + D.ca_heat.map((r) => `<tr><td>${esc(nameOf(RU_CAUSE, EN_CAUSE, r.cause))}</td>${CA.map((c) => { const q = r[c] / mean(r); const bg = q > 1.25 ? "color-mix(in srgb,var(--red) 40%,transparent)" : q > 1.05 ? "color-mix(in srgb,var(--red) 16%,transparent)" : q < 0.8 ? "color-mix(in srgb,var(--c2) 35%,transparent)" : q < 0.95 ? "color-mix(in srgb,var(--c2) 14%,transparent)" : "transparent"; return `<td class="n" style="background:${bg}${c === "KGZ" ? ";font-weight:700" : ""}">${nf(r[c], r[c] < 10 ? 1 : 0)}</td>`; }).join("")}</tr>`).join("") + "</tbody>";
-  pills("mapBtns", [["p1", t("mP1")], ["p2", t("mP2")], ["ch", t("mCh")], ["lisa", t("mLisa")]], mapMode, (k) => { mapMode = k; });
+  pills("mapBtns", [["sdr", t("mSdr")], ["ch", t("mCh")], ["lisa", t("mLisa")], ["imr", t("mImr")], ["cbr", t("mCbr")], ["pop", t("mPop")]], mapMode, (k) => { mapMode = k; });
+  document.getElementById("mapYrRow").hidden = !yearly();
+  const lb = document.getElementById("lisaBtns"); lb.hidden = mapMode !== "lisa";
+  pills("lisaBtns", [["lisa1", t("mP1")], ["lisa2", t("mP2")]], lisaP, (k) => { lisaP = k; });
+  pills("ocBtns", Object.keys(t("oc")).map((k) => [k, t("oc")[k]]), ocKey, (k) => { ocKey = k; });
+  showMapYear(); showOcYear();
   const ob = D.oblasts.filter((o) => o.name !== "Kyrgyz Republic");
   barRows("oblasts", ob.map((o) => ({label: L === "ru" ? (RU_REG[o.name] || o.name) : o.name, v: o.p1 - 600, txt: nf(o.p1)})), Math.max(...ob.map((o) => o.p1 - 600)));
   const rd = D.districts[ray], rs = document.getElementById("raySel");
@@ -888,6 +1006,7 @@ function render() {
   document.getElementById("abNote").textContent = t(hz === 1 ? "abNote1" : "abNote");
   pills("tgtBtns", [["ihd", t("tIhd")], ["cvd", t("tCvd")], ["allc", t("tAllc")]], tgt, (k) => { tgt = k; });
   pills("hBtns", [["1", t("h1b")], ["3", t("h3b")]], String(hz), (k) => { hz = +k; });
+  pills("fcModBtns", ["random_forest", "xgboost", "linear", "drift", "persistence"].map((mo) => [mo, t(mo)]), fcMod, (k) => { fcMod = k; });
   const mt = D.t2_metrics[`${tgt}_${hz}`], best = Math.min(...MODELS.map((mo) => mt[mo].mae)), worst = Math.max(...MODELS.map((mo) => mt[mo].mae));
   document.getElementById("board").innerHTML = MODELS.map((mo) => `<div class="row"><span>${esc(t(mo))}</span><div class="bar" style="width:${mt[mo].mae / worst * 100}%;background:${MCOL[mo]}"></div><span class="val" style="${mt[mo].mae === best ? "color:var(--c3)" : ""}">${nf(mt[mo].mae, 1)}</span></div>`).join("");
   const f = D.t2_forecast.filter((d) => d.target === tgt);

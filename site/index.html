@@ -261,7 +261,7 @@ select{font:600 16px "Golos Text",sans-serif;color:var(--ink);background:var(--b
   <div class="orn" aria-hidden="true"></div>
   <span class="kicker" data-t="k6"></span><h2 data-t="fcH"></h2><p class="intro" data-t="fcLead"></p>
   <div class="grid2 w">
-    <div class="plate"><div class="ctrl" id="tgtBtns"></div><div class="ctrl" id="hBtns"></div><div class="ctrl" id="fcModBtns"></div><div class="fig"><svg id="fcChart" role="img"></svg></div><div class="legend" id="fcLeg"></div><h3 style="margin-top:16px" data-t="fcErrH"></h3><div class="chips" id="fcErr"></div><p class="note" data-t="fcHow"></p></div>
+    <div class="plate"><label for="fcCty" class="note" style="display:block;margin:0 0 6px" data-t="fcCtyL"></label><select id="fcCty"></select><div class="ctrl" id="tgtBtns"></div><div class="ctrl" id="hBtns"></div><div class="ctrl" id="fcModBtns"></div><div class="fig"><svg id="fcChart" role="img"></svg></div><div class="legend" id="fcLeg"></div><h3 style="margin-top:16px" data-t="fcErrH"></h3><div class="chips" id="fcErr"></div><p class="note" data-t="fcHow"></p></div>
     <div class="plate"><h3 data-t="mtH"></h3><div class="rows" id="board"></div><p class="note" data-t="mtNote"></p><h3 style="margin-top:18px" data-t="nextH"></h3><div class="chips" id="nextFc"></div></div>
   </div>
   <div class="plate" style="margin-top:20px"><h3 data-t="abH"></h3><p class="note" style="margin-top:0" data-t="abLead"></p><div class="rows wf" id="abRows"></div><div class="legend" id="abLeg"></div><p class="note" id="abNote"></p></div>
@@ -291,7 +291,7 @@ select{font:600 16px "Golos Text",sans-serif;color:var(--ink);background:var(--b
   <div class="orn" aria-hidden="true"></div>
   <span class="kicker" data-t="k9"></span><h2 data-t="simH"></h2><p class="intro" data-t="simLead"></p>
   <div class="grid2 w">
-    <div class="plate simL"><div class="ctrl" id="sTgt"></div><div class="ctrl" id="sMod"></div><div class="fig"><svg id="simChart" role="img"></svg></div><div class="legend" id="simLeg"></div><p class="note" data-t="simNote"></p></div>
+    <div class="plate simL"><div class="ctrl" id="sTgt"></div><div class="ctrl" id="sMod"></div><div class="ctrl" id="sFan"></div><div class="fig"><svg id="simChart" role="img"></svg></div><div class="legend" id="simLeg"></div><p class="note" data-t="simNote"></p></div>
     <div class="plate sim">
       <div class="lbl"><label for="eff" data-t="simEff"></label><b id="effV"></b></div>
       <input type="range" id="eff" min="0" max="30" step="1" value="10">
@@ -303,6 +303,11 @@ select{font:600 16px "Golos Text",sans-serif;color:var(--ink);background:var(--b
       <div class="verdict" id="detect"></div>
     </div>
   </div>
+  <div class="plate" style="margin-top:28px" id="whatif"><h3 data-t="wiH"></h3><p class="note" style="margin-top:0" data-t="wiLead"></p><div class="ctrl" id="wTgt"></div>
+    <div class="grid2 w" style="margin-top:8px"><div class="sim" id="wiSliders"></div>
+      <div><div class="saved" id="wiBig"></div><div class="note" id="wiSub"></div><div class="fig tiny" style="min-height:110px"><svg id="wiGauge" role="img"></svg></div>
+        <button type="button" id="wiReset" class="btn b" style="min-height:42px;margin-top:6px" data-t="wiReset"></button><div class="verdict" style="--vc:var(--c4)" id="wiWarn"></div></div></div>
+    <p class="note" data-t="wiNote"></p></div>
   <div class="grid2" style="margin-top:28px">
     <div class="plate sim"><h3 data-t="chkH"></h3><p class="note" style="margin-top:0" data-t="chkLead"></p>
       <h3 data-t="chkYear"></h3><div class="ctrl" id="cYear"></div>
@@ -390,7 +395,7 @@ en: {logo: "Mortality Atlas", n1: "Causes", n2: "People", n4: "Neighbours", n6: 
  abNote: "Three years ahead: most of the signal is still in mortality's own trend. Factors help tree models for heart disease and all causes, but not for stroke, and they never help linear regression. One reason: physicians, beds and health spending series stop in 2014.",
 
  fcH: "Can we see the next few years?", fcLead: "Five models were trained on 51 countries of the WHO European Region, 2000–2022, using only data available at the time of each forecast. Three years ahead, Random Forest and XGBoost cut the error by more than a third.",
- fcErrH: "How far each forecast missed for Kyrgyzstan", fArrow: "Model forecast", fNaive: "Naive: same as at the start", fMiss: "Miss", fFuture: "Forecast from 2022",
+ fcErrH: "How far each forecast missed", fcCtyL: "Country (41 countries with test forecasts)", fcNoData: "No registered data for this indicator", fArrow: "Model forecast", fNaive: "Naive: same as at the start", fMiss: "Miss", fFuture: "Forecast from 2022",
  fcHow: "Each arrow is one forecast. It starts at the value known when the forecast was made (1 or 3 years earlier) and ends where the model expected the rate to be; the red line is the miss. The grey dashed line is the naive forecast 'same as at the start'. The dashed arrow on the right is the forecast from 2022. Grey band: COVID years.",
  fcErrChip: (e) => `${e}% of the registered value`,
  tIhd: "Heart disease", tCvd: "Stroke", tAllc: "All causes", h1b: "1 year ahead", h3b: "3 years ahead", actual: "Registered",
@@ -410,6 +415,14 @@ en: {logo: "Mortality Atlas", n1: "Causes", n2: "People", n4: "Neighbours", n6: 
  detNo: "Would not stand out: the change stays inside normal forecast error, so registered data alone could not show that the programme worked.",
  need: (e, y) => `To stand out by ${y}, the effect would need to be at least ${e}%.`,
  simNote: "How it is computed: 2023 and 2025 are the models' 1- and 3-year forecasts from 2022; 2024 is interpolated; 2026–2027 continue the model's trend (the models were not trained that far, so the band is widened). Deaths are scaled from 2022 registered deaths with the population held at its 2022 size. The band is the 90th percentile of the models' errors in the ordinary test years 2018–2019. The effect is your assumption: the model cannot predict what a new programme will do. Models can disagree (try stroke); that is part of the uncertainty.",
+ wiH: "What if: how the model reacts to the factors", wiLead: "Move the sliders to change Kyrgyzstan's physicians, alcohol, obesity and GDP. The trained Random Forest recalculates its 2025 forecast (3 years ahead from 2022). Every combination was computed in advance with the real model.",
+ wiF: {physicians_100k: "Physicians", alcohol_l: "Alcohol", obesity_pct: "Obesity", gdp_pc_usd: "GDP per person"},
+ wiU: {physicians_100k: "per 100,000", alcohol_l: "litres per adult a year", obesity_pct: "% of adults", gdp_pc_usd: "US$"},
+ wiSub: (b, d) => `model forecast for 2025 per 100,000 · ${d} vs the model at today's values (${b})`, wiReset: "Reset", wiNow: "2022", wiBase: "today's values", wiNew: "your scenario",
+ wiOut: (f) => `${f}: outside the range the model was trained on (5–95% of countries). A Random Forest does not extrapolate, so the forecast stops reacting there.`,
+ wiOk: "All values are within the range seen in training.",
+ wiNote: "This shows what the model learnt from 51 countries, not what a policy would cause. Kyrgyzstan already has fewer physicians than 95% of the training countries, so reducing them changes nothing in the model. Factors are correlated in reality (richer countries have more physicians); here each is moved separately.",
+ fanL: "Possible futures", bandL: "Band", fanNote: "Thin lines: 60 possible futures drawn from the models' real errors in ordinary years (grey: without the programme, red: with it).",
  chkH: "After launch: was the change unusual?", chkLead: "When a new registered value is published, enter it. The site compares it with the model's no-programme forecast for that year.",
  chkYear: "Year", chkVal: "Registered death rate per 100,000 (age-standardised)", chkEmpty: "Enter a value to see the verdict.",
  vBelow: "Below the band: the fall is larger than normal forecast error. A possible sign that the programme works; first rule out other explanations (a rebound, a coding change, a smaller epidemic).",
@@ -486,7 +499,7 @@ ru: {logo: "Атлас смертности", n1: "Причины", n2: "Люд�
  abNote: "На 3 года вперёд основной сигнал тоже в собственном тренде смертности. Факторы помогают моделям-деревьям для болезней сердца и всех причин, но не для инсульта, и никогда не помогают линейной регрессии. Одна из причин: данные о врачах, койках и расходах на здравоохранение заканчиваются в 2014 году.",
  spOld: "В районах дальше от Бишкека и с более плотным населением смертность ниже. Модель пространственного лага подходит немного лучше обычной регрессии и убирает остаточную кластеризацию. Знание соседей объясняет различия между районами, но не помогает прогнозировать следующий год.",
  fcH: "Можно ли заглянуть на несколько лет вперёд?", fcLead: "Пять моделей обучены на 51 стране Европейского региона ВОЗ за 2000–2022 годы, и каждая использует только данные, доступные на момент прогноза. На три года вперёд Random Forest и XGBoost снижают ошибку более чем на треть.",
- fcErrH: "Насколько ошибся каждый прогноз для Кыргызстана", fArrow: "Прогноз модели", fNaive: "Наивный: как в начале", fMiss: "Промах", fFuture: "Прогноз от 2022 года",
+ fcErrH: "Насколько ошибся каждый прогноз", fcCtyL: "Страна (41 страна с проверочными прогнозами)", fcNoData: "Нет зарегистрированных данных по этому показателю", fArrow: "Прогноз модели", fNaive: "Наивный: как в начале", fMiss: "Промах", fFuture: "Прогноз от 2022 года",
  fcHow: "Каждая стрелка — один прогноз. Она начинается в значении, известном на момент прогноза (за 1 или 3 года до цели), и заканчивается там, где модель ожидала смертность; красная линия — промах. Серая пунктирная линия — наивный прогноз «как в начале». Пунктирная стрелка справа — прогноз от 2022 года. Серая полоса — годы COVID.",
  fcErrChip: (e) => `${e}% от зарегистрированного`,
  tIhd: "Болезни сердца", tCvd: "Инсульт", tAllc: "Все причины", h1b: "На 1 год", h3b: "На 3 года", actual: "Зарегистрировано",
@@ -506,6 +519,14 @@ ru: {logo: "Атлас смертности", n1: "Причины", n2: "Люд�
  detNo: "Не будет заметно: изменение остаётся внутри обычной ошибки прогноза, и по одним данным регистрации нельзя будет показать, что программа сработала.",
  need: (e, y) => `Чтобы эффект был заметен к ${y} году, снижение должно быть не меньше ${e}%.`,
  simNote: "Как считается: 2023 и 2025 годы — прогнозы моделей на 1 и 3 года от 2022 года; 2024 — интерполяция; 2026–2027 продолжают тренд модели (так далеко модели не обучались, поэтому коридор расширен). Число смертей пересчитано от зарегистрированных в 2022 году при численности населения 2022 года. Коридор — 90-й процентиль ошибок моделей в обычные годы проверки 2018–2019. Эффект программы — ваше допущение: модель не может предсказать, что даст новая программа. Модели могут расходиться (посмотрите инсульт) — это тоже часть неопределённости.",
+ wiH: "Что если: как модель реагирует на факторы", wiLead: "Двигайте ползунки, чтобы изменить для Кыргызстана число врачей, потребление алкоголя, ожирение и ВВП. Обученная модель Random Forest пересчитает прогноз на 2025 год (на 3 года вперёд от 2022). Все сочетания заранее посчитаны настоящей моделью.",
+ wiF: {physicians_100k: "Врачи", alcohol_l: "Алкоголь", obesity_pct: "Ожирение", gdp_pc_usd: "ВВП на человека"},
+ wiU: {physicians_100k: "на 100 000", alcohol_l: "литров на взрослого в год", obesity_pct: "% взрослых", gdp_pc_usd: "долл. США"},
+ wiSub: (b, d) => `прогноз модели на 2025 год на 100 000 · ${d} к модели при текущих значениях (${b})`, wiReset: "Сбросить", wiNow: "2022", wiBase: "текущие значения", wiNew: "ваш сценарий",
+ wiOut: (f) => `${f}: за пределами данных, на которых обучалась модель (5–95% стран). Random Forest не умеет экстраполировать, поэтому там прогноз перестаёт меняться.`,
+ wiOk: "Все значения в пределах того, что модель видела при обучении.",
+ wiNote: "Это то, чему модель научилась на данных 51 страны, а не то, к чему приведёт политика. Врачей в Кыргызстане уже меньше, чем в 95% стран обучения, поэтому их уменьшение в модели ничего не меняет. В жизни факторы связаны (в богатых странах больше врачей), здесь каждый двигается отдельно.",
+ fanL: "Веер будущих", bandL: "Коридор", fanNote: "Тонкие линии — 60 возможных вариантов будущего по реальным ошибкам моделей в обычные годы (серые — без программы, красные — с программой).",
  chkH: "После запуска: было ли изменение необычным?", chkLead: "Когда опубликуют новое зарегистрированное значение, введите его. Сайт сравнит его с прогнозом модели «без программы» на этот год.",
  chkYear: "Год", chkVal: "Зарегистрированная смертность на 100 000 (стандартизованная)", chkEmpty: "Введите значение, чтобы увидеть вывод.",
  vBelow: "Ниже коридора: снижение больше обычной ошибки прогноза. Возможный признак того, что программа работает; сначала исключите другие объяснения (откат после роста, изменение кодирования, более слабая эпидемия).",
@@ -522,6 +543,8 @@ ru: {logo: "Атлас смертности", n1: "Причины", n2: "Люд�
  src: ["Европейская база данных о смертности ВОЗ: зарегистрированные смерти и коэффициенты, 1981–2023", "Глобальные оценки здоровья ВОЗ 2000–2023 и Глобальная обсерватория здравоохранения", "База «Здоровье для всех» ВОЗ: признаки для прогнозов", "Национальный статистический комитет КР: демографические ежегодники 2016–2025", "Границы районов geoBoundaries (Runfola et al. 2020)"],
  lim: ["Качество регистрации различается; тренды отдельных причин смешивают эпидемиологию и практику кодирования.", "Международные данные заканчиваются на 2022–2023 годах: регистрация доходит до ВОЗ примерно через два года.", "До COVID только два спокойных тестовых года; доверительные интервалы широкие.", "41 район даёт ограниченную статистическую мощность; локальные кластеры описательные.", "SHAP показывает, на что опирается модель, а не причины в населении."],
  foot1: "Атлас смертности Кыргызстана · Международный университет Ала-Тоо · 2026"}};
+const RU_CTY = {ARM: "Армения", AUT: "Австрия", BEL: "Бельгия", BGR: "Болгария", BIH: "Босния и Герцеговина", CHE: "Швейцария", CYP: "Кипр", CZE: "Чехия", DEU: "Германия", DNK: "Дания", ESP: "Испания", FIN: "Финляндия", FRA: "Франция", GBR: "Великобритания", GEO: "Грузия", GRC: "Греция", HRV: "Хорватия", HUN: "Венгрия", IRL: "Ирландия", ISL: "Исландия", ISR: "Израиль", ITA: "Италия", KAZ: "Казахстан", KGZ: "Кыргызстан", LTU: "Литва", LUX: "Люксембург", LVA: "Латвия", MDA: "Молдова", MKD: "Северная Македония", MLT: "Мальта", NLD: "Нидерланды", POL: "Польша", PRT: "Португалия", ROU: "Румыния", SRB: "Сербия", SVK: "Словакия", SVN: "Словения", SWE: "Швеция", TUR: "Турция", UKR: "Украина", UZB: "Узбекистан"};
+const ctyName = (c) => L === "ru" ? (RU_CTY[c] || c) : (D.fc_countries[c] || {}).name || c;
 const CN = {KGZ: ["Kyrgyzstan", "Кыргызстан"], KAZ: ["Kazakhstan", "Казахстан"], UZB: ["Uzbekistan", "Узбекистан"], TJK: ["Tajikistan", "Таджикистан"], TKM: ["Turkmenistan", "Туркменистан"]};
 const RU_CAUSE = {"Ischaemic heart disease": "Ишемическая болезнь сердца", "Stroke (cerebrovascular)": "Инсульт", "Chronic liver disease & cirrhosis": "Болезни печени и цирроз", "Chronic lower respiratory diseases": "Хронические болезни лёгких", "Pneumonia": "Пневмония", "Stomach cancer": "Рак желудка", "COVID-19": "COVID-19", "Lung cancer": "Рак лёгкого", "Diabetes mellitus": "Сахарный диабет", "Road traffic (motor vehicle)": "ДТП (автотранспорт)", "Interpersonal violence": "Убийства", "Cirrhosis of the liver": "Цирроз печени", "Trachea, bronchus, lung cancers": "Рак лёгкого", "Self-harm": "Самоубийства", "Road injury": "Дорожные травмы", "Stroke": "Инсульт", "Chronic obstructive pulmonary disease": "ХОБЛ", "Lower respiratory infections": "Инфекции нижних дыхательных путей", "Tuberculosis": "Туберкулёз", "Breast cancer": "Рак молочной железы", "COPD": "ХОБЛ"};
 const EN_CAUSE = {"Chronic liver disease & cirrhosis": "Liver disease & cirrhosis", "Chronic lower respiratory diseases": "Chronic lung disease", "Road traffic (motor vehicle)": "Road traffic", "Stroke (cerebrovascular)": "Stroke", "Trachea, bronchus, lung cancers": "Lung cancer", "Chronic obstructive pulmonary disease": "COPD"};
@@ -627,32 +650,35 @@ chart("caChart", (s, W, H) => { const src = caKey === "le" ? D.ca_le.both : D.ca
 chart("compChart", (s, W, H) => lines(s, W, H, {x: D.ca_years, series: CA.map((c) => ({name: CN[c][L === "ru" ? 1 : 0], color: `var(${COL[c]})`, v: D.ca_completeness[c], w: c === "KGZ" ? 3.5 : 1.8, dots: true})), ref: 1, dec: 2, endLab: true}));
 const MODELS = ["persistence", "drift", "linear", "random_forest", "xgboost"];
 const MCOL = {persistence: "var(--ink2)", drift: "var(--mass)", linear: "var(--c4)", random_forest: "var(--c3)", xgboost: "var(--c5)"};
-let fcMod = "random_forest";
+let fcMod = "random_forest", fcCty = "KGZ";
 const FCOL = {persistence: "var(--ink2)", drift: "var(--c2)", linear: "var(--c4)", random_forest: "var(--c3)", xgboost: "var(--c5)"};
 const FKEY = {persistence: "now", drift: "drift", linear: "linear", random_forest: "rf", xgboost: "xgb"};
 chart("fcChart", (s, W, H) => {
-  const a = D.t2_actual, p = D.t2_pred[`${tgt}_${hz}`], act = (y) => a[tgt][a.years.indexOf(y)];
-  const fut = D.t2_forecast.find((d) => d.target === tgt && d.year === 2022 + hz), col = FCOL[fcMod];
-  const x0 = hz === 1 ? 2014 : 2011, x1 = 2022 + hz + 0.3, m = {l: 46, r: W < 520 ? 14 : 70, t: 14, b: 28};
-  const vals = a[tgt].filter((v, i) => a.years[i] >= x0).concat(p[fcMod], [fut[FKEY[fcMod]]]);
+  const C = D.fc_countries[fcCty], kg = fcCty === "KGZ", a = kg ? D.t2_actual : {years: D.t2_actual.years, ...C.actual};
+  const p = kg ? D.t2_pred[`${tgt}_${hz}`] : C.pred[`${tgt}_${hz}`], act = (y) => a[tgt][a.years.indexOf(y)];
+  if (!p) { s.innerHTML = `<text x="${W / 2}" y="${H / 2}" text-anchor="middle">${esc(t("fcNoData"))}</text>`; document.getElementById("fcErr").innerHTML = ""; return; }
+  const fut = kg ? D.t2_forecast.find((d) => d.target === tgt && d.year === 2022 + hz) : null, col = FCOL[fcMod];
+  const x0 = hz === 1 ? 2014 : 2011, x1 = (kg ? 2022 + hz : 2022) + 0.3, m = {l: 46, r: W < 520 ? 14 : 70, t: 14, b: 28};
+  const vals = a[tgt].filter((v, i) => a.years[i] >= x0 && v != null).concat(p[fcMod], fut ? [fut[FKEY[fcMod]]] : []);
   let lo = Math.min(...vals), hi = Math.max(...vals); const pad = (hi - lo) * 0.08; lo -= pad; hi += pad;
   const X = (y) => m.l + (y - x0) / (x1 - x0) * (W - m.l - m.r), Y = (v) => H - m.b - (v - lo) / (hi - lo) * (H - m.t - m.b);
   const step = [5, 10, 20, 25, 50, 100, 200].find((q) => (hi - lo) / q <= 6) || 500;
   let g = `<defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,1L9,5L0,9z" fill="${col}"/></marker></defs>`;
   g += `<rect x="${X(2019.5)}" y="${m.t}" width="${X(2021.5) - X(2019.5)}" height="${H - m.t - m.b}" fill="var(--mass)" opacity=".3" rx="4"/>`;
   for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
-  for (let y = x0; y <= 2022 + hz; y += W < 520 ? 4 : 2) g += `<text x="${X(y)}" y="${H - 8}" text-anchor="middle">${y}</text>`;
-  g += `<path d="${a.years.filter((y) => y >= x0).map((y, i) => (i ? "L" : "M") + X(y) + "," + Y(act(y))).join("")}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
-  a.years.filter((y) => y >= x0).forEach((y) => { g += `<circle cx="${X(y)}" cy="${Y(act(y))}" r="3.5" fill="var(--ink)"/>`; });
+  for (let y = x0; y <= (kg ? 2022 + hz : 2022); y += W < 520 ? 4 : 2) g += `<text x="${X(y)}" y="${H - 8}" text-anchor="middle">${y}</text>`;
+  const ay = a.years.filter((y) => y >= x0 && act(y) != null);
+  g += `<path d="${ay.map((y, i) => (i ? "L" : "M") + X(y) + "," + Y(act(y))).join("")}" fill="none" stroke="var(--ink)" stroke-width="3" stroke-linejoin="round"/>`;
+  ay.forEach((y) => { g += `<circle cx="${X(y)}" cy="${Y(act(y))}" r="3.5" fill="var(--ink)"/>`; });
   const arrow = (x0a, y0a, x1a, y1a, dash) => { const mx = (X(x0a) + X(x1a)) / 2, my = Math.min(Y(y0a), Y(y1a)) - 18;
     return `<path d="M${X(x0a)},${Y(y0a)}Q${mx},${my} ${X(x1a)},${Y(y1a)}" fill="none" stroke="${col}" stroke-width="2.5" ${dash ? 'stroke-dasharray="6 4"' : ""} marker-end="url(#ah)"/>`; };
-  p.years.forEach((T, i) => { const o = T - hz, yo = act(o), f = p[fcMod][i], y = act(T);
+  p.years.forEach((T, i) => { const o = T - hz, yo = act(o), f = p[fcMod][i], y = act(T); if (yo == null || y == null || f == null) return;
     if (fcMod !== "persistence") g += `<line x1="${X(o)}" x2="${X(T)}" y1="${Y(yo)}" y2="${Y(yo)}" stroke="var(--ink2)" stroke-width="1.3" stroke-dasharray="3 3" opacity=".8"/>`;
     g += `<line x1="${X(T)}" x2="${X(T)}" y1="${Y(f)}" y2="${Y(y)}" stroke="var(--red)" stroke-width="3" stroke-linecap="round"/>`;
     g += arrow(o, yo, T, f, false) + `<circle cx="${X(T)}" cy="${Y(f)}" r="5" fill="var(--card)" stroke="${col}" stroke-width="2.5"><title>${T}: ${nf(f, 1)} / ${nf(y, 1)}</title></circle>`; });
-  const fv = fut[FKEY[fcMod]];
-  g += arrow(2022, act(2022), 2022 + hz, fv, true) + `<circle cx="${X(2022 + hz)}" cy="${Y(fv)}" r="6" fill="${col}" stroke="var(--card)" stroke-width="2"/>`;
-  if (W >= 520) g += `<text class="lab" x="${X(2022 + hz) + 10}" y="${Y(fv) + 4}" style="fill:${col}">${nf(fv)}</text>`;
+  const fv = fut ? fut[FKEY[fcMod]] : null;
+  if (fut) g += arrow(2022, act(2022), 2022 + hz, fv, true) + `<circle cx="${X(2022 + hz)}" cy="${Y(fv)}" r="6" fill="${col}" stroke="var(--card)" stroke-width="2"/>`;
+  if (fut && W >= 520) g += `<text class="lab" x="${X(2022 + hz) + 10}" y="${Y(fv) + 4}" style="fill:${col}">${nf(fv)}</text>`;
   g += `<line class="cx" y1="${m.t}" y2="${H - m.b}" stroke="var(--ink)" opacity="0"/><rect class="hit" x="${m.l}" y="${m.t}" width="${Math.max(0, W - m.l - m.r)}" height="${Math.max(0, H - m.t - m.b)}" fill="transparent"/>`;
   s.innerHTML = g;
   s.setAttribute("aria-label", p.years.map((T, i) => `${T}: ${t("fArrow")} ${nf(p[fcMod][i])}, ${t("actual")} ${nf(act(T))}`).join("; "));
@@ -660,13 +686,13 @@ chart("fcChart", (s, W, H) => {
   s.querySelector(".hit").onmousemove = (e) => { const r = s.getBoundingClientRect(), yr = Math.round(x0 + (e.clientX - r.left - m.l) / (W - m.l - m.r) * (x1 - x0)), i = p.years.indexOf(yr);
     cross.setAttribute("x1", X(yr)); cross.setAttribute("x2", X(yr)); cross.setAttribute("opacity", .3);
     if (i >= 0) { const f = p[fcMod][i], y = act(yr); showTip(e, `<b>${yr}</b> · ${esc(t(fcMod))}<br>${esc(t("fArrow"))} (${yr - hz}): ${nf(f, 1)}<br>${esc(t("actual"))}: ${nf(y, 1)}<br>${esc(t("fMiss"))}: ${sgn((f / y - 1) * 100)}%`); }
-    else if (yr === 2022 + hz) showTip(e, `<b>${yr}</b> · ${esc(t("fFuture"))}<br>${nf(fv, 1)}`);
+    else if (fut && yr === 2022 + hz) showTip(e, `<b>${yr}</b> · ${esc(t("fFuture"))}<br>${nf(fv, 1)}`);
     else if (a.years.includes(yr)) showTip(e, `<b>${yr}</b><br>${esc(t("actual"))}: ${nf(act(yr), 1)}`); else hideTip(); };
   s.querySelector(".hit").onmouseleave = () => { hideTip(); cross.setAttribute("opacity", 0); };
   document.getElementById("fcLeg").innerHTML = `<span><i style="background:var(--ink);height:3px"></i>${esc(t("actual"))}</span><span><i style="background:${col};height:3px"></i>${esc(t("fArrow"))}</span>`
     + (fcMod !== "persistence" ? `<span><i style="background:repeating-linear-gradient(90deg,var(--ink2) 0 3px,transparent 3px 6px);height:2px"></i>${esc(t("fNaive"))}</span>` : "")
-    + `<span><i style="background:var(--red);width:4px;height:12px"></i>${esc(t("fMiss"))}</span><span><i style="background:repeating-linear-gradient(90deg,${col} 0 5px,transparent 5px 8px);height:3px"></i>${esc(t("fFuture"))}</span>`;
-  document.getElementById("fcErr").innerHTML = p.years.map((T, i) => { const e = (p[fcMod][i] / act(T) - 1) * 100;
+    + `<span><i style="background:var(--red);width:4px;height:12px"></i>${esc(t("fMiss"))}</span>` + (fut ? `<span><i style="background:repeating-linear-gradient(90deg,${col} 0 5px,transparent 5px 8px);height:3px"></i>${esc(t("fFuture"))}</span>` : "");
+  document.getElementById("fcErr").innerHTML = p.years.filter((T, i) => act(T) != null && p[fcMod][i] != null).map((T) => { const i = p.years.indexOf(T), e = (p[fcMod][i] / act(T) - 1) * 100;
     return `<div class="chip">${T}<b style="color:${Math.abs(e) > 10 ? "var(--red)" : "var(--ink)"}">${sgn(e)}%</b></div>`; }).join("");
 });
 const SEQ = ["#d6e6f7", "#a9c9ee", "#78a7e2", "#4b84d2", "#2a64b4", "#1b4a8c", "#10325f"];
@@ -843,8 +869,46 @@ chart("coefChart", (s, W, H) => {
   s.innerHTML = g;
 });
 
+// ---------------------------------------------------------------- what-if on the saved Random Forest
+const WF = ["physicians_100k", "alcohol_l", "obesity_pct", "gdp_pc_usd"];
+let wTgt = "ihd", wIdx = {physicians_100k: 3, alcohol_l: 3, obesity_pct: 3, gdp_pc_usd: 3};
+const wiAt = (ix) => D.whatif[wTgt][ix.physicians_100k * 343 + ix.alcohol_l * 49 + ix.obesity_pct * 7 + ix.gdp_pc_usd];
+const wiVal = (f, i) => D.whatif_ranges[f].now * D.whatif_steps[i];
+const wiOut = (f) => { const v = wiVal(f, wIdx[f]), r = D.whatif_ranges[f]; return v < r.lo || v > r.hi; };
+const wiSpark = (f) => { const vals = D.whatif_steps.map((_, i) => wiAt({...wIdx, [f]: i})), mn = Math.min(...vals), mx = Math.max(...vals), sp = Math.max(mx - mn, 1);
+  const pts = vals.map((v, i) => `${4 + i / 6 * 112},${30 - (v - mn) / sp * 24}`);
+  return `<svg viewBox="0 0 120 34" preserveAspectRatio="none" aria-hidden="true" style="display:block;width:100%;height:34px"><polyline points="${pts.join(" ")}" fill="none" stroke="var(--c3)" stroke-width="2"/><circle cx="${4 + wIdx[f] / 6 * 112}" cy="${30 - (vals[wIdx[f]] - mn) / sp * 24}" r="4" fill="var(--red)"/></svg>`; };
+const drawWi = () => {
+  const box = document.getElementById("wiSliders");
+  if (!box.dataset.ready) { box.innerHTML = WF.map((f) => `<div style="margin-bottom:12px"><div class="lbl"><label for="wi-${f}" id="wil-${f}"></label><b id="wiv-${f}"></b></div><div style="display:flex;gap:10px;align-items:center"><input type="range" id="wi-${f}" min="0" max="6" step="1"><span id="wis-${f}" style="flex:0 0 28%;max-width:120px"></span></div><div class="note" style="margin:0" id="wiu-${f}"></div></div>`).join("");
+    WF.forEach((f) => { document.getElementById(`wi-${f}`).oninput = (e) => { wIdx[f] = +e.target.value; drawWi(); }; }); box.dataset.ready = 1; }
+  WF.forEach((f) => { const i = wIdx[f], pct = Math.round((D.whatif_steps[i] - 1) * 100), v = wiVal(f, i);
+    document.getElementById(`wi-${f}`).value = i; document.getElementById(`wil-${f}`).textContent = t("wiF")[f];
+    document.getElementById(`wiv-${f}`).textContent = pct === 0 ? "±0%" : `${pct > 0 ? "+" : "−"}${Math.abs(pct)}%`;
+    document.getElementById(`wi-${f}`).setAttribute("aria-valuetext", `${pct}%`);
+    document.getElementById(`wiu-${f}`).textContent = `${nf(v, f === "gdp_pc_usd" || f === "physicians_100k" ? 0 : 1)} ${t("wiU")[f]}${wiOut(f) ? " ⚠" : ""}`;
+    document.getElementById(`wis-${f}`).innerHTML = wiSpark(f); });
+  const base = wiAt({physicians_100k: 3, alcohol_l: 3, obesity_pct: 3, gdp_pc_usd: 3}), cur = wiAt(wIdx), now = D.whatif_now[wTgt];
+  document.getElementById("wiBig").textContent = nf(cur);
+  document.getElementById("wiSub").textContent = t("wiSub")(nf(base), `${sgn((cur / base - 1) * 100)}%`);
+  const out = WF.filter(wiOut).map((f) => t("wiF")[f]);
+  const w = document.getElementById("wiWarn"); w.style.setProperty("--vc", out.length ? "var(--c4)" : "var(--c3)"); w.textContent = out.length ? t("wiOut")(out.join(", ")) : t("wiOk");
+  redraw("wiGauge");
+};
+chart("wiGauge", (s, W, H) => {
+  const all = D.whatif[wTgt], now = D.whatif_now[wTgt], base = wiAt({physicians_100k: 3, alcohol_l: 3, obesity_pct: 3, gdp_pc_usd: 3}), cur = wiAt(wIdx);
+  const lo = Math.min(...all, now) * 0.98, hi = Math.max(...all, now) * 1.02, X = (v) => 14 + (v - lo) / (hi - lo) * (W - 28), y = 52;
+  let g = `<rect x="${X(Math.min(...all))}" y="${y - 6}" width="${X(Math.max(...all)) - X(Math.min(...all))}" height="12" rx="6" fill="var(--mass)"/>`;
+  const mk = (v, c, lab, up) => `<line x1="${X(v)}" x2="${X(v)}" y1="${y - 14}" y2="${y + 14}" stroke="${c}" stroke-width="3"/><text class="lab" x="${X(v)}" y="${up ? y - 22 : y + 32}" text-anchor="middle" style="fill:${c}">${esc(lab)} ${nf(v)}</text>`;
+  g += mk(now, "var(--ink2)", t("wiNow"), true) + mk(base, "var(--ink)", t("wiBase"), false);
+  g += `<circle cx="${X(cur)}" cy="${y}" r="9" fill="var(--red)" stroke="var(--card)" stroke-width="2.5"/>`;
+  s.innerHTML = g;
+  s.setAttribute("aria-label", `${t("wiNow")}: ${nf(now)}; ${t("wiBase")}: ${nf(base)}; ${t("wiNew")}: ${nf(cur)}`);
+});
+document.getElementById("wiReset").onclick = () => { WF.forEach((f) => { wIdx[f] = 3; }); drawWi(); };
+
 // ---------------------------------------------------------------- programme simulator
-let sTgt = "ihd", sMod = "random_forest", sEff = 10, sStart = 2024, sH = 2027, sRamp = "now", cYear = 2025, cVal = null;
+let sFan = "fan", sTgt = "ihd", sMod = "random_forest", sEff = 10, sStart = 2024, sH = 2027, sRamp = "now", cYear = 2025, cVal = null;
 const SCOL = {ihd: "var(--red)", cvd: "var(--c2)", allc: "var(--ink)"};
 const simCalc = () => {
   const b = D.sim[sTgt][sMod].filter((d) => d.year <= sH);
@@ -868,8 +932,18 @@ chart("simChart", (s, W, H) => {
   if (sH > 2025) g += `<rect x="${X(2025.5)}" y="${m.t}" width="${X(sH) - X(2025.5) + 6}" height="${H - m.t - m.b}" fill="none" stroke="var(--ink2)" stroke-dasharray="2 4" rx="6"/><text x="${X(sH) + 4}" y="${m.t + 14}" text-anchor="end">${esc(t("sExt"))}</text>`;
   for (let v = Math.ceil(lo / step) * step; v <= hi; v += step) g += `<line x1="${m.l}" x2="${W - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--rule)"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${nf(v)}</text>`;
   for (let y = 2010; y <= 2027; y += W < 520 ? 5 : 3) g += `<text x="${X(y)}" y="${H - 8}" text-anchor="middle">${y}</text>`;
-  g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.hi)).join("")}${R.slice().reverse().map((d) => "L" + X(d.year) + "," + Y(d.lo)).join("")}Z" fill="var(--mass)" opacity=".7"/>`;
-  g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.y)).join("")}${R.slice().reverse().map((d) => "L" + X(d.year) + "," + Y(d.p)).join("")}Z" fill="var(--red)" opacity=".28"/>`;
+  if (sFan === "fan") {   // 60 seeded futures: log error accumulates so that its spread matches the 90% band each year
+    let seed = 20260; const rnd = () => { seed = (seed * 16807) % 2147483647; return seed / 2147483647; };
+    const gauss = () => Math.sqrt(-2 * Math.log(rnd() + 1e-12)) * Math.cos(2 * Math.PI * rnd());
+    const sig = R.map((d) => d.year === 2022 ? 0 : Math.log(d.hi / d.y) / 1.645);
+    let gb = "", gp = "";
+    for (let k = 0; k < 60; k++) { let e = 0, pb = "", pp = "";
+      R.forEach((d, i) => { if (i) e += Math.sqrt(Math.max(sig[i] ** 2 - sig[i - 1] ** 2, 0)) * gauss(); const vb = d.y * Math.exp(e), vp = d.p * Math.exp(e);
+        pb += (i ? "L" : "M") + X(d.year) + "," + Y(vb); pp += (i ? "L" : "M") + X(d.year) + "," + Y(vp); });
+      gb += `<path d="${pb}" fill="none" stroke="var(--ink2)" stroke-width="1" opacity=".22"/>`; gp += `<path d="${pp}" fill="none" stroke="var(--red)" stroke-width="1" opacity=".22"/>`; }
+    g += `<clipPath id="simClip"><rect x="${m.l}" y="${m.t}" width="${W - m.l - m.r}" height="${H - m.t - m.b}"/></clipPath><g clip-path="url(#simClip)">${gb}${gp}</g>`;
+  } else g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.hi)).join("")}${R.slice().reverse().map((d) => "L" + X(d.year) + "," + Y(d.lo)).join("")}Z" fill="var(--mass)" opacity=".7"/>`;
+  if (sFan !== "fan") g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.y)).join("")}${R.slice().reverse().map((d) => "L" + X(d.year) + "," + Y(d.p)).join("")}Z" fill="var(--red)" opacity=".28"/>`;
   g += `<path d="${reg.map((v, i) => (i ? "L" : "M") + X(yrs[i]) + "," + Y(v)).join("")}" fill="none" stroke="${SCOL[sTgt]}" stroke-width="3" stroke-linejoin="round"/>`;
   g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.y)).join("")}" fill="none" stroke="var(--ink)" stroke-width="2.2" stroke-dasharray="6 5"/>`;
   g += `<path d="${R.map((d, i) => (i ? "L" : "M") + X(d.year) + "," + Y(d.p)).join("")}" fill="none" stroke="var(--red)" stroke-width="3" stroke-linejoin="round"/>`;
@@ -1006,6 +1080,9 @@ function render() {
   document.getElementById("abNote").textContent = t(hz === 1 ? "abNote1" : "abNote");
   pills("tgtBtns", [["ihd", t("tIhd")], ["cvd", t("tCvd")], ["allc", t("tAllc")]], tgt, (k) => { tgt = k; });
   pills("hBtns", [["1", t("h1b")], ["3", t("h3b")]], String(hz), (k) => { hz = +k; });
+  const fs = document.getElementById("fcCty");
+  fs.innerHTML = Object.keys(D.fc_countries).map((c) => [c, ctyName(c)]).sort((x, y) => x[1].localeCompare(y[1], L)).map((q) => `<option value="${q[0]}" ${q[0] === fcCty ? "selected" : ""}>${esc(q[1])}</option>`).join("");
+  fs.onchange = () => { fcCty = fs.value; render(); };
   pills("fcModBtns", ["random_forest", "xgboost", "linear", "drift", "persistence"].map((mo) => [mo, t(mo)]), fcMod, (k) => { fcMod = k; });
   const mt = D.t2_metrics[`${tgt}_${hz}`], best = Math.min(...MODELS.map((mo) => mt[mo].mae)), worst = Math.max(...MODELS.map((mo) => mt[mo].mae));
   document.getElementById("board").innerHTML = MODELS.map((mo) => `<div class="row"><span>${esc(t(mo))}</span><div class="bar" style="width:${mt[mo].mae / worst * 100}%;background:${MCOL[mo]}"></div><span class="val" style="${mt[mo].mae === best ? "color:var(--c3)" : ""}">${nf(mt[mo].mae, 1)}</span></div>`).join("");
@@ -1021,9 +1098,12 @@ function render() {
   pills("sMod", [["random_forest", t("random_forest")], ["linear", t("linear")], ["xgboost", t("xgboost")]], sMod, (k) => { sMod = k; });
   pills("sStart", [2023, 2024, 2025, 2026, 2027].map((y) => [String(y), String(y)]), String(sStart), (k) => { sStart = +k; if (sH < sStart) sH = sStart; });
   pills("sHor", [2023, 2024, 2025, 2026, 2027].map((y) => [String(y), String(y)]), String(sH), (k) => { sH = +k; if (sStart > sH) sStart = sH; });
+  pills("wTgt", [["ihd", t("tIhd")], ["cvd", t("tCvd")], ["allc", t("tAllc")]], wTgt, (k) => { wTgt = k; });
+  drawWi();
+  pills("sFan", [["fan", t("fanL")], ["band", t("bandL")]], sFan, (k) => { sFan = k; });
   pills("sRamp", [["now", t("rampNow")], ["2", t("ramp2")]], sRamp, (k) => { sRamp = k; });
   pills("cYear", [2023, 2024, 2025, 2026, 2027].map((y) => [String(y), String(y)]), String(cYear), (k) => { cYear = +k; });
-  document.getElementById("simLeg").innerHTML = `<span><i style="background:${SCOL[sTgt]};height:3px"></i>${esc(t("sReg"))}</span><span><i style="background:var(--ink);height:3px;opacity:.7"></i>${esc(t("sBase"))}</span><span><i style="background:var(--red);height:3px"></i>${esc(t("sProg"))}</span><span><i style="background:var(--mass)"></i>${esc(t("sBand"))}</span>`;
+  document.getElementById("simLeg").innerHTML = `<span><i style="background:${SCOL[sTgt]};height:3px"></i>${esc(t("sReg"))}</span><span><i style="background:var(--ink);height:3px;opacity:.7"></i>${esc(t("sBase"))}</span><span><i style="background:var(--red);height:3px"></i>${esc(t("sProg"))}</span><span><i style="background:var(--mass)"></i>${esc(t("sBand"))}</span>` + (sFan === "fan" ? `<span style="width:100%">${esc(t("fanNote"))}</span>` : "");
   document.getElementById("histLeg").innerHTML = `<span><i style="background:var(--mass)"></i>${esc(t("hBand"))}</span><span><i style="background:var(--ink);border-radius:50%;width:10px"></i>${esc(t("hIn"))}</span><span><i style="background:var(--red);border-radius:50%;width:10px"></i>${esc(t("hOut"))}</span>`;
   drawSim();
   document.getElementById("srcList").innerHTML = t("src").map((q) => `<li>${esc(q)}</li>`).join("");

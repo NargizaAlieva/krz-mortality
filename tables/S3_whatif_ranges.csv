@@ -1,0 +1,13 @@
+target,factor,kgz_2022,train_p05,train_p95
+ihd,physicians_100k,185.38,192.53,436.89
+ihd,alcohol_l,4.02,2.59,13.43
+ihd,obesity_pct,26.6,12.0,27.65
+ihd,gdp_pc_usd,1276.24,1126.68,65689.32
+cvd,physicians_100k,185.38,192.59,435.45
+cvd,alcohol_l,4.02,2.59,13.43
+cvd,obesity_pct,26.6,12.0,27.65
+cvd,gdp_pc_usd,1276.24,1126.68,65689.32
+allc,physicians_100k,185.38,192.68,433.28
+allc,alcohol_l,4.02,2.59,13.43
+allc,obesity_pct,26.6,12.0,27.64
+allc,gdp_pc_usd,1276.24,1144.63,65573.89

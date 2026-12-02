@@ -87,6 +87,26 @@ pr = pr[(pr.sex == "both") & (pr.features == "full")]
 MODELS = ["persistence", "drift", "linear", "random_forest", "xgboost"]
 D["t2_pred"] = {f"{t}_{h}": {"years": g.target_year.tolist(), **{m: [r(v) for v in g[m]] for m in MODELS}}
                 for (t, h), g in pr.groupby(["target", "horizon"])}
+# every country's test forecasts (both sexes) for the country selector of the forecasts chart
+rl = pd.read_csv(C / "predictions_rolling_2018_2022.csv")
+rl = rl[(rl.features == "full") & (rl.sex == "both")]
+pb = panel[panel.sex == "both"].set_index(["country", "year"])
+D["fc_countries"] = {}
+for cty, g in rl.groupby("country"):
+    act = {t: [r(pb[t].get((cty, y), np.nan)) for y in range(2008, 2023)] for t in ("ihd", "cvd", "allc")}
+    D["fc_countries"][cty] = {"name": g.country_name.iloc[0], "actual": act,
+                              "pred": {f"{t}_{h}": {"years": q.target_year.astype(int).tolist(), **{m: [r(v) for v in q[m]] for m in MODELS}}
+                                       for (t, h), q in g.sort_values("target_year").groupby(["target", "horizon"])}}
+
+# what-if grid (script 18): saved Random Forest, 3 years ahead, Kyrgyzstan
+wg = pd.read_csv(T / "S3_whatif_grid.csv")
+FACT = ["physicians_100k", "alcohol_l", "obesity_pct", "gdp_pc_usd"]
+D["whatif_steps"] = [0.7, 0.8, 0.9, 1.0, 1.1, 1.2, 1.3]
+D["whatif_now"] = {x.target: r(x.y_t) for _, x in pd.read_csv(T / "T2_05_kgz_forecasts.csv").query("sex == 'both' and forecast_year == 2025").iterrows()}
+D["whatif"] = {t: [r(v, 2) for v in g.sort_values(FACT).forecast_2025] for t, g in wg.groupby("target")}
+wr = pd.read_csv(T / "S3_whatif_ranges.csv")
+D["whatif_ranges"] = {x.factor: dict(now=r(x.kgz_2022, 1), lo=r(x.train_p05, 1), hi=r(x.train_p95, 1)) for _, x in wr[wr.target == "ihd"].iterrows()}
+
 met = pd.read_csv(T / "T2_01_metrics.csv")
 pre = met[(met.features == "full") & (met.subset == "all countries, pre-COVID test years 2018-2019")]
 D["t2_metrics"] = {f"{t}_{h}": {m: dict(mae=r(g[g.model == m].MAE.iloc[0]), rmse=r(g[g.model == m].RMSE.iloc[0])) for m in MODELS}
